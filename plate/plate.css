@@ -1,0 +1,58 @@
+.platePage{background:#f3f6fa;min-height:100dvh}
+.plateBar{max-width:640px;display:flex;justify-content:space-between;align-items:center;margin:auto;padding:15px 18px;gap:10px}
+.plateBar .brand{font-size:1.25rem}
+.plateBar .brand img{width:34px;height:34px}
+.plateBar a:last-child{font-size:.84rem;color:#1956c9;font-weight:750}
+#plateApp{max-width:590px;margin:auto;padding:26px 15px max(42px,env(safe-area-inset-bottom))}
+.plateUI{color:#0e2035;text-align:left;display:grid;gap:16px;grid-template-columns:minmax(0,1fr);--lime:#bcff38}
+.plateUI [hidden],.plateUI #plateResult:empty{display:none!important}
+.plateUI h1,.plateUI h2{font-size:1.9rem;letter-spacing:-.045em;line-height:1.2;margin:6px 0 9px;color:#101f35}
+.plateUI h2{font-size:1.4rem;overflow-wrap:anywhere}
+.plateUI p,.plateUI aside{font-size:.94rem;line-height:1.55;color:#51637b;margin:0}
+.plateUI small{display:block;font-size:.68rem;letter-spacing:.11em;font-weight:800;color:#215dce}
+.plateTitle{padding:0 5px}
+.plateUI .readBox,.plateForm{padding:19px;border:1px solid #dee6f1;border-radius:21px;background:white;box-shadow:0 4px 16px #192d4a06}
+.plateUI .readBox{background:radial-gradient(ellipse at 70% 5%,#223e5a,#0d1d30 80%);color:white;border:0;text-align:center;padding-bottom:10px}
+#sampleArt{display:flex;justify-content:center;align-items:center;padding:5px 0 23px}
+.examplePlate{position:relative;width:min(224px,84%);background:white;border-radius:9px;overflow:visible;box-shadow:0 6px 12px #0004;transform:rotate(-3deg);color:#11223a}
+.examplePlate>div{background:#145ce9;color:white;border-radius:8px 8px 0 0;display:flex;justify-content:space-between;align-items:center;font-weight:850;font-size:.79rem;letter-spacing:.08em;padding:4px 9px}
+.examplePlate span{font-size:7px;width:38px}
+.examplePlate strong{display:block;font:800 clamp(1.75rem,10.5vw,2.75rem)/1.35 monospace;letter-spacing:.035em}
+.examplePlate:after,.examplePlate:before{content:"";position:absolute;inset:-5px;pointer-events:none;border-radius:9px;border:3px solid var(--lime);clip-path:polygon(0 0,10% 0,10% 32%,0 32%,0 68%,10% 68%,10% 100%,0 100%)}
+.examplePlate:after{transform:rotate(180deg)}
+.plateUI .platePair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plateUI .plateButton{min-height:48px;display:flex;align-items:center;width:100%;padding:10px 7px;border-radius:13px;line-height:1.3;text-align:center;font-size:.96rem;font-weight:800}
+.plateUI .bright{background:var(--lime);color:#132220}
+.plateUI .ghost{color:white;background:#ffffff0b;border:1px solid #ffffff66}
+.plateUI .plateText{color:#1355db;font-size:.85rem;font-weight:750;padding:7px 0}
+.readBox .plateText{color:#e3f0ff;margin-top:6px}
+.plateForm .blue{background:#155bf5;color:white}
+.plateForm .alt{background:#eaf2ff;color:#124ec7;margin-top:9px}
+.plateLine,.sliderWrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.plateUI label{font-size:.92rem;font-weight:800}
+.plateUI #plateText{width:100%;text-transform:uppercase;font:700 1.65rem/1.35 monospace;color:#0b1e38;background:white;text-align:center;padding:9px;border-radius:12px;border:1px solid #bccce0;margin-top:4px;letter-spacing:.1em}
+#plateText::placeholder{color:#94a1b4}
+.plateUI #plateMsg,.plateUI .plateNote,.plateUI aside,.plateUI .plateAbout p,#cropArea p{font-size:.81rem;line-height:1.55;margin:8px 0 13px}
+#plateConsent p{font-size:.88rem;padding:14px;background:#fff5db;border-radius:12px;margin-bottom:12px;color:#5f430b}
+.plateUI aside{display:flex;gap:10px;margin:0;padding:0 5px}
+.plateUI aside svg{color:#245bb2}
+.plateUI .plateAbout{margin:0;padding:0 6px;font-size:.88rem}
+.plateUI a{font-weight:750;color:#1456cf;font-size:.86rem}
+#plateCrop{display:block;border-radius:11px;width:100%;touch-action:none;cursor:grab;user-select:none;-webkit-touch-callout:none}
+.sliderWrap{margin:9px 0}
+#plateScale{width:100%;height:32px;accent-color:#bcff38}
+#cropArea p{color:#dbe8f9}
+#cropArea .plateButton{margin:0 0 14px}
+#cropArea:not([hidden])+.platePair .plateButton{background:#ffffff0b;border:1px solid #ffffff66;color:white;font-size:.87rem;min-height:41px}
+.plateUI .vehicleData{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 18px}
+.plateUI .vehicleData dt{font-size:.78rem;color:#52657e}
+.plateUI .vehicleData dd{margin:2px 0 0;font-weight:780;overflow-wrap:anywhere}
+.plateUI select{appearance:auto;margin:6px 0 13px;padding-right:8px}
+.plateUI .plateMoney{background:#eaf2ff;border:1px solid #d4e3fd;border-radius:15px;color:#122e54;padding:15px;display:grid;gap:5px;font-size:.84rem}
+.plateMoney strong{font-size:1.23rem;font-weight:850;letter-spacing:-.025em;color:#1349ad}
+.plateUI .plateMoney .plateNote{margin:0}
+.plateUI .plateMoney p{font-size:.84rem;overflow-wrap:anywhere}
+.plateUI .checkFipe{display:block;margin:12px 0}
+#panel .plateUI{clear:both}
+#panel .plateUI h1{font-size:1.48rem}
+@media(max-width:380px){.plateUI .plateForm,.plateUI .readBox{padding:13px}.plateUI .plateButton{font-size:.86rem}.plateBar .brand{font-size:1.06rem}.plateUI .platePair{gap:7px}.plateUI .plateButton svg{width:16px;height:16px}}

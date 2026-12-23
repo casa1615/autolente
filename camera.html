@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060b11">
+<title>Câmera ao vivo · AutoLente AI</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="live/camera.css">
+<script type="module" src="live/camera.mjs"></script>
+<link rel="stylesheet" href="park/park.css">
+<link rel="stylesheet" href="plate/plate.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="switch" viewBox="0 0 24 24"><path d="M3 8a10 10 0 0 1 17-3l1 2m0-5v5h-5M21 16a10 10 0 0 1-17 3l-1-2m0 5v-5h5"/><circle cx="12" cy="12" r="3.6"/></symbol>
+<symbol id="energy" viewBox="0 0 24 24"><rect x="2" y="6" width="17" height="12" rx="3"/><path d="M22 10v4m-16-4v4m4-4v4m4-4v4"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4.5" d="M8 6v12m8-12v12"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+</svg>
+<main id="cameraView" data-mode="start">
+ <div id="edge"></div>
+ <div id="scene">
+  <video id="feed" autoplay muted playsinline disablepictureinpicture></video>
+  <canvas id="still" hidden></canvas><div id="examples"></div>
+ </div>
+ <div class="fade"></div>
+ <svg id="wires" aria-hidden="true"></svg>
+ <div id="labels"></div>
+ <div id="top">
+  <a href="./" id="leave" class="round" aria-label="Fechar câmera"><svg><use href="#close"/></svg></a>
+  <button class="signal" id="lotOpen"><span class="pBadge">P</span><span id="lotLabel">Estacionamento</span></button><span id="mode" role="status" class="srMode"></span>
+  <div class="tools">
+   <button id="quality" class="round" aria-label="Economia de bateria" aria-pressed="false" title="Economia de bateria"><svg><use href="#energy"/></svg></button>
+   <button id="full" class="round" aria-label="Tela inteira" title="Tela inteira"><svg><use href="#expand"/></svg></button>
+  </div>
+ </div>
+ <section id="intro">
+  <div class="focusLogo"><svg><use href="assets/icons.svg#scan-line"/></svg></div>
+  <div><h1 id="heading">Câmera ao vivo</h1>
+  <p id="explain">Permita o acesso à câmera traseira para identificar os carros. A imagem fica no aparelho e o microfone permanece desligado.</p></div>
+  <div class="enter">
+   <button class="go" id="enable"><svg><use href="assets/icons.svg#camera"/></svg><span>Ativar câmera</span></button>
+   <button id="startGallery"><svg><use href="assets/icons.svg#image"/></svg>Escolher da galeria</button>
+   <button id="try">Testar com seis carros</button>
+  </div>
+  <small>Use com o veículo parado. A primeira análise pode baixar cerca de 65 MB.</small>
+ </section>
+ <div id="hud">
+  <div id="hint" role="status"></div>
+  <div id="footnote"></div>
+  <div id="controls">
+   <button id="openPhoto"><span><svg><use href="assets/icons.svg#image"/></svg></span>Galeria</button>
+   <button id="freeze"><span><svg><use href="#pause"/></svg></span><b>Congelar</b></button>
+   <button id="changeLens"><span><svg><use href="#switch"/></svg></span>Lente</button>
+  </div>
+ </div>
+ <input type="file" accept="image/*" id="photoFile" hidden>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="inner">
+ <button id="dismiss" aria-label="Fechar painel"><svg><use href="#close"/></svg></button>
+ <div id="content"></div>
+</div></dialog>
+<dialog id="parking" aria-label="Estacionamento"><div id="lotBody"></div></dialog>
+</body></html>

@@ -1,0 +1,2455 @@
+{
+ "onix": {
+  "phases": [
+   "1ª geração de frente alta, ainda na linha 2016.",
+   "Reestilização 2017 com frente mais fina e lanternas retocadas. O Joy conservou o desenho antigo por um tempo.",
+   "2ª geração na linha 2020, com carroceria mais comprida e lanternas horizontais.",
+   "Reestilização 2026 com novo para-choque dianteiro.",
+   "Linha 2027 com lentes traseiras translúcidas e fundo escurecido."
+  ],
+  "hint": "Hatch com vidro na tampa traseira. O Onix Plus tem porta-malas saliente.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/onix-2017-mais-barato-sai-por-r-449-mil-prisma-por-r-537-mil/",
+    "title": "Onix 2017 mais barato sai por R$ 44,9 mil, Prisma, por R$ 53,7 mil",
+    "date": "2016-07-26"
+   },
+   {
+    "url": "https://www.autoo.com.br/adeus-prisma-nome-deixara-de-ser-usado-pela-gm-no-brasil/",
+    "title": "Adeus, Prisma: nome deixará de ser usado pela GM no Brasil",
+    "date": "2019-09-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-novo-onix-hatch-2020-chevrolet/",
+    "title": "[Avaliação] Entre acertos e deslizes, Onix hatch 2020 revela fórmula do sucesso",
+    "date": "2020-03-19"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-onix-2026-precos-consumo/",
+    "title": "Chevrolet Onix 2026 ganha correia dentada mais resistente",
+    "date": "2025-08-12"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-onix-2027-lancamento/",
+    "title": "Além de modelo a etanol, Chevrolet Onix 2027 conta com 14 outras versões",
+    "date": "2026-06-03"
+   }
+  ]
+ },
+ "strada": {
+  "phases": [
+   "1ª geração derivada do Palio, inclusive com cabine dupla de três portas.",
+   "2ª geração na linha 2021, com faróis finos e opção de cabine dupla de quatro portas.",
+   "Reestilização 2024 com mudanças na grade e no para-choque conforme a versão."
+  ],
+  "hint": "Veja se há quatro portas completas ou uma pequena porta extra só de um lado da cabine.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-strada-20-anos-nova-geracao/",
+    "title": "Fiat Strada comemora 20 anos e espera nova geração",
+    "date": "2018-10-25"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-nova-fiat-strada-2021/",
+    "title": "[Avaliação] Em quê a nova Fiat Strada melhorou comparada à antiga?",
+    "date": "2020-07-10"
+   },
+   {
+    "url": "https://www.autoo.com.br/fiat-lanca-strada-2024-renovada-e-com-novas-versoes-10-turboflex-veja-precos/",
+    "title": "Fiat lança Strada 2024 renovada e com novas versões 1.0 turboflex, veja preços",
+    "date": "2023-08-10"
+   }
+  ]
+ },
+ "hb20": {
+  "phases": [
+   "1ª geração reestilizada na linha 2016 com grade trapezoidal.",
+   "Retoque 2019 na trama da grade, que varia por versão.",
+   "2ª geração na linha 2020 com grade baixa e contorno lateral do vidro revisto.",
+   "Grade em cascata nas versões de topo com turbo na linha 2021.",
+   "Reestilização 2023 com dianteira mais reta e lanternas interligadas."
+  ],
+  "hint": "Confira se a traseira é curta e se as lanternas se unem sobre a tampa do hatch.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/teste-rapido-com-o-hyundai-hb20-2016/",
+    "title": "Teste rápido com o Hyundai HB20 2016",
+    "date": "2015-11-13"
+   },
+   {
+    "url": "https://www.autoo.com.br/hyundai-hb20-ganha-pequenas-novidades-na-linha-2019/",
+    "title": "Hyundai HB20 ganha pequenas novidades na linha 2019",
+    "date": "2018-05-10"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-novo-hb20-hyundai/",
+    "title": "[Avaliação] Não necessariamente mais bonito, HB20 fica melhor",
+    "date": "2019-11-07"
+   },
+   {
+    "url": "https://www.autoo.com.br/hb20-e-hb20s-com-motor-10-turbo-estreiam-linha-2021-trazendo-nova-grade-dianteira/",
+    "title": "HB20 e HB20S com motor 1.0 turbo estreiam linha 2021 trazendo nova grade dianteira",
+    "date": "2020-10-01"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/hyundai-hb20-2023-precos-e-versoes/",
+    "title": "HB20 2023 chega com preços a partir de R$ 76.690 em sete versões",
+    "date": "2022-07-06"
+   }
+  ]
+ },
+ "argo": {
+  "phases": [
+   "Desenho inicial com emblema redondo na grade.",
+   "Linha 2021 com letras FIAT na grade.",
+   "Reestilização 2023 com nova grade, para-choque e desenhos de rodas."
+  ],
+  "hint": "Hatch de traseira curta e lanternas estreitas que se prolongam pelas laterais.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-fiat-argo-drive/",
+    "title": "Carro usado: 10 fatos sobre o Fiat Argo Drive 1.3",
+    "date": "2026-04-11"
+   },
+   {
+    "url": "https://www.autoo.com.br/argo-2021-estreia-com-nova-identidade-da-fiat-e-versao-trekking-13-mais-segura/",
+    "title": "Argo 2021 estreia com nova identidade da Fiat e versão Trekking 1.3 mais segura",
+    "date": "2020-09-11"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-argo-2023/",
+    "title": "Fiat Argo 2023 muda visual e perde versão, veja os preços",
+    "date": "2022-07-22"
+   }
+  ]
+ },
+ "polo": {
+  "phases": [
+   "6ª geração lançada no Brasil em 2017, com faróis angulares.",
+   "Reestilização na linha 2023 com faróis afilados e nova entrada inferior de ar.",
+   "Derivação Track com frente própria e para-choques de desenho simplificado."
+  ],
+  "hint": "Compare os faróis encostados na grade fina e a linha reta que atravessa as duas portas.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/novo-polo-volkswagen-49990/",
+    "title": "Novo Polo terá preços a partir de R$ 49.990",
+    "date": "2017-09-26"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/volkswagen-polo-2023/",
+    "title": "Volkswagen Polo 2023 chega mais fraco e mais caro, a partir de R$ 83 mil",
+    "date": "2022-09-19"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-vw-polo-track/",
+    "title": "Carro usado: 10 fatos sobre o VW Polo Track",
+    "date": "2026-01-10"
+   }
+  ]
+ },
+ "mobi": {
+  "phases": [
+   "Desenho original com emblema circular.",
+   "Atualização 2021 com inscrição FIAT frontal. A versão Trekking tem adereços nas caixas de roda."
+  ],
+  "hint": "Hatch muito curto. Confira o painel escuro de vidro que cobre a tampa traseira.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-mobi-drive-usado/",
+    "title": "[Usado] Fiat Mobi Drive Firefly 2017 é a melhor versão do urbano",
+    "date": "2023-07-28"
+   },
+   {
+    "url": "https://www.autoo.com.br/fiat-mobi-2021-estreia-de-olho-no-renault-kwid-e-ganha-versao-aventureira-trekking/",
+    "title": "Fiat Mobi 2021 estreia de olho no Renault Kwid e ganha versão aventureira Trekking",
+    "date": "2020-10-16"
+   }
+  ]
+ },
+ "toro": {
+  "phases": [
+   "Desenho de estreia com luzes dianteiras em níveis e emblema circular.",
+   "Reestilização 2022 com grade ampliada e mudanças no capô e nas luzes.",
+   "Linha 2024 com grade de letras grandes em toda a gama.",
+   "Reestilização 2026 com grade trapezoidal e novos grafismos nas luzes."
+  ],
+  "hint": "A tampa da caçamba abre em duas folhas, com uma divisão vertical no centro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-10-fiat-toro/",
+    "title": "Carro usado: 10 fatos sobre a Fiat Toro",
+    "date": "2026-01-17"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-toro-2022-versoes-precos-equipamentos-fotos-mudou/",
+    "title": "Fiat Toro 2022: tudo o que mudou na picape, preços e itens de série",
+    "date": "2021-04-22"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-toro-2024/",
+    "title": "Fiat Toro 2024 muda para ficar parecida com a Strada",
+    "date": "2023-08-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-toro-2026/",
+    "title": "Fiat Toro 2026: oficialmente lançada com mudanças além da estética",
+    "date": "2025-08-07"
+   }
+  ]
+ },
+ "creta": {
+  "phases": [
+   "1ª geração com faróis inteiros, próximos à grade.",
+   "Reestilização 2020 com grade, para-choques e lanternas revistos.",
+   "2ª geração na linha 2022 com luzes divididas. O visual anterior continuou no Action.",
+   "Reestilização 2025 com dianteira mais quadrada e faixas de luz horizontais."
+  ],
+  "hint": "Compare o recorte das luzes na frente e atrás e a moldura da última coluna lateral.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-hyundai-creta-2018/",
+    "title": "Carro usado: 10 fatos sobre o Hyundai Creta 2018",
+    "date": "2026-01-03"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/hyundai-creta-2020-precos-fotos-versoes-equipamentos-revisoes/",
+    "title": "Hyundai Creta 2020 tem retoque no visual e mais equipamentos de série",
+    "date": "2019-07-02"
+   },
+   {
+    "url": "https://www.autoo.com.br/um-dia-antes-da-estreia-hyundai-creta-2022-e-revelado-por-completo/",
+    "title": "Vídeo: os primeiros detalhes do novo Hyundai Creta 2022",
+    "date": "2021-08-24"
+   },
+   {
+    "url": "https://www.autoo.com.br/novo-hyundai-creta-2025-precos-versoes-consumo-e-equipamentos/",
+    "title": "Novo Hyundai Creta 2025: preços, versões, consumo e equipamentos",
+    "date": "2024-12-06"
+   }
+  ]
+ },
+ "compass": {
+  "phases": [
+   "2ª geração nacional com sete aberturas alinhadas a faróis horizontais.",
+   "Reestilização 2022 com grade, faróis e para-choques redesenhados."
+  ],
+  "hint": "Veja os faróis estreitos ao lado das sete fendas e o friso que contorna os vidros laterais.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-compass-2018/",
+    "title": "Carro usado: 10 fatos sobre o Jeep Compass 2018",
+    "date": "2025-02-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-jeep-compass-2022/",
+    "title": "Novo Jeep Compass é líder em vendas",
+    "date": "2021-11-16"
+   }
+  ]
+ },
+ "kwid": {
+  "phases": [
+   "Estreia brasileira em 2017 com faróis altos junto à grade.",
+   "Reestilização 2023 com luzes diurnas estreitas acima dos faróis principais."
+  ],
+  "hint": "Observe o arco plástico nas caixas de roda e a posição do farol principal em relação à grade.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/renault-kwid-versoes-precos-consumo/",
+    "title": "Tudo sobre o Renault Kwid: versões, preços, consumo",
+    "date": "2018-09-04"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/renault-kwid-2023-versoes-equipamentos-precos/",
+    "title": "Renault Kwid 2023: conheça versões, equipamentos e preços",
+    "date": "2022-01-20"
+   }
+  ]
+ },
+ "renegade": {
+  "phases": [
+   "Desenho original com lanternas quadradas e elementos em X.",
+   "Reestilização 2019 com grade mais estreita e nova posição da maçaneta do porta-malas.",
+   "Reestilização 2022 com novas lanternas e para-choques.",
+   "Atualização 2027 com fendas mais fechadas e salientes."
+  ],
+  "hint": "Faróis redondos nas pontas da grade de sete fendas e teto quase plano.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-jeep-renegade-2016/",
+    "title": "Carro usado: 10 fatos sobre o Jeep Renegade 2016",
+    "date": "2025-10-11"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-jeep-renegade-2019-preco-pcd/",
+    "title": "Jeep Renegade 2019: preços, versões, conteúdo e versão PcD",
+    "date": "2018-10-17"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/jeep-renegade-2022-motor-1-3-turbo-precos-consumo-fotos-video/",
+    "title": "Jeep Renegade 2022: tudo o que você precisa saber do renovado SUV",
+    "date": "2022-02-10"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/jeep-renegade-2027-agora-e-hibrido-e-traz-novo-visual-veja-preco-consumo-versoes-e-mais/",
+    "title": "Jeep Renegade 2027 é híbrido e traz novo visual: veja consumo, preços, versões e mais",
+    "date": "2026-03-26"
+   }
+  ]
+ },
+ "tcross": {
+  "phases": [
+   "Desenho brasileiro de 2019 com acabamento escuro entre as lanternas.",
+   "Reestilização 2025 com lanternas de novo desenho, régua iluminada e para-choques revistos."
+  ],
+  "hint": "Confira a faixa larga que liga as lanternas e o teto mais reto que o do Nivus.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/t-cross-precos-versoes-novo-suv-volkswagen/",
+    "title": "T-Cross: preços, versões, consumo e impressões do SUV da Volkswagen",
+    "date": "2019-07-22"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/vw-t-cross-2025-versoes-precos/",
+    "title": "VW T-Cross 2025: versões, preços, motor e o que mudou (quase nada)",
+    "date": "2024-05-16"
+   }
+  ]
+ },
+ "gol": {
+  "phases": [
+   "Visual conhecido como G6, ainda vendido em 2016.",
+   "Reestilização G7, com retoques na grade e lanternas. A versão Track antecipou a frente da Saveiro.",
+   "Reestilização G8 com frente mais alta e novos faróis inspirados na Saveiro."
+  ],
+  "hint": "Confira o formato do farol e a tampa curta de hatch. O Voyage tem porta-malas projetado.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/vw-gol-historia-g5-ao-g8/",
+    "title": "[VW Gol] História vitoriosa e repleta de sucessos: do G5 ao G8 e além",
+    "date": "2021-04-13"
+   }
+  ]
+ },
+ "corolla": {
+  "phases": [
+   "11ª geração com frisos da grade entrando nos faróis.",
+   "Reestilização 2018 com faróis mais estreitos e nova parte inferior da frente.",
+   "12ª geração na linha 2020 com grande boca inferior e lanternas horizontais.",
+   "Retoque 2024 com grade em colmeia no lugar dos frisos horizontais. A GLi manteve o desenho anterior."
+  ],
+  "hint": "Sedã de teto baixo. Confira a entrada de ar inferior e a ponta interna dos faróis.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/corolla-2015-10-fatos-boa-opcao-de-carro-usado/",
+    "title": "Corolla 2015: 10 fatos sobre essa boa opção de carro usado",
+    "date": "2021-09-16"
+   },
+   {
+    "url": "https://www.autoo.com.br/toyota-corolla-2018-parte-de-r-69690/",
+    "title": "Toyota Corolla 2018 parte de R$ 69.690",
+    "date": "2017-03-16"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-corolla-2020-lancamento/",
+    "title": "Novo Corolla é lançado e custa a partir de R$ 99.990, híbrido, R$ 124.990",
+    "date": "2019-09-03"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-corolla-2024/",
+    "title": "Toyota Corolla 2024 ficou mais econômico e mais caro",
+    "date": "2023-09-21"
+   }
+  ]
+ },
+ "hrv": {
+  "phases": [
+   "Primeiro desenho brasileiro com teto descendente e lanternas altas nas laterais.",
+   "Reestilização 2019 com grade alargada e luzes de novo desenho.",
+   "Nova geração na linha 2023 com capô mais alto e lanternas ligadas por uma faixa.",
+   "Retoque 2026 na grade e nos para-choques."
+  ],
+  "hint": "A maçaneta da porta de trás fica alta, junto à janela lateral.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/honda-hr-v-2019-versoes-precos/",
+    "title": "Honda HR-V 2019: confira preços, versões e conteúdos",
+    "date": "2018-10-23"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-honda-hr-v-2023-precos-versoes-fotos-video-equipamentos/",
+    "title": "[VÍDEO] JÁ DIRIGIMOS: Novo HR-V se torna referência em segurança",
+    "date": "2022-07-01"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-hr-v-aspirado-2026/",
+    "title": "Avaliação: Honda HR-V 2026 aspirado ainda é bom negócio?",
+    "date": "2025-12-07"
+   }
+  ]
+ },
+ "tracker": {
+  "phases": [
+   "2ª geração brasileira com faróis grandes e carroceria alta.",
+   "Reestilização 2017 com faróis mais finos e grade revista.",
+   "Nova geração na linha 2021, de perfil mais baixo e alongado.",
+   "Reestilização 2026 com iluminação dianteira em dois níveis e novas lanternas."
+  ],
+  "hint": "Siga a linha ascendente sob as janelas laterais e confira se os faróis estão em um ou dois níveis.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-chevrolet-tracker/",
+    "title": "Carro usado: 10 fatos sobre o Chevrolet Tracker 1.4 turbo",
+    "date": "2025-04-12"
+   },
+   {
+    "url": "https://www.autoo.com.br/novo-chevrolet-tracker-2017-vai-partir-de-r-79990/",
+    "title": "Novo Chevrolet Tracker 2017 vai partir de R$ 79.990",
+    "date": "2016-11-18"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-tracker-2021-precos-versoes-motores-consumo/",
+    "title": "Novo Tracker: preços, versões, motores turbo, consumo e fotos",
+    "date": "2020-03-16"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-tracker-2026-lancamento/",
+    "title": "Chevrolet Tracker 2026: o que mudou, consumo, potência, correia banhada a óleo",
+    "date": "2025-07-15"
+   }
+  ]
+ },
+ "onixplus": {
+  "phases": [
+   "Sedã da nova família Onix lançado em 2019, com teto que desce em direção à tampa curta.",
+   "Reestilização 2026 com para-choque dianteiro revisto e lanternas escurecidas."
+  ],
+  "hint": "A traseira do sedã se prolonga além do vidro, com tampa de porta-malas separada.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/novo-onix-novo-onix-plus-preco-versoes-equipamentos-motor/",
+    "title": "Novo Onix custa a partir de R$ 48.490, confira preços de toda linha",
+    "date": "2019-09-12"
+   },
+   {
+    "url": "https://www.autoo.com.br/chevrolet-onix-plus-2026-precos-pecas-consumo-e-equipamentos-do-seda/",
+    "title": "Chevrolet Onix Plus 2026: preços, peças, consumo e equipamentos do sedã",
+    "date": "2025-09-27"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-onix-2026-precos-consumo/",
+    "title": "Chevrolet Onix 2026 ganha correia dentada mais resistente",
+    "date": "2025-08-12"
+   }
+  ]
+ },
+ "saveiro": {
+  "phases": [
+   "3ª geração com frente próxima à do Gol antes da atualização de 2016.",
+   "Reestilização 2017 com a frente elevada e dois vincos no capô.",
+   "Reestilização 2024 com faróis mais finos, novo friso da grade e mudanças nas lanternas."
+  ],
+  "hint": "Na cabine dupla, conte as portas. A Saveiro tem duas portas longas e janelas laterais atrás delas.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-vw-saveiro-cross-2025/",
+    "title": "Carro usado: 9 fatos sobre a VW Saveiro Cross 2015",
+    "date": "2025-08-16"
+   },
+   {
+    "url": "https://www.autoo.com.br/saveiro-se-descola-do-gol-e-ganha-facelift/",
+    "title": "Saveiro se descola do Gol e ganha facelift",
+    "date": "2016-03-16"
+   },
+   {
+    "url": "https://www.autoo.com.br/saveiro-muda-pouco-e-abre-caminho-para-a-rival-strada/",
+    "title": "Saveiro muda pouco e abre caminho para a rival Strada",
+    "date": "2023-08-25"
+   }
+  ]
+ },
+ "hilux": {
+  "phases": [
+   "8ª geração com capô alto e grade larga de barras horizontais.",
+   "Reestilização 2019 com alterações na frente e no desenho das rodas conforme a versão.",
+   "Reestilização 2021 com capô, faróis, grade e lanternas redesenhados."
+  ],
+  "hint": "Veja o contorno da grade central e a posição das lanternas verticais nas extremidades da caçamba.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-toyota-hilux/",
+    "title": "Toyota Hilux não é isso tudo? Veja alguns fatos sobre a picape mais vendida",
+    "date": "2025-11-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-hilux-2019-precos-versoes/",
+    "title": "Tudo sobre a Toyota Hilux 2019: preços, versões, consumo",
+    "date": "2018-08-27"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-hilux-2021-reestilizacao-motor-mais-potente/",
+    "title": "Toyota Hilux 2021 recebe reestilização e motor a diesel mais potente",
+    "date": "2020-11-17"
+   }
+  ]
+ },
+ "kicks": {
+  "phases": [
+   "1ª geração com grade em V e lanternas em forma de bumerangue.",
+   "Reestilização 2022 com V ampliado e faróis estreitos.",
+   "2ª geração na linha 2026, maior e com luzes em níveis. O desenho anterior permaneceu no Kicks Play."
+  ],
+  "hint": "Procure o efeito de teto flutuante no encontro do último vidro com a coluna traseira.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-nissan-kicks-2018/",
+    "title": "Carro usado: 10 fatos sobre o Nissan Kicks 2018",
+    "date": "2025-08-09"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-kicks-2022-reestilizacao-equipamentos-precos/",
+    "title": "Nissan Kicks 2022 exibe reestilização e novos equipamentos",
+    "date": "2021-02-25"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-kicks-2026-preco-versoes/",
+    "title": "Novo Nissan Kicks 2026: maior, mais sofisticado e mais caro",
+    "date": "2025-06-18"
+   }
+  ]
+ },
+ "ka": {
+  "phases": [
+   "3ª geração de cinco portas com grade de filetes horizontais.",
+   "Reestilização 2019 com grade e para-choques revistos. A Freestyle tem proteção plástica nas laterais."
+  ],
+  "hint": "Hatch de tampa curta e grade hexagonal alta. Compare a janela da porta traseira com a do Ka Sedan.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-ford-ka-2015/",
+    "title": "Carro usado: 10 fatos sobre o Ford Ka 2015",
+    "date": "2025-04-05"
+   },
+   {
+    "url": "https://www.autoo.com.br/ford-ka-2019-ganha-novo-visual-e-versao-freestyle/",
+    "title": "Ford Ka 2019 ganha novo visual e versão Freestyle",
+    "date": "2018-01-31"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-ford-ka-2020/",
+    "title": "Carro usado: 10 fatos sobre o Ford Ka 2020",
+    "date": "2026-10-10"
+   }
+  ]
+ },
+ "hb20s": {
+  "phases": [
+   "1ª geração reestilizada para 2016 com nova grade e para-choque.",
+   "2ª geração apresentada em 2019, com teto arqueado e traseira mais baixa.",
+   "Grade em cascata nas versões de topo com turbo na linha 2021.",
+   "Reestilização 2023 com nova frente e lanternas ligadas sobre a tampa."
+  ],
+  "hint": "Confira o volume saliente do porta-malas e a posição das lanternas em relação à tampa do sedã.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/a-partir-de-r-37-mil-bem-equipado-seda-hyundai-hb20s-usado-e-bom-negocio/",
+    "title": "A partir de R$ 37 mil: bem equipado, sedã Hyundai HB20S usado é bom negócio",
+    "date": "2023-07-12"
+   },
+   {
+    "url": "https://www.autoo.com.br/alegando-procura-elevada-hyundai-antecipa-chegada-ao-mercado-do-novo-hb20s/",
+    "title": "Alegando procura elevada, Hyundai antecipa chegada ao mercado do novo HB20S",
+    "date": "2019-10-23"
+   },
+   {
+    "url": "https://www.autoo.com.br/hb20-e-hb20s-com-motor-10-turbo-estreiam-linha-2021-trazendo-nova-grade-dianteira/",
+    "title": "HB20 e HB20S com motor 1.0 turbo estreiam linha 2021 trazendo nova grade dianteira",
+    "date": "2020-10-01"
+   },
+   {
+    "url": "https://www.autoo.com.br/hyundai-hb20s-2023-comeca-a-ser-vendido-em-5-versoes-e-parte-de-r-85890/",
+    "title": "Hyundai HB20S 2023 começa a ser vendido em 5 versões e parte de R$ 85.890",
+    "date": "2022-08-17"
+   }
+  ]
+ },
+ "s10": {
+  "phases": [
+   "2ª geração com grade dividida e faróis grandes antes da linha 2017.",
+   "Reestilização 2017 com novo capô e grade estendida até os faróis.",
+   "Reestilização 2021 com mudanças de grade e para-choque. A High Country tem frente própria.",
+   "Reestilização 2025 com faróis finos e para-choque redesenhado."
+  ],
+  "hint": "Compare a barra central da grade e o desenho dos faróis. A inscrição na frente varia por versão.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/mesmo-com-melhorias-s10-2017-nao-fica-mais-cara/",
+    "title": "Mesmo com melhorias, S10 2017 não fica mais cara",
+    "date": "2016-05-05"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-s10-2021-precos-novidades/",
+    "title": "Nova S10 é revelada: veja preços e principais novidades",
+    "date": "2020-07-28"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nova-chevrolet-s10-2025-imagens-reveladas/",
+    "title": "S10 se inspira na Chevrolet Colorado para brigar no mercado das médias",
+    "date": "2024-04-02"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-s10-2025-precos-motor/",
+    "title": "Chevrolet S10 2025 parte de R$ 281.190, veja as mudanças",
+    "date": "2024-04-05"
+   }
+  ]
+ },
+ "sandero": {
+  "phases": [
+   "2ª geração brasileira com lanternas restritas às laterais.",
+   "Reestilização 2020 com nova frente e lanternas que avançam sobre a tampa."
+  ],
+  "hint": "Compare a traseira quase vertical com a do Logan e veja se as lanternas avançam sobre a tampa.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/renault-sandero-2020-parte-de-r-47-mil/",
+    "title": "Renault Sandero 2020 parte de R$ 47 mil",
+    "date": "2019-07-24"
+   }
+  ]
+ },
+ "nivus": {
+  "phases": [
+   "Desenho original de 2020 com perfil de cupê e faixa escura traseira.",
+   "Reestilização 2025 com faróis mais finos, novas tomadas de ar e luzes traseiras revistas."
+  ],
+  "hint": "Teto arqueado e vidro traseiro mais inclinado que o do T-Cross.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/vw-nivus-lancamento/",
+    "title": "VW Nivus: tudo o que foi revelado em lançamento mundial",
+    "date": "2020-05-28"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/vw-lanca-nivus-2025-gts/",
+    "title": "VW lança Nivus 2025 e confirma versão GTS",
+    "date": "2024-10-15"
+   }
+  ]
+ },
+ "cronos": {
+  "phases": [
+   "Desenho de 2018 com emblema circular na grade.",
+   "Atualização 2021 com inscrição FIAT.",
+   "Retoque 2023 com nova grade frontal.",
+   "Reestilização 2026 com blocos em relevo na grade e novo para-choque."
+  ],
+  "hint": "Compare as lanternas estreitas nas pontas da tampa e a extensão traseira de sedã.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-fiat-cronos-2023/",
+    "title": "Carro usado: 10 fatos sobre o Fiat Cronos 1.3 CVT 2023",
+    "date": "2025-06-02"
+   },
+   {
+    "url": "https://www.autoo.com.br/apos-argo-e-mobi-fiat-cronos-2021-estreia-com-nova-identidade-da-marca/",
+    "title": "Após Argo e Mobi, Fiat Cronos 2021 estreia com nova identidade da marca",
+    "date": "2020-11-17"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-cronos-2026/",
+    "title": "Fiat Cronos 2026: o que mudou, versões, preços, equipamentos",
+    "date": "2025-04-23"
+   }
+  ]
+ },
+ "prisma": {
+  "phases": [
+   "2ª geração de frente mais alta, incluindo versões de entrada Joy.",
+   "Reestilização 2017 com frente mais baixa e tampa traseira modificada. Confira o emblema para separar o Joy Plus."
+  ],
+  "hint": "A dianteira lembra a do Onix de 1ª geração, mas a traseira é de sedã com tampa curta.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/onix-2017-mais-barato-sai-por-r-449-mil-prisma-por-r-537-mil/",
+    "title": "Onix 2017 mais barato sai por R$ 44,9 mil, Prisma, por R$ 53,7 mil",
+    "date": "2016-07-26"
+   },
+   {
+    "url": "https://www.autoo.com.br/adeus-prisma-nome-deixara-de-ser-usado-pela-gm-no-brasil/",
+    "title": "Adeus, Prisma: nome deixará de ser usado pela GM no Brasil",
+    "date": "2019-09-15"
+   }
+  ]
+ },
+ "virtus": {
+  "phases": [
+   "Desenho inicial de frente compartilhada com o Polo e entre-eixos alongado.",
+   "Reestilização 2023 com capô elevado, grade mais vertical e nome ao centro da tampa."
+  ],
+  "hint": "Veja a distância entre as portas traseiras e o eixo traseiro e a tampa saliente de sedã.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-virtus-2020/",
+    "title": "Carro usado: 9 fatos sobre o Volkswagen Virtus 2020",
+    "date": "2026-09-12"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/volkswagen-virtus-2023-preco-versoes/",
+    "title": "Volkswagen Virtus 2023 melhora onde o Polo não melhorou",
+    "date": "2023-02-03"
+   }
+  ]
+ },
+ "corollacross": {
+  "phases": [
+   "Desenho original de grade larga com moldura marcada.",
+   "Reestilização 2025 com pequenos furos hexagonais integrados ao para-choque em boa parte da gama."
+  ],
+  "hint": "O teto alto e a tampa quase vertical distinguem o SUV do Corolla sedã.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-corolla-cross-versoes-precos-equipamentos-video-e-fotos/",
+    "title": "Corolla Cross aposta no nome para encarar Compass e Taos",
+    "date": "2021-03-11"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-corolla-cross-2025/",
+    "title": "Toyota Corolla Cross 2025 melhora onde mais precisava",
+    "date": "2024-04-23"
+   }
+  ]
+ },
+ "ranger": {
+  "phases": [
+   "Geração lançada em 2012, com faróis de contorno largo.",
+   "Reestilização 2017 com frente mais vertical e faróis estreitos.",
+   "Retoque 2020 na grade e no para-choque dianteiro.",
+   "Nova geração na linha 2024 com dianteira mais larga e luzes em C."
+  ],
+  "hint": "Veja o recorte externo do farol em relação à grande grade e o degrau ao lado da caçamba.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/com-visual-renovado-picape-ranger-2017-chega-a-partir-de-r-99500/",
+    "title": "Com visual renovado, picape Ranger 2017 chega a partir de R$ 99.500",
+    "date": "2016-04-11"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ford-ranger-2020-tem-retoques-discretos-e-melhorias-na-suspensao/",
+    "title": "Ford Ranger 2020 tem retoques no visual e na suspensão",
+    "date": "2019-06-25"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ford-ranger-2024/",
+    "title": "Nova Ranger chega com V6 250 cv e preços que vão até R$ 340 mil",
+    "date": "2023-06-22"
+   }
+  ]
+ },
+ "pulse": {
+  "phases": [
+   "Desenho inicial com faróis estreitos e grade larga de letras FIAT.",
+   "Reestilização 2026 com nova grade frontal e desenhos de rodas conforme a versão."
+  ],
+  "hint": "Compare o vidro traseiro curto e o teto quase reto com o caimento longo do Fastback.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-pulse-chega-ao-mercado/",
+    "title": "Fiat Pulse chega ao mercado com forte apelo de estilo e preço",
+    "date": "2021-10-22"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-pulse-2026-lancamento/",
+    "title": "Fiat Pulse 2026 é lançado com design mais arrojado e retorno da versão 1.3 manual",
+    "date": "2025-05-20"
+   }
+  ]
+ },
+ "duster": {
+  "phases": [
+   "1ª geração de para-brisa mais vertical e lanternas altas.",
+   "2ª geração brasileira na linha 2021 com para-brisa mais inclinado e lanternas quase quadradas.",
+   "Atualização Plus 2024 com faróis de LED e novo grafismo das lanternas."
+  ],
+  "hint": "Procure os arcos de roda salientes e a forma das lanternas, altas ou quadradas.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/renault-duster-tech-road-2-0-2015-usado/",
+    "title": "Renault Duster Tech Road 2.0 2015: 10 pontos para observar antes de comprar",
+    "date": "2024-05-27"
+   },
+   {
+    "url": "https://www.autoo.com.br/com-otimas-melhorias-novo-renault-duster-2021-parte-de-r-71790/",
+    "title": "Com ótimas melhorias, novo Renault Duster 2021 parte de R$ 71.790",
+    "date": "2020-03-04"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/renault-duster-plus-2024/",
+    "title": "Renault Duster Plus 2024 recebe 6 airbags e outras melhorias",
+    "date": "2023-12-22"
+   }
+  ]
+ },
+ "spin": {
+  "phases": [
+   "Desenho original com placa baixa e faróis grandes.",
+   "Reestilização 2019 com placa na tampa, faróis alongados e lanternas que avançam para o centro.",
+   "Reestilização 2025 com capô mais alto, lanternas maiores e nova tampa traseira."
+  ],
+  "hint": "Monovolume com teto longo e alto. Veja se a placa fica na tampa traseira ou no para-choque.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-chevrolet-spin/",
+    "title": "Carro usado: Chevrolet Spin 1.8 (2013)",
+    "date": "2023-09-16"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nova-spin-2019-precos/",
+    "title": "Evolução da capivara: novo Spin tem preços a partir de R$ 64 mil",
+    "date": "2018-07-05"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/spin-2025-principais-melhorias/",
+    "title": "Spin 2025: veja as principais melhorias do monovolume",
+    "date": "2024-03-30"
+   }
+  ]
+ },
+ "voyage": {
+  "phases": [
+   "Sedã derivado do Gol com frente semelhante à do Fox, anterior à mudança de 2016.",
+   "Reestilização de 2016 com novo capô, grade e faróis.",
+   "Última frente, mais alta e próxima à da Saveiro."
+  ],
+  "hint": "Compare a frente derivada do Gol com o terceiro volume bem definido do porta-malas.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/volkswagen-voyage-historia-recomeco-2008-hoje/",
+    "title": "Volkswagen Voyage: história desde o recomeço, em 2008, até hoje",
+    "date": "2022-01-24"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/vw-gol-historia-g5-ao-g8/",
+    "title": "[VW Gol] História vitoriosa e repleta de sucessos: do G5 ao G8 e além",
+    "date": "2021-04-13"
+   }
+  ]
+ },
+ "fastback": {
+  "phases": [
+   "Desenho original com perfil de cupê e lanternas horizontais finas.",
+   "Reestilização 2026 com frisos verticais na grade e abertura inferior quadriculada."
+  ],
+  "hint": "SUV de teto muito inclinado que termina em uma longa tampa traseira elevada.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-fastback-2023-precos/",
+    "title": "Fiat Fastback estreia em três versões, partindo de R$ 130 mil",
+    "date": "2022-09-14"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-fastback-2026-prceos-versoes/",
+    "title": "Fiat Fastback 2026 melhora acabamento e fica mais equipado",
+    "date": "2025-06-27"
+   }
+  ]
+ },
+ "fox": {
+  "phases": [
+   "Visual da linha 2015 mantido no período, com grade fina e lanternas que entram na tampa."
+  ],
+  "hint": "Hatch alto e curto. Repare na distância entre o para-brisa inclinado e a tampa quase vertical.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/usados-volkswagen-fox-2015/",
+    "title": "10 fatos sobre o Volkswagen Fox 2015 que você deveria saber",
+    "date": "2024-09-21"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/volkswagen-fox-chega-as-lojas-sem-central-multimidia/",
+    "title": "Volkswagen Fox chega às lojas sem central multimídia",
+    "date": "2021-08-09"
+   }
+  ]
+ },
+ "fiorino": {
+  "phases": [
+   "Geração derivada do Novo Uno com frente arredondada.",
+   "Reestilização 2022 com grade maior, para-choque próprio sem pintura e faróis de fundo escuro."
+  ],
+  "hint": "O compartimento de carga fechado sobe acima da cabine e tem duas portas traseiras.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-fiat-fiorino-2015/",
+    "title": "Carro usado: 9 fatos sobre o Fiat Fiorino",
+    "date": "2026-03-14"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-fiorino-2022-precos-versoes-consumo/",
+    "title": "Fiat Fiorino fica mais seguro e ganha praticidade na linha 2022",
+    "date": "2021-12-03"
+   }
+  ]
+ },
+ "yaris": {
+  "phases": [
+   "Hatch da família Yaris nacional com a primeira moldura da entrada inferior de ar.",
+   "Reestilização 2023 com nova entrada de ar e nichos dos faróis de neblina redesenhados."
+  ],
+  "hint": "Hatch de traseira curta com lanternas que contornam as laterais. O sedã tem tampa separada.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-yaris-2023-precos-versoes-motor-equipamentos/",
+    "title": "Toyota Yaris 2023: preços, versões, motor e equipamentos",
+    "date": "2022-01-13"
+   },
+   {
+    "url": "https://www.autoo.com.br/yaris-2023-estreia-so-com-motor-15-novo-visual-e-parte-de-r-92190/",
+    "title": "Yaris 2023 estreia só com motor 1.5, reforça tecnologia e parte de R$ 92.190",
+    "date": "2022-01-13"
+   }
+  ]
+ },
+ "kasedan": {
+  "phases": [
+   "Desenho inicial do sedã chamado Ka+ no Brasil, de grade trapezoidal.",
+   "Atualização 2019 como Ka Sedan, com novos para-choques e desenho interno das lanternas."
+  ],
+  "hint": "Veja o formato da porta de trás e a extensão do porta-malas, ausente no Ka hatch.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/ford-ka-sedan-preco-avaliacao/",
+    "title": "Ford Ka Sedan 2019: preços, câmbio automático e desempenho",
+    "date": "2018-12-11"
+   },
+   {
+    "url": "https://www.autoo.com.br/teste-ford-ka-sedan-titanium-15-automatico-2019/",
+    "title": "Teste: Ford Ka Sedan Titanium 1.5 automático 2019",
+    "date": "2019-04-24"
+   }
+  ]
+ },
+ "versa": {
+  "phases": [
+   "1ª geração brasileira de teto alto, mantida por um período como V-Drive.",
+   "2ª geração de perfil mais baixo e grade com V cromado.",
+   "Reestilização 2024 com grade maior, sem o V cromado ao redor do emblema."
+  ],
+  "hint": "Observe o contorno da grade e se há uma faixa escura atravessando a coluna do vidro traseiro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-versa-2018/",
+    "title": "Carro usado: 10 fatos sobre o Nissan Versa 2018",
+    "date": "2026-09-26"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-versa-2021-preco-versoes-equipamentos-fotos-video-avaliacao/",
+    "title": "Novo Versa tem bons argumentos para encarar Virtus e Onix Plus",
+    "date": "2020-10-28"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-versa-2024/",
+    "title": "Nissan Versa 2024 ganha reforço na segurança e em tecnologia",
+    "date": "2023-06-22"
+   }
+  ]
+ },
+ "montana": {
+  "phases": [
+   "2ª geração derivada do Agile, cabine simples de duas portas.",
+   "3ª geração na linha 2023 com cabine dupla de quatro portas e luzes em dois níveis."
+  ],
+  "hint": "Conte as portas e veja se os faróis são divididos em dois andares.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/montana-e-uma-das-5-boas-picapes-flex-usadas-para-comprar-por-ate-r-40-mil/",
+    "title": "Quer gastar pouco? Montana usada é uma das 5 picapes flex por até R$ 40 mil",
+    "date": "2024-08-16"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-chevrolet-montana/",
+    "title": "Carro usado: 10 fatos sobre a nova Chevrolet Montana",
+    "date": "2025-11-01"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nova-chevrolet-montana-2023/",
+    "title": "Nova Montana 2023: guiamos a picape para quem não precisa de picape",
+    "date": "2023-02-08"
+   }
+  ]
+ },
+ "city": {
+  "phases": [
+   "Geração anterior à atualização de 2018, com vinco diagonal marcante nas portas.",
+   "Reestilização 2018 com grade, para-choques e luzes revistos.",
+   "Nova geração apresentada em 2021, mais comprida e com faróis finos.",
+   "Reestilização 2025 com grade e para-choques próprios para o sedã."
+  ],
+  "hint": "Observe a barra que une os faróis e a saliência do porta-malas do sedã, ausente no hatch.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/city-2018-precos/",
+    "title": "Honda City 2018 tem preços entre R$ 61 mil e R$ 83,4 mil",
+    "date": "2018-02-01"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/honda-city-hatch-sedan-precos-equipamentos-fotos-consumo/",
+    "title": "Honda City chega como sedã e hatch e coloca fim a Civic e Fit",
+    "date": "2021-11-18"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/honda-lanca-city-2025/",
+    "title": "Honda lança City 2025 partindo de R$ 117.500",
+    "date": "2024-10-31"
+   }
+  ]
+ },
+ "ecosport": {
+  "phases": [
+   "2ª geração de grade frontal dividida e faróis estreitos.",
+   "Reestilização 2018 com grade única maior e novo desenho de faróis."
+  ],
+  "hint": "Veja a tampa traseira de abertura lateral. Muitas versões levam o estepe por fora.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/ford-ecosport-2015-usado/",
+    "title": "Carro usado: 10 fatos sobre o Ford EcoSport 2015",
+    "date": "2024-11-13"
+   },
+   {
+    "url": "https://www.autoo.com.br/teste-ford-ecosport-2018-freestyle-automatico/",
+    "title": "Teste: Ford EcoSport 2018 FreeStyle automático",
+    "date": "2017-07-27"
+   }
+  ]
+ },
+ "sw4": {
+  "phases": [
+   "Desenho da geração brasileira de 2016 com faróis estreitos e molduras altas na grade.",
+   "Reestilização 2021 com nova grade, faróis e para-choques."
+  ],
+  "hint": "SUV com teto alto até a traseira e vidro lateral após a segunda porta. A Hilux tem caçamba.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/hilux-2020-e-sw4-equipamentos-precos/",
+    "title": "SW4 e Hilux 2020 ganham equipamentos, mas preços sobem",
+    "date": "2019-07-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-sw4-2021/",
+    "title": "Toyota SW4 2021 recebe novidades semelhantes às da ‘irmã’ Hilux",
+    "date": "2020-11-24"
+   }
+  ]
+ },
+ "uno": {
+  "phases": [
+   "Novo Uno com frente atualizada em 2014 e lanternas altas.",
+   "Retoque 2017 com grade e para-choques modificados."
+  ],
+  "hint": "Carroceria curta com cantos arredondados e lanternas verticais ao lado do vidro traseiro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-uno-2017/",
+    "title": "Fiat lança Uno 2017 para marcar posição entre os compactos",
+    "date": "2016-09-16"
+   },
+   {
+    "url": "https://www.autoo.com.br/veja-os-precos-e-versoes-do-fiat-uno-2017/",
+    "title": "Veja os preços e versões do Fiat Uno 2017",
+    "date": "2016-09-15"
+   }
+  ]
+ },
+ "208": {
+  "phases": [
+   "1ª geração de faróis curvos, antes da atualização de 2016.",
+   "Reestilização da 1ª geração em 2016 com grade e para-choque revistos.",
+   "2ª geração de perfil mais baixo com faixa escura unindo as lanternas.",
+   "Reestilização 2025 com novo escudo do leão e três garras luminosas nas versões equipadas."
+  ],
+  "hint": "Veja o desenho de garras nas luzes traseiras e quantas faixas verticais aparecem na frente.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-9-peugeot-208-2013-a-2020/",
+    "title": "Carro usado: 9 fatos sobre o Peugeot 208 (2013 a 2020)",
+    "date": "2026-05-30"
+   },
+   {
+    "url": "https://www.autoo.com.br/novo-208-entenda-porque-a-peugeot-manteve-o-motor-velho/",
+    "title": "Novo 208: entenda porque a Peugeot manteve o motor velho",
+    "date": "2020-07-24"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/peugeot-208-gt-2025/",
+    "title": "Peugeot 208 GT 2025 estreia a nova face do leão",
+    "date": "2024-09-08"
+   }
+  ]
+ },
+ "civic": {
+  "phases": [
+   "9ª geração de sedã com porta-malas bem definido.",
+   "10ª geração com teto em arco, cauda curta e lanternas em C.",
+   "Retoque 2020 na frente, rodas e friso traseiro.",
+   "11ª geração híbrida no Brasil com capô comprido, faróis estreitos e lanternas horizontais."
+  ],
+  "hint": "Compare o arco do teto e a forma das lanternas. As lanternas em C marcam a 10ª geração.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/honda-civic-10-melhores-usados/",
+    "title": "Quer um Honda Civic? Veja os 10 melhores usados que você pode comprar",
+    "date": "2021-09-08"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/honda-civic-2020-precos-versoes/",
+    "title": "Honda lança Civic 2020 com leve retoque frontal e nova versão",
+    "date": "2019-08-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-honda-civic-hibrido-2023/",
+    "title": "Novo Honda Civic Híbrido eleva os sedãs a um patamar superior",
+    "date": "2023-03-13"
+   }
+  ]
+ },
+ "logan": {
+  "phases": [
+   "2ª geração nacional de perfil alto e grande terceiro volume.",
+   "Atualização 2020 com frente revista e maior altura do solo nas versões CVT."
+  ],
+  "hint": "Sedã de teto alto e porta-malas destacado. No Sandero, a tampa inclui o vidro traseiro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-renault-logan/",
+    "title": "Carro usado: 10 fatos sobre o Renault Logan",
+    "date": "2026-05-09"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-renault-logan-2020-iconic-cvt/",
+    "title": "[Avaliação] Renault Logan Iconic: contradições de um sedã",
+    "date": "2020-04-20"
+   },
+   {
+    "url": "https://www.autoo.com.br/renault-sandero-2020-parte-de-r-47-mil/",
+    "title": "Renault Sandero 2020 parte de R$ 47 mil",
+    "date": "2019-07-24"
+   }
+  ]
+ },
+ "tera": {
+  "phases": [
+   "Desenho lançado em 2025 com carroceria compacta, faróis finos e arcos das rodas destacados."
+  ],
+  "hint": "Observe o vinco nos para-lamas traseiros e o painel horizontal que liga as lanternas.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/volkswagen-tera-2026-precos-versoes-consumo-e-equipamentos/",
+    "title": "Volkswagen Tera 2026: preços, versões, consumo e equipamentos",
+    "date": "2025-06-02"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/vw-tera-fotos-e-detalhes/",
+    "title": "VW Tera: fotos e detalhes do novo SUV compacto brasileiro",
+    "date": "2025-03-03"
+   }
+  ]
+ },
+ "etios": {
+  "phases": [
+   "Desenho inicial de entrada de ar pequena sob o emblema.",
+   "Frente da versão Platinum estendida à linha 2018 com nova grade e para-choques."
+  ],
+  "hint": "Hatch com lanternas altas nos cantos do vidro traseiro e teto quase reto.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-toyota-etios-2015/",
+    "title": "Carro usado: 10 fatos sobre o Toyota Etios 2015",
+    "date": "2026-04-18"
+   },
+   {
+    "url": "https://www.autoo.com.br/toyota-etios-2018-chega-as-lojas/",
+    "title": "Toyota Etios 2018 chega às lojas",
+    "date": "2017-01-24"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-toyota-etios-2018/",
+    "title": "Carro usado: 10 fatos sobre o Toyota Etios 2018",
+    "date": "2025-02-11"
+   }
+  ]
+ },
+ "yarissedan": {
+  "phases": [
+   "Sedã nacional com faróis alongados e traseira prolongada em relação ao hatch.",
+   "Reestilização 2023 com novo contorno da entrada inferior de ar e das luzes de neblina."
+  ],
+  "hint": "Porta-malas separado do vidro. Compare o prolongamento do teto e o recorte das lanternas.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-10-fatos-sobre-o-toyota-yaris-sedan/",
+    "title": "Carro usado: 10 fatos sobre o Toyota Yaris Sedan",
+    "date": "2026-09-19"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-yaris-2023-precos-versoes-motor-equipamentos/",
+    "title": "Toyota Yaris 2023: preços, versões, motor e equipamentos",
+    "date": "2022-01-13"
+   }
+  ]
+ },
+ "dolphinmini": {
+  "phases": [
+   "Hatch elétrico de cinco portas com faróis angulares, capô curto e lanternas em faixa."
+  ],
+  "hint": "Mais curto e anguloso que o Dolphin. Compare a coluna traseira larga e o vidro da última porta.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/byd-dolphin-mini-2026-precos-pecas-consumo-e-equipamentos/",
+    "title": "BYD Dolphin Mini 2026: preços, peças, consumo e equipamentos",
+    "date": "2025-07-28"
+   },
+   {
+    "url": "https://www.autoo.com.br/byd-dolphin-mini-2027-confira-precos-pecas-consumo-e-equipamentos-do-hatch-eletrico/",
+    "title": "BYD Dolphin Mini 2027: confira preços, peças, consumo e equipamentos do hatch elétrico",
+    "date": "2026-09-23"
+   }
+  ]
+ },
+ "oroch": {
+  "phases": [
+   "Duster Oroch original com grade compartilhada com o SUV.",
+   "Reestilização 2023 como Oroch, com grade e para-choque novos, além de mudanças nos apliques."
+  ],
+  "hint": "Dianteira da família Duster, com cabine dupla e caçamba aberta atrás das quatro portas.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/renault-duster-oroch-a-picape-que-faltava/",
+    "title": "Renault Duster Oroch: a picape que faltava",
+    "date": "2015-11-20"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-visual-e-motor-turbo-dao-folego-a-renault-oroch/",
+    "title": "Novo visual e motor turbo dão fôlego à Renault Oroch",
+    "date": "2022-04-15"
+   }
+  ]
+ },
+ "fit": {
+  "phases": [
+   "3ª geração com grande vinco lateral e lanternas junto ao vidro traseiro.",
+   "Reestilização 2018 com para-choques mais salientes e novas extensões das lanternas na tampa."
+  ],
+  "hint": "Procure o para-brisa longo, a pequena janela triangular dianteira e as lanternas altas.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/honda-fit-2018-chega-com-mais-tecnologia/",
+    "title": "Honda Fit 2018 chega às concessionárias a partir de R$ 58.770",
+    "date": "2017-09-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/honda-fit-2018-precos-desempenho/",
+    "title": "Honda Fit 2018: preços, versões e primeiras impressões",
+    "date": "2017-09-25"
+   }
+  ]
+ },
+ "tiggo7": {
+  "phases": [
+   "Primeiro Tiggo 7 brasileiro de faróis curvos e lanternas separadas.",
+   "Nova geração Pro apresentada em 2021 com grade pontilhada e lanternas interligadas.",
+   "Reestilização 2027 das versões Sport e Pro com faróis, lanternas e para-choques redesenhados."
+  ],
+  "hint": "Veja o formato do último vidro lateral e se as lanternas estão unidas por uma faixa.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/tiggo-7-suv-caoa-chery-lancamento/",
+    "title": "Caoa Chery Tiggo 7 é visto em São Paulo pouco antes do lançamento",
+    "date": "2019-02-07"
+   },
+   {
+    "url": "https://www.autoo.com.br/andamos-novo-caoa-chery-tiggo-7-pro-fecha-o-ano-em-grande-estilo/",
+    "title": "Andamos: novo CAOA Chery Tiggo 7 Pro fecha o ano em grande estilo",
+    "date": "2021-12-16"
+   },
+   {
+    "url": "https://www.autoo.com.br/novo-tiggo-7-muda-bastante-para-defender-posio-conquistada-no-brasil/",
+    "title": "Novo Tiggo 7 muda bastante e tem preço inesperado para defender posição conquistada no Brasil",
+    "date": "2026-08-26"
+   }
+  ]
+ },
+ "c3": {
+  "phases": [
+   "2ª geração de perfil arredondado, com para-brisa panorâmico em certas versões.",
+   "3ª geração nacional lançada em 2022, mais alta e com faróis divididos em dois níveis."
+  ],
+  "hint": "Confira se o teto é arredondado ou reto e se as duas barras do emblema se estendem até os faróis.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/historia-citroen-c3/",
+    "title": "Citroën C3: conheça o histórico do compacto francês",
+    "date": "2022-08-25"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-citroen-c3-2023-precos-versoes-videos-fotos-motor-consumo/",
+    "title": "[VÍDEO] Com novo C3, Citroën tem ambição de liderar mercado – análise completa",
+    "date": "2022-08-30"
+   }
+  ]
+ },
+ "tiggo5x": {
+  "phases": [
+   "SUV compacto de grade contornada e lanternas separadas.",
+   "Atualização Pro de 2022 com nova grade, rodas e para-choques.",
+   "Reestilização 2027 com grade em relevo e barra de LED entre as lanternas."
+  ],
+  "hint": "Observe o encontro das lanternas com a tampa e o desenho da coluna final ao lado do vidro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/chery-tiggo-5x-chega-ao-brasil/",
+    "title": "Caoa Chery Tiggo 5X chega com preços a partir de R$ 86.990",
+    "date": "2018-12-12"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/caoa-chery-tiggo-5x-pro-preco-equipamentos-fotos-video/",
+    "title": "[Vídeo] Caoa Chery Tiggo 5X Pro: confira preço e equipamentos",
+    "date": "2022-02-17"
+   },
+   {
+    "url": "https://www.autoo.com.br/caoa-chery-lanca-linha-2027-do-tiggo-5x-saiba-precos-e-detalhes/",
+    "title": "Caoa Chery lança linha 2027 do Tiggo 5X, saiba preços e detalhes",
+    "date": "2026-02-24"
+   }
+  ]
+ },
+ "up": {
+  "phases": [
+   "Desenho original de frente lisa e faróis curtos.",
+   "Reestilização 2018 com vincos laterais no capô, novos faróis e grade revista."
+  ],
+  "hint": "A tampa quase vertical tem lanternas altas junto às bordas do vidro. Veja o tamanho diminuto do capô.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/com-pequenas-mudancas-vw-up-2018-estreia-por-r-37990/",
+    "title": "Com pequenas mudanças, VW up! 2018 estreia por R$ 37.990",
+    "date": "2017-04-17"
+   },
+   {
+    "url": "https://www.autoo.com.br/menos-de-r-30-mil-vw-up-usado-e-hatch-economico-e-com-bom-desempenho/",
+    "title": "Menos de R$ 30 mil: VW Up! usado é hatch econômico e com bom desempenho",
+    "date": "2024-03-04"
+   }
+  ]
+ },
+ "havalh6": {
+  "phases": [
+   "SUV original no Brasil com grade que se mistura ao para-choque.",
+   "Carroceria GT com teto descendente e traseira própria.",
+   "Atualização 2026 das versões SUV com grade mais delimitada e friso sob os retrovisores."
+  ],
+  "hint": "Compare o contorno da grade e a caída do teto. O GT tem perfil de cupê mais acentuado.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/gwm-haval-h6-hev-phev-gt-precos-equipamentos-consumo-motor/",
+    "title": "Haval H6 tem preço e equipamentos para incomodar Compass e Corolla Cross",
+    "date": "2023-03-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/gwm-haval-h6-2026/",
+    "title": "GWM Haval H6 2026 recebe melhorias vindas do Wey 07",
+    "date": "2025-11-17"
+   }
+  ]
+ },
+ "amarok": {
+  "phases": [
+   "1ª geração sul-americana com a frente original.",
+   "Reestilização de 2016 com novos para-choques e frisos da grade.",
+   "Reestilização 2025 com novo conjunto de faróis e assinatura de luz que avança pela grade."
+  ],
+  "hint": "Picape com arcos de roda salientes e grade horizontal de emblema VW central.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/nova-amarok-chega-as-lojas-mas-motor-v6-fica-para-2017/",
+    "title": "Nova Amarok chega às lojas, mas motor V6 fica para 2017",
+    "date": "2016-11-04"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-amarok-2024/",
+    "title": "Carro usado: 10 fatos sobre a Volkswagen Amarok 2024",
+    "date": "2025-11-29"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/vw-amarok-2025/",
+    "title": "Amarok 2025 é a picape para quem não abre mão de potência",
+    "date": "2024-10-21"
+   }
+  ]
+ },
+ "master": {
+  "phases": [
+   "Geração brasileira de faróis grandes e alongados para cima.",
+   "Reestilização 2023 com grade mais alta e faróis menores e mais horizontais."
+  ],
+  "hint": "Furgão alto com para-brisa grande e portas traseiras verticais. Há versões com janelas e com laterais fechadas.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/renault-master-ganha-novo-visual-e-mais-potencia-na-linha-2023/",
+    "title": "Renault Master ganha novo visual e mais potência na linha 2023",
+    "date": "2022-01-26"
+   }
+  ]
+ },
+ "etiossedan": {
+  "phases": [
+   "Sedã da família Etios com teto reto e porta-malas longo.",
+   "Frente da versão Platinum aplicada à linha 2018 com grade e para-choques modificados."
+  ],
+  "hint": "O porta-malas é alto e saliente, com lanternas baixas nas laterais. No hatch elas ficam junto ao vidro.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/toyota-etios-seda-platinum-mostra-a-importancia-de-um-bom-motor/",
+    "title": "Toyota Etios Sedã Platinum mostra a importância de um bom motor",
+    "date": "2016-11-22"
+   },
+   {
+    "url": "https://www.autoo.com.br/toyota-etios-2018-chega-as-lojas/",
+    "title": "Toyota Etios 2018 chega às lojas",
+    "date": "2017-01-24"
+   }
+  ]
+ },
+ "wrv": {
+  "phases": [
+   "1ª geração brasileira com para-brisa inclinado e caixas de roda protegidas.",
+   "Reestilização 2021 com grade horizontal, novos faróis e para-choques.",
+   "Nova geração brasileira com frente mais alta e carroceria de linhas retas."
+  ],
+  "hint": "Compare o comprimento do capô e a forma da coluna dianteira. O primeiro WR-V tem o perfil do Fit.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/honda-wr-v-2021-versoes-precos-equipamentos-fotos/",
+    "title": "Honda WR-V 2021 ganha nova versão de entrada, retoques visuais e mais segurança",
+    "date": "2020-09-17"
+   },
+   {
+    "url": "https://www.autoo.com.br/honda-wr-v-2027-confira-precos-pecas-consumo-e-equipamentos-do-suv/",
+    "title": "Honda WR-V 2027: confira preços, peças, consumo e equipamentos do SUV",
+    "date": "2026-07-31"
+   }
+  ]
+ },
+ "triton": {
+  "phases": [
+   "L200 Triton de cabine com curva pronunciada junto à caçamba.",
+   "5ª geração Triton Sport com grade cromada e faróis grandes. A versão de topo teve nova grade na linha 2019.",
+   "Reestilização 2021 com faróis altos e estreitos e molduras descendo pelas laterais da frente.",
+   "6ª geração lançada em 2024 como Triton, de linhas retas e grade mais vertical."
+  ],
+  "hint": "Na cabine dupla, veja se a linha entre cabine e caçamba é curva ou quase reta. Confira as luzes em dois níveis.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/impressoes-l200-triton-sport/",
+    "title": "[Impressões] L200 Triton Sport agrada na terra, mas peca no asfalto",
+    "date": "2018-04-26"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/l200-triton-sport-2021/",
+    "title": "L200 Triton Sport 2021: confira preços, novo visual e aperfeiçoamentos",
+    "date": "2020-08-27"
+   },
+   {
+    "url": "https://www.autoo.com.br/mitsubishi-triton-aposenta-a-l200-em-nova-geracao-veja-os-precos/",
+    "title": "Mitsubishi Triton aposenta a L200 em nova geração, veja os preços",
+    "date": "2024-11-21"
+   }
+  ]
+ },
+ "siena": {
+  "phases": [
+   "Siena EL derivado do Palio, vendido até 2016.",
+   "Grand Siena de carroceria maior, com traseira alta e lanternas que entram na tampa.",
+   "Retoque 2020 do Grand Siena com fundo escurecido nos faróis e lanternas e novas calotas."
+  ],
+  "hint": "Foto de perfil ajuda a separar o Siena curto do Grand Siena, mais longo e com traseira elevada.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/fiat-siena-el-ganha-novidades-para-2016/",
+    "title": "Fiat Siena EL ganha novidades para 2016",
+    "date": "2015-09-24"
+   },
+   {
+    "url": "https://www.autoo.com.br/fiat-siena-de-primeira-geracao-sai-de-cena/",
+    "title": "Fiat Siena de primeira geração sai de cena",
+    "date": "2016-10-11"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-grand-siena-2015/",
+    "title": "Fiat Grand Siena 2015: 10 fatos sobre o sedã italiano",
+    "date": "2024-10-23"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/grand-siena-2020-preco-equipamentos-revisao-fotos/",
+    "title": "Mais caro, Grand Siena 2020 tem faróis de máscara negra",
+    "date": "2019-08-21"
+   }
+  ]
+ },
+ "songplus": {
+  "phases": [
+   "Primeiro visual brasileiro com grade muito grande e faróis estreitos.",
+   "Frente Ocean da versão Premium, ampliada à linha 2026 com para-choque arredondado e faróis maiores."
+  ],
+  "hint": "O Song Plus tem porte maior que o Pro. Confira a inscrição na tampa e o tamanho da grade.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/byd-song-plus-2025/",
+    "title": "BYD Song Plus 2025 ganha autonomia maior e fica mais caro",
+    "date": "2024-05-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/byd-song-plus-2026/",
+    "title": "BYD Song Plus 2026 ganha cara da versão Premium",
+    "date": "2025-05-28"
+   },
+   {
+    "url": "https://www.autoo.com.br/byd-lanca-song-plus-2027-turbo-e-atto-8-saiba-precos-e-detalhes-dos-suvs/",
+    "title": "BYD lança Song Plus 2027 turbo e Atto 8, saiba preços e detalhes dos SUVs",
+    "date": "2026-03-04"
+   }
+  ]
+ },
+ "songpro": {
+  "phases": [
+   "Desenho de estreia no Brasil em 2024, mais compacto que o Song Plus e com grade e faróis próprios."
+  ],
+  "hint": "Procure as lanternas mais finas e a placa baixa no protetor do para-choque. Confirme a inscrição Pro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/byd-song-pro-versoes-precos/",
+    "title": "BYD Song Pro: versões, preços, motor híbrido, autonomia e equipamentos",
+    "date": "2024-07-10"
+   },
+   {
+    "url": "https://www.autoo.com.br/byd-anuncia-o-song-pro-conheca-o-suv-mais-barato-que-o-song-plus/",
+    "title": "BYD anuncia o Song Pro, conheça o SUV mais barato que o Song Plus",
+    "date": "2024-07-05"
+   },
+   {
+    "url": "https://www.autoo.com.br/byd-song-pro-gs-2026-suv-ganha-apelo-diante-dos-rivais-confira-avaliacao/",
+    "title": "BYD Song Pro GS 2026: SUV ganha apelo diante dos rivais, confira avaliação",
+    "date": "2026-01-25"
+   }
+  ]
+ },
+ "song": {
+  "phases": [
+   "Song Pro de carroceria mais curta e lanternas finas.",
+   "Song Plus de grade grande no desenho inicial.",
+   "Song Plus de frente arredondada com identidade Ocean."
+  ],
+  "hint": "Confira a inscrição Pro ou Plus na tampa traseira e compare o formato da grade frontal.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/byd-anuncia-o-song-pro-conheca-o-suv-mais-barato-que-o-song-plus/",
+    "title": "BYD anuncia o Song Pro, conheça o SUV mais barato que o Song Plus",
+    "date": "2024-07-05"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/byd-song-plus-2026/",
+    "title": "BYD Song Plus 2026 ganha cara da versão Premium",
+    "date": "2025-05-28"
+   }
+  ]
+ },
+ "dolphin": {
+  "phases": [
+   "Desenho de estreia com frente fechada e lanternas de desenho entrelaçado.",
+   "Variante SE apresentada em 2026 com faróis afilados, novos para-choques e outra tampa traseira."
+  ],
+  "hint": "Hatch elétrico de perfil arredondado, vidros laterais longos e traseira mais larga que a do Dolphin Mini.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-byd-dolphin/",
+    "title": "Carro usado: 9 fatos sobre o BYD Dolphin GS",
+    "date": "2025-12-20"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/byd-lanca-dolphin-se-no-brasil-com-novo-visual-e-pacote-tecnico-exclusivo/",
+    "title": "BYD lança Dolphin SE no Brasil com novo visual e pacote técnico exclusivo",
+    "date": "2026-04-07"
+   }
+  ]
+ },
+ "cruze": {
+  "phases": [
+   "1ª geração nacional de dianteira alta e grade dividida.",
+   "2ª geração na linha 2017, de teto arqueado e faróis estreitos.",
+   "Retoque 2020 de grade e para-choque. Na Premier, os faróis de neblina do sedã são redondos."
+  ],
+  "hint": "Compare a coluna após a janela traseira e o porta-malas separado do vidro. O Sport6 é hatch.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-chevrolet-cruze-2013/",
+    "title": "Carro usado: 10 fatos sobre o Chevrolet Cruze 2013",
+    "date": "2026-07-26"
+   },
+   {
+    "url": "https://www.autoo.com.br/novo-chevrolet-cruze-2017-custa-a-partir-de-r-90-mil/",
+    "title": "Novo Chevrolet Cruze 2017 custa a partir de R$ 90 mil",
+    "date": "2016-05-31"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-cruze-2020-versao-premier-internet-wi-fi/",
+    "title": "Novo Cruze 2020: versão top de linha Premier traz internet wi-fi",
+    "date": "2019-08-08"
+   }
+  ]
+ },
+ "commander": {
+  "phases": [
+   "Desenho original de teto longo e grade Jeep de sete fendas.",
+   "Atualização 2026 com grade mais fina, faróis e para-choques revistos."
+  ],
+  "hint": "A carroceria é mais longa que a do Compass, com grande janela lateral após a porta traseira.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/jeep-commander-2025/",
+    "title": "Jeep Commander 2025: versão de 5 lugares e motor Hurricane são principais novidades",
+    "date": "2024-04-18"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/jeep-commander-2026/",
+    "title": "Jeep Commander 2026: mais barato e retoque no visual",
+    "date": "2025-08-18"
+   }
+  ]
+ },
+ "captur": {
+  "phases": [
+   "Primeiro desenho brasileiro com grande losango central e lateral curva.",
+   "Reestilização 2022 com detalhes da grade e do para-choque revistos."
+  ],
+  "hint": "Confira o contorno ondulado da base dos vidros laterais e a moldura das luzes inferiores.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/renault-captur-2017-conheca-todas-as-versoes/",
+    "title": "Renault Captur 2017: conheça todas as versões",
+    "date": "2017-02-14"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/renault-captur-2022/",
+    "title": "Captur 2022 estreia ‘motor Mercedes’ na linha Renault",
+    "date": "2021-07-07"
+   }
+  ]
+ },
+ "2008": {
+  "phases": [
+   "1ª geração de perfil de perua elevada, com degrau no teto.",
+   "Reestilização 2020 da 1ª geração com grade, faróis e para-choque revistos.",
+   "2ª geração no Brasil na linha 2025 com vincos laterais angulosos e três garras na frente."
+  ],
+  "hint": "Veja o teto acima das portas traseiras e o desenho vertical das luzes dianteiras.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/novo-peugeot-2008-precos-pcd-versoes-equipamentos-revisoes/",
+    "title": "À espera da versão turbo, Peugeot 2008 1.6 16V tem desempenho razoável",
+    "date": "2019-05-14"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-peugeot-2008/",
+    "title": "Mais bonito e turbo, novo Peugeot 2008 mira em T-Cross",
+    "date": "2024-08-07"
+   },
+   {
+    "url": "https://www.autoo.com.br/peugeot-2008-2025-precos-versoes-consumo-e-equipamentos-do-suv/",
+    "title": "Peugeot 2008 2025: preços, versões, consumo e equipamentos do SUV",
+    "date": "2025-04-02"
+   }
+  ]
+ },
+ "palio": {
+  "phases": [
+   "1ª geração mantida como Fire, com frente mais baixa e estreita.",
+   "2ª geração de carroceria mais arredondada e faróis puxados para as laterais."
+  ],
+  "hint": "Confira o formato das lanternas altas junto ao vidro e o recorte dos faróis curvos.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-palio-2015/",
+    "title": "Carro usado: 10 fatos sobre o Fiat Palio 2015",
+    "date": "2024-12-18"
+   },
+   {
+    "url": "https://www.autoo.com.br/guia-do-carro-usado-fiat-palio/",
+    "title": "Guia do Carro Usado: Fiat Palio",
+    "date": "2018-09-25"
+   },
+   {
+    "url": "https://www.autoo.com.br/fiat-palio-estreia-linha-2017-mais-equipado/",
+    "title": "Fiat Palio estreia linha 2017 mais equipado",
+    "date": "2016-08-04"
+   }
+  ]
+ },
+ "taos": {
+  "phases": [
+   "Desenho de 2021 com lanternas separadas e grade horizontal.",
+   "Reestilização 2026 com luzes traseiras interligadas, logotipo iluminado e faróis revistos."
+  ],
+  "hint": "Compare a largura das janelas traseiras e o pequeno prolongamento dos faróis em direção ao centro da grade.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/vw-taos-precos-fotos-versoes-e-equipamentos/",
+    "title": "VW Taos: preços, fotos, versões e equipamentos do anti-Compass",
+    "date": "2021-05-27"
+   },
+   {
+    "url": "https://www.autoo.com.br/volkswagen-mostra-todos-os-detalhes-do-novo-taos-2026-veja-precos/",
+    "title": "Volkswagen mostra todos os detalhes do novo Taos 2026, veja preços",
+    "date": "2026-01-16"
+   }
+  ]
+ },
+ "rampage": {
+  "phases": [
+   "Picape de cabine dupla lançada em 2023. A trama da grade varia entre versões."
+  ],
+  "hint": "A inscrição RAM é grande na grade e a tampa da caçamba é inteiriça, ao contrário da Toro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/ram-rampage-2024/",
+    "title": "Ram Rampage: tudo o que você precisa saber da nova picape",
+    "date": "2023-06-20"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ram-rampage-2025-precos-motores-versoes-equipamentos/",
+    "title": "Ram Rampage fica mais segura com novo pacote ADAS",
+    "date": "2025-01-21"
+   }
+  ]
+ },
+ "cobalt": {
+  "phases": [
+   "Desenho original de faróis altos e grade dupla.",
+   "Reestilização 2016 com faróis, grade e lanternas mais alongados."
+  ],
+  "hint": "Sedã de teto alto e porta-malas comprido. Compare a altura dos faróis com o Prisma.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-cobalt-2015/",
+    "title": "Carro usado: 10 fatos sobre o Chevrolet Cobalt 2015",
+    "date": "2024-11-09"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-cobalt-2016/",
+    "title": "Cobalt 2016: versões, desempenho e consumo do Chevrolet",
+    "date": "2016-04-01"
+   }
+  ]
+ },
+ "frontier": {
+  "phases": [
+   "Geração anterior à chegada da família de 2017, com faróis de contorno mais reto.",
+   "Geração de 2017 com moldura em V e faróis recortados.",
+   "Reestilização 2023 com grade alta de aparência quadrada e novos faróis e lanternas."
+  ],
+  "hint": "Compare a moldura da grade e as nervuras altas do capô nas duas extremidades dianteiras.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-frontier-2020/",
+    "title": "Frontier 2020: preços, versões, equipamentos e manutenção",
+    "date": "2019-12-05"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-frontier-2023-tem-novo-visual-e-versoes-ineditas-veja-precos/",
+    "title": "Nissan Frontier 2023 tem novo visual e versões inéditas, veja preços",
+    "date": "2022-04-05"
+   }
+  ]
+ },
+ "c4cactus": {
+  "phases": [
+   "Desenho brasileiro com faróis principais abaixo de uma estreita faixa de luz e lanternas horizontais."
+  ],
+  "hint": "Procure as proteções na parte baixa das portas e as luzes em dois níveis na frente.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/citroen-c4-cactus-tera-4-versoes-no-brasil/",
+    "title": "Citroën C4 Cactus terá 4 versões no Brasil",
+    "date": "2018-06-06"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/citroen-c4-cactus-2024/",
+    "title": "Citroën C4 Cactus 2024 ganha equipamentos e preço cai em até R$ 18 mil",
+    "date": "2023-07-07"
+   }
+  ]
+ },
+ "tiggo8": {
+  "phases": [
+   "Desenho de estreia com lanternas integradas por uma faixa.",
+   "Atualização Pro 2025 com nova grade e conjunto de luzes revisto."
+  ],
+  "hint": "Carroceria longa de sete lugares com terceira janela lateral extensa. Compare o formato desse vidro com o Tiggo 7.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-10-fatos-sobre-o-caoa-chery-tiggo-8/",
+    "title": "Carro usado: 10 fatos sobre o Caoa Chery Tiggo 8",
+    "date": "2026-11-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/caoa-tiggo-8-pro-2025/",
+    "title": "Caoa Tiggo 8 Pro: SUV de 7 lugares mais barato do Brasil",
+    "date": "2024-08-23"
+   }
+  ]
+ },
+ "cityhatch": {
+  "phases": [
+   "Hatch nacional derivado do City, lançado em 2022.",
+   "Reestilização 2025 com grade e para-choques próprios do hatch."
+  ],
+  "hint": "A tampa traseira inclui o vidro e substitui o terceiro volume do City sedã.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/honda-city-hatch-preco-versoes-consumo/",
+    "title": "Novo Honda City hatch é lançado partindo de R$ 114.200",
+    "date": "2022-02-14"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/honda-lanca-city-2025/",
+    "title": "Honda lança City 2025 partindo de R$ 117.500",
+    "date": "2024-10-31"
+   }
+  ]
+ },
+ "kardian": {
+  "phases": [
+   "SUV compacto de faróis em dois níveis e lanternas em C. A linha 2026 manteve a carroceria."
+  ],
+  "hint": "Confira o grande losango central vazado e as luzes principais separadas da faixa junto ao capô.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/renault-kardian-2024/",
+    "title": "Renault Kardian é apresentado com inédito motor 1.0 turbo",
+    "date": "2023-10-25"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/renault-kardian-2026-lancamento/",
+    "title": "Renault Kardian 2026 ganha reforço em tecnologia contra Tera",
+    "date": "2025-08-20"
+   }
+  ]
+ },
+ "march": {
+  "phases": [
+   "Desenho do March nacional com faróis grandes e friso em V ao redor do emblema."
+  ],
+  "hint": "Teto arredondado, capô curto e lanternas estreitas junto às colunas traseiras.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/nissan-lanca-march-rio-2016-por-r-53990/",
+    "title": "Nissan lança March Rio 2016 por R$ 53.990",
+    "date": "2016-03-15"
+   },
+   {
+    "url": "https://www.autoo.com.br/march-e-versa-2019-estreiam-com-melhorias-na-conectividade/",
+    "title": "March e Versa 2019 estreiam com melhorias na conectividade",
+    "date": "2018-08-20"
+   }
+  ]
+ },
+ "fiesta": {
+  "phases": [
+   "New Fiesta de grade larga na parte superior do para-choque.",
+   "Reestilização 2018 com grade e para-choque redesenhados."
+  ],
+  "hint": "Procure faróis que sobem bastante sobre os para-lamas e a janela triangular pequena na frente.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/ford-new-fiesta-2018-estreia-com-facelift/",
+    "title": "Ford New Fiesta 2018 estreia com facelift",
+    "date": "2017-11-23"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ford-new-fiesta-2018/",
+    "title": "Ford lança New Fiesta 2018 com preço a partir de R$ 56.690",
+    "date": "2017-11-23"
+   }
+  ]
+ },
+ "jetta": {
+  "phases": [
+   "6ª geração de linhas mais retas.",
+   "7ª geração na linha 2019 com grade mais funda e perfil arqueado.",
+   "GLI 2022 com alterações na grade e no para-choque.",
+   "GLI 2026 com frente redesenhada e lanternas ligadas por uma barra."
+  ],
+  "hint": "Sedã baixo e longo. Confira o formato da última janela e, no GLI, o filete na grade.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/vw-lanca-jetta-2019/",
+    "title": "VW lança Jetta 2019 com preço a partir de R$ 109.990",
+    "date": "2018-09-20"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/lancamento-jetta-gli-2022/",
+    "title": "Volkswagen Jetta GLI 2022 chega mais potente partindo de R$ 216.990",
+    "date": "2022-04-25"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/jetta-gli-2026-270-mil/",
+    "title": "Jetta GLI 2026 chega dia 8 de novembro por R$ 270 mil",
+    "date": "2025-10-14"
+   }
+  ]
+ },
+ "yariscross": {
+  "phases": [
+   "SUV compacto lançado no país na linha 2026 com frente elevada e faróis afilados."
+  ],
+  "hint": "Compare a grade de contorno trapezoidal e a altura das caixas de roda. É mais alto que o Yaris hatch.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/yaris-cross-2026-lancamento/",
+    "title": "Yaris Cross estreia eletrificado e em quatro versões a partir de R$ 161.390",
+    "date": "2025-11-19"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/toyota-yaris-cross-lancamento/",
+    "title": "Toyota Yaris Cross Hybrid: conferimos o rival do WR-V, T-Cross e todo mundo",
+    "date": "2026-02-18"
+   }
+  ]
+ },
+ "ix35": {
+  "phases": [
+   "Desenho nacional da família ix35 com grade hexagonal e laterais de contornos curvos."
+  ],
+  "hint": "Veja o vinco ascendente nas portas e os faróis que se prolongam no para-lama.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/teste-rapido-com-o-hyundai-ix35/",
+    "title": "Teste rápido com o Hyundai ix35",
+    "date": "2015-10-10"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/hyundai-ix35-fim-da-producao/",
+    "title": "Hyundai ix35 deixa de ser produzido pela Caoa no Brasil",
+    "date": "2022-02-25"
+   }
+  ]
+ },
+ "eclipsecross": {
+  "phases": [
+   "Visual original com vidro traseiro em dois planos, separado por uma barra.",
+   "Reestilização 2023 com vidro inteiriço e novos faróis e lanternas."
+  ],
+  "hint": "Confira se o vidro traseiro é dividido e veja as molduras em C nas laterais do para-choque dianteiro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/mitsubishi-eclipse-cross-lancamento/",
+    "title": "Mitsubishi abre pré-venda do Eclipse Cross, que chegará em novembro",
+    "date": "2018-09-21"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/mitsubishi-eclipse-cross-2023-equipamentos-precos/",
+    "title": "Mitsubishi Eclipse Cross 2023 é reestilizado: veja equipamentos e preços",
+    "date": "2022-03-23"
+   }
+  ]
+ },
+ "tiguan": {
+  "phases": [
+   "1ª geração de carroceria curta.",
+   "2ª geração Allspace com entre-eixos alongado e grande vidro lateral traseiro.",
+   "Allspace reestilizado na linha 2024 com frente modificada.",
+   "Nova geração lançada no Brasil em 2026 com curvas mais suaves."
+  ],
+  "hint": "Compare a extensão das janelas após a porta traseira e o comprimento do teto.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-volkswagen-tiguan-2011/",
+    "title": "Carro usado: 10 fatos sobre o Volkswagen Tiguan 2011",
+    "date": "2026-07-04"
+   },
+   {
+    "url": "https://www.autoo.com.br/vw-tiguan-allspace-2019-parte-de-r-124990/",
+    "title": "VW Tiguan Allspace 2019 parte de R$ 124.990",
+    "date": "2018-04-10"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/volkswagen-tiguan-allspace-2024-reserva/",
+    "title": "Volkswagen Tiguan Allspace 2024 pode ser reservado por R$ 278.990",
+    "date": "2023-10-11"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/vw-tiguan-2026/",
+    "title": "VW Tiguan, de nova geração, estreia mais potente por R$ 300 mil",
+    "date": "2026-03-25"
+   }
+  ]
+ },
+ "ex2": {
+  "phases": [
+   "Hatch elétrico de cinco portas lançado no Brasil em 2025, com teto curvo e capô curto."
+  ],
+  "hint": "Confira os faróis arredondados que se estendem para cima e a frente fechada, com pequeno balanço dianteiro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/geely-ex2-119-990/",
+    "title": "Geely EX2 chega por R$ 119.990 para avançar sobre o Dolphin Mini",
+    "date": "2025-11-06"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/geely-ex2-max-surpreende-especialista-em-automoveis/",
+    "title": "Geely EX2 Max surpreende especialista em automóveis",
+    "date": "2026-08-09"
+   }
+  ]
+ },
+ "king": {
+  "phases": [
+   "Desenho brasileiro de estreia em 2024 com lanternas interligadas e perfil alongado."
+  ],
+  "hint": "Sedã de teto baixo e grade larga com muitas linhas horizontais sob os faróis.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/byd-king-2024-precos-versoes-consumo/",
+    "title": "BYD King: sedã PHEV líder no mundo chega para derrubar Corolla",
+    "date": "2024-06-18"
+   }
+  ]
+ },
+ "sentra": {
+  "phases": [
+   "7ª geração de sedã alto, com grade menor no desenho inicial.",
+   "Reestilização 2017 com grade em V e novos faróis.",
+   "8ª geração no Brasil em 2023, com perfil baixo e grade em V mais larga."
+  ],
+  "hint": "Veja o contorno do V na grade e o acabamento no encontro da coluna traseira com o teto.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/de-cara-nova-sentra-2017-estreia-neste-mes/",
+    "title": "De cara nova, Sentra 2017 estreia neste mês",
+    "date": "2016-05-10"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/nissan-sentra-2023/",
+    "title": "Nissan Sentra retorna ao mercado mais bonito e partindo de R$ 148 mil",
+    "date": "2023-03-16"
+   }
+  ]
+ },
+ "basalt": {
+  "phases": [
+   "SUV cupê apresentado em 2024, com faróis em níveis e lanternas nas extremidades da traseira."
+  ],
+  "hint": "A frente lembra o C3, mas o teto desce até a longa tampa traseira de perfil cupê.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/citroen-basalt-lancamento/",
+    "title": "Por R$ 90 mil, Citroën Basalt é o SUV mais barato do Brasil",
+    "date": "2024-10-02"
+   }
+  ]
+ },
+ "bmw320i": {
+  "phases": [
+   "Geração F30 com faróis ligados à grade dupla.",
+   "Geração G20 com lanternas alongadas e faróis de desenho mais angular.",
+   "Reestilização 2023 da G20 com mudanças nos faróis e nas entradas de ar."
+  ],
+  "hint": "Confira a grade dupla central, o capô longo e a pequena curva na base do último vidro lateral.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-bmw-320i-2016/",
+    "title": "Carro usado: 10 fatos sobre o BMW 320i 2016",
+    "date": "2026-10-17"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/bmw-serie-3-2019-brasil/",
+    "title": "BMW Série 3 2019 é apresentado e chega em breve no Brasil",
+    "date": "2018-10-02"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/bmw-serie-3-2023-reestilizado/",
+    "title": "BMW atualiza Série 3 sem carregar no “focinho”",
+    "date": "2022-05-18"
+   }
+  ]
+ },
+ "kait": {
+  "phases": [
+   "Base do Kicks de 1ª geração com nova dianteira, grade e lanternas traseiras."
+  ],
+  "hint": "O perfil lembra o Kicks antigo. Peça a frente e a traseira para conferir os faróis e as lanternas próprios do Kait.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-nissan-kait/",
+    "title": "Avaliação: Nissan Kait é a solução para quem gostava do Kicks (Play)",
+    "date": "2026-03-21"
+   }
+  ]
+ },
+ "tucson": {
+  "phases": [
+   "Tucson de 1ª geração, alto e com faróis grandes.",
+   "New Tucson de 3ª geração, com teto descendente e grade hexagonal.",
+   "New Tucson renovado com grade cromada e faróis de LED."
+  ],
+  "hint": "Confira as caixas de roda e o formato do vidro atrás da última porta. O Tucson antigo tem perfil mais quadrado.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/hyundai-tucson-de-primeira-geracao-da-adeus-as-lojas/",
+    "title": "Hyundai Tucson de primeira geração dá adeus às lojas",
+    "date": "2017-02-15"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/hyundai-tucson-2025/",
+    "title": "Hyundai Tucson volta a ser vendido com preço de Creta",
+    "date": "2024-11-26"
+   }
+  ]
+ },
+ "xc60": {
+  "phases": [
+   "1ª geração com frente mais arredondada.",
+   "2ª geração com luzes em T e lanternas que se dobram para o centro da tampa.",
+   "Reestilização 2022 com nova grade e saídas de escape escondidas.",
+   "Atualização 2026 de grade e acabamento das lanternas."
+  ],
+  "hint": "As lanternas sobem pelas laterais do vidro. Nas versões recentes, procure o T horizontal dentro dos faróis.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/volvo-apresenta-a-nova-geracao-do-xc60/",
+    "title": "Volvo apresenta a nova geração do XC60",
+    "date": "2017-03-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/volvo-xc60-2022/",
+    "title": "Volvo XC60 2022 traz novidades em design, equipamentos e versões",
+    "date": "2021-11-11"
+   },
+   {
+    "url": "https://www.autoo.com.br/volvo-xc60-2026-recebe-atualizacao-no-design-e-ganha-mais-tecnologia/",
+    "title": "Volvo XC60 2026 recebe atualização no design e ganha mais tecnologia",
+    "date": "2025-02-18"
+   }
+  ]
+ },
+ "territory": {
+  "phases": [
+   "1ª geração brasileira de faróis inteiros junto à grade.",
+   "2ª geração na linha 2024 com carroceria maior e iluminação dividida.",
+   "Reestilização 2026 com grade hexagonal larga e luzes dianteiras ligadas por uma barra."
+  ],
+  "hint": "Confira o desenho dos faróis em relação à grade e se há uma barra de luz na frente.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/ford-territory-2021/",
+    "title": "Ford lança Territory e quer encarar Compass e Tiguan",
+    "date": "2020-08-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ford-territory-2024/",
+    "title": "Novo Ford Territory chega por R$ 210 mil para brigar com Compass e Haval",
+    "date": "2023-08-28"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ford-territory-2026-festival-interlagos/",
+    "title": "Ford Territory 2026 chegará às lojas em julho",
+    "date": "2025-06-12"
+   }
+  ]
+ },
+ "cruzehb": {
+  "phases": [
+   "1ª geração Sport6 de frente alta e grade dividida.",
+   "2ª geração na linha 2017 com perfil mais baixo e faróis longos.",
+   "Atualização 2020 com para-choque revisto e luzes de neblina retangulares na Premier."
+  ],
+  "hint": "A tampa traseira inclinada inclui o vidro e o balanço traseiro é menor que no Cruze sedã.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/chevrolet-cruze-sport6-parte-de-r-89990/",
+    "title": "Chevrolet Cruze Sport6 parte de R$ 89.990",
+    "date": "2016-11-21"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrolet-cruze-sport6/",
+    "title": "Cruze Sport6 LTZ: confira avaliação completa do Chevrolet",
+    "date": "2017-06-12"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/novo-cruze-2020-versao-premier-internet-wi-fi/",
+    "title": "Novo Cruze 2020: versão top de linha Premier traz internet wi-fi",
+    "date": "2019-08-08"
+   }
+  ]
+ },
+ "doblo": {
+  "phases": [
+   "Carroceria brasileira alta e quase retangular, com duas folhas na porta traseira."
+  ],
+  "hint": "Veja as portas laterais corrediças e o teto alto. A Adventure pode ter estepe na traseira.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-doblo/",
+    "title": "Carro usado: 10 fatos sobre a Fiat Doblò 7 lugares",
+    "date": "2025-01-28"
+   },
+   {
+    "url": "https://www.autoo.com.br/fiat-doblo-estreia-melhorias-na-linha-2017/",
+    "title": "Fiat Doblò estreia melhorias na linha 2017",
+    "date": "2016-08-23"
+   }
+  ]
+ },
+ "aircross": {
+  "phases": [
+   "Primeiro Aircross com para-brisa amplo e janelas triangulares junto às colunas dianteiras.",
+   "Visual 2016 com frente redesenhada e luzes superiores finas."
+  ],
+  "hint": "Monovolume alto da família C3 Picasso. Algumas versões têm estepe preso na tampa traseira.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-citroen-aircross-2013-por-menos-de-r-40-mil/",
+    "title": "Carro Usado: Citroën Aircross (2013) por menos de R$ 40 mil",
+    "date": "2023-12-20"
+   },
+   {
+    "url": "https://www.autoo.com.br/citroen-aircross-vai-ganhar-novo-visual-para-2016/",
+    "title": "Citroën AirCross vai ganhar novo visual para 2016",
+    "date": "2015-11-06"
+   }
+  ]
+ },
+ "jaecoo7": {
+  "phases": [
+   "SUV de linhas retas com faróis divididos e lanternas ligadas por uma faixa."
+  ],
+  "hint": "Procure a grade muito alta de barras verticais e o teto quase horizontal sobre as janelas laterais.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/jaecoo-7-destaques-no-preco-e-desempenho-veja-as-primeiras-impressoes/",
+    "title": "Jaecoo 7: destaques no preço e desempenho, veja as primeiras impressões",
+    "date": "2025-10-02"
+   }
+  ]
+ },
+ "omoda5": {
+  "phases": [
+   "Omoda 5 híbrido de teto descendente e faróis em níveis separados."
+  ],
+  "hint": "O híbrido tem grade frontal aberta. No E5 elétrico, a frente é fechada.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/omoda-5-shs-h-7-shs-p/",
+    "title": "Omoda 5 SHS-H e 7 SHS-P entram em pré-venda no Brasil",
+    "date": "2025-10-02"
+   }
+  ]
+ },
+ "sonic": {
+  "phases": [
+   "SUV compacto lançado no Brasil em 2026, distinto do antigo Sonic hatch ou sedã."
+  ],
+  "hint": "Compare as laterais do Onix com a frente elevada, as molduras de roda e a traseira prolongada do Sonic.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/novo-chevrolet-sonic-por-129-mil/",
+    "title": "Chevrolet Sonic chega em duas versões a partir de R$ 129 mil",
+    "date": "2026-05-07"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/chevrole-sonic-rs-primeira-volta/",
+    "title": "Chevrolet Sonic RS revela, ao volante, atributos para brigar entre SUVs compactos",
+    "date": "2026-05-30"
+   }
+  ]
+ },
+ "weekend": {
+  "phases": [
+   "Fase final da perua derivada do Palio, com traseira alta e barras no teto conforme a versão."
+  ],
+  "hint": "Perua de teto longo e janelas extras depois da porta traseira. A versão Adventure tem proteções externas.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/completando-22-anos-fiat-weekend-2020-estreia-no-mercado/",
+    "title": "Completando 22 anos, Fiat Weekend 2020 estreia no mercado",
+    "date": "2019-05-27"
+   }
+  ]
+ },
+ "titano": {
+  "phases": [
+   "Picape média de quatro portas com grade grande e tampa de caçamba inteiriça."
+  ],
+  "hint": "Compare as grandes letras FIAT na grade e o comprimento da caçamba. É uma picape maior que a Toro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/fiat-titano/",
+    "title": "Fiat Titano: preços, versões, equipamentos, motor e consumo",
+    "date": "2024-03-14"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-fiat-titano-2026/",
+    "title": "Avaliação: Fiat Titano 2026 mudou da água para o vinho",
+    "date": "2026-04-04"
+   }
+  ]
+ },
+ "focus": {
+  "phases": [
+   "3ª geração reestilizada na linha 2016, de faróis mais estreitos e grade superior grande."
+  ],
+  "hint": "Veja a grade trapezoidal e o formato das lanternas que avançam pelas laterais do hatch.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/novo-focus-2016-ganha-conteudo-e-mantem-preco/",
+    "title": "Novo Focus 2016 ganha conteúdo e mantém preço",
+    "date": "2015-06-22"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/ford-focus-2017-sync/",
+    "title": "Ford Focus 2017 ganha nova geração do SYNC",
+    "date": "2016-08-20"
+   }
+  ]
+ },
+ "i20": {
+  "phases": [
+   "Hatch apresentado no Brasil em 2026 com desenho de linhas angulosas."
+  ],
+  "hint": "Confira o nome na tampa e compare as linhas retas da carroceria com os contornos do HB20.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/hyundai-i20-2027-lancamento-preco-versoes/",
+    "title": "Hyundai lança i20 para ficar entre Creta e HB20, partindo de R$ 100 mil",
+    "date": "2026-06-12"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/avaliacao-hyundai-i20-ultimate/",
+    "title": "Hyundai i20 Ultimate destaca-se pelo espaço interno, mas não pelo acabamento",
+    "date": "2026-11-22"
+   }
+  ]
+ },
+ "c3aircross": {
+  "phases": [
+   "Nova família de SUV de cinco ou sete lugares apresentada em 2023, com faróis separados em dois níveis."
+  ],
+  "hint": "Frente da família C3 e teto prolongado com terceira janela lateral grande.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/citroen-c3-aircross-2024/",
+    "title": "Citroën revela novo C3 Aircross, concorrente do Spin, que chega no final do ano",
+    "date": "2023-04-27"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/teste-citroen-c3-aircross-shine-2025/",
+    "title": "Citroën C3 Aircross Shine 5 lugares mirou no Spin e acertou o Duster",
+    "date": "2024-03-27"
+   }
+  ]
+ },
+ "classic": {
+  "phases": [
+   "Último visual brasileiro do Classic com grade em dois níveis e lanternas que entram na tampa."
+  ],
+  "hint": "Sedã pequeno derivado do Corsa, com portas estreitas, janelas altas e porta-malas separado.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-10-fatos-chevrolet-classic/",
+    "title": "Carro usado: 10 fatos sobre o Chevrolet Classic",
+    "date": "2024-09-25"
+   }
+  ]
+ },
+ "clio": {
+  "phases": [
+   "Fase final da 2ª geração brasileira com frente de losango ampliado."
+  ],
+  "hint": "O hatch tem capô curto e vidro traseiro curvo. Confira o losango no centro do friso da frente.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/conheca-as-vantagens-do-renault-clio-como-opcao-de-carro-usado-barato/",
+    "title": "Confira os prós e contras do Renault Clio como opção de carro usado barato",
+    "date": "2024-01-30"
+   }
+  ]
+ },
+ "ora03": {
+  "phases": [
+   "Hatch elétrico de formas arredondadas. A versão GT acrescenta adereços esportivos."
+  ],
+  "hint": "Veja os faróis ovais salientes e a faixa de luz junto à base do vidro traseiro.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/gwm-ora-03-2025/",
+    "title": "GWM Ora 03 2025 ganha estepe a pedido dos clientes",
+    "date": "2025-02-20"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/gwm-ora-03-2026/",
+    "title": "GWM Ora 03 ganha poucas novidades na linha 2026",
+    "date": "2025-04-29"
+   }
+  ]
+ },
+ "punto": {
+  "phases": [
+   "Visual brasileiro após a reestilização, com frente arredondada e grade inferior larga."
+  ],
+  "hint": "Veja os faróis puxados para cima e as lanternas verticais junto ao vidro da tampa traseira.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/carro-usado-fiat-punto/",
+    "title": "Carro usado: 10 fatos sobre o Fiat Punto",
+    "date": "2026-03-07"
+   },
+   {
+    "url": "https://www.autoo.com.br/vendendo-pouco-fiat-punto-estreia-linha-2017/",
+    "title": "Vendendo pouco, Fiat Punto estreia linha 2017",
+    "date": "2016-06-01"
+   }
+  ]
+ },
+ "yuan": {
+  "phases": [
+   "Yuan Plus de carroceria alongada e acabamento texturizado na coluna traseira.",
+   "Yuan Pro menor, de perfil mais alto e desenho próprio."
+  ],
+  "hint": "Confira o nome na tampa. O Yuan Pro tem carroceria mais curta que o Yuan Plus.",
+  "sources": [
+   {
+    "url": "https://www.autoo.com.br/suv-eletrico-byd-yuan-plus-chegara-ao-brasil-por-r-269990/",
+    "title": "SUV elétrico: BYD Yuan Plus chegará ao Brasil por R$ 269.990",
+    "date": "2022-11-17"
+   },
+   {
+    "url": "https://autopapo.com.br/noticia/byd-yuan-pro-2025/",
+    "title": "BYD Yuan Pro: preço, autonomia, potência e itens de série",
+    "date": "2024-09-05"
+   }
+  ]
+ },
+ "tiggo3x": {
+  "phases": [
+   "SUV compacto derivado do Tiggo 2 com grade grande e iluminação separada em dois níveis."
+  ],
+  "hint": "Procure a faixa estreita de luz junto ao capô e os faróis principais mais abaixo no para-choque.",
+  "sources": [
+   {
+    "url": "https://autopapo.com.br/noticia/caoa-chery-tiggo-3x-avaliacao-preco-fotos-consumo/",
+    "title": "[AVALIAÇÃO] Tiggo 3X é o quinto elemento da família de SUVs da Caoa Chery",
+    "date": "2021-05-31"
+   }
+  ]
+ }
+}

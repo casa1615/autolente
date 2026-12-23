@@ -1,0 +1,87 @@
+#lotOpen{pointer-events:auto;padding:7px 12px 7px 8px;font-weight:800;gap:7px;min-height:42px}
+#lotOpen .pBadge{display:grid;place-items:center;color:#101f33;background:var(--lime);border-radius:7px;width:23px;height:23px;font-weight:850;font-size:16px}
+.srMode{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px}
+#parking{background:#f2f6fb;margin:auto;padding:0;width:min(100%,620px);max-width:100vw;height:min(96dvh,1020px);max-height:100dvh;overscroll-behavior:contain;overflow:auto}
+#parking::backdrop{background:#061024c2}
+#lotBody{font-size:15px;color:#12223a}
+.lotBar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:white;border-bottom:1px solid #dbe4ee;position:sticky;top:0;z-index:4;padding:10px 14px;gap:6px}
+.lotBar h1{font-size:1.04rem;color:#101e33;margin:0;letter-spacing:-.035em;text-align:center}
+.lotBar .return{border:1px solid #e0e6ef;background:#fafbfd;justify-self:start;width:40px;height:40px;border-radius:50%;font-size:26px;line-height:1;font-weight:500;padding:0 0 4px}
+.lotBar .plain{justify-self:end}
+.lotInner{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);padding:16px 16px max(28px,env(safe-area-inset-bottom))}
+#parking h2{letter-spacing:-.035em;font-size:1.07rem;line-height:1.28;margin:0}
+#parking p{font-size:.89rem;line-height:1.55;color:#53657a}
+#parking .fine,#parking small{font-size:.78rem;font-weight:520;line-height:1.5;color:#52637a}
+#parking .lime,#parking .solid,#parking .soft,#parking .glass,#parking .danger,#parking .plain{display:flex;align-items:center;justify-content:center;font-weight:800;min-height:46px;border-radius:13px;padding:9px 10px;text-align:center;line-height:1.3;font-size:.91rem}
+#parking .soft{background:#e2ecfe;color:#124ac4}
+#parking .solid{background:var(--blue);color:white}
+#parking .lime{background:#bdff3d;color:#10211b}
+#parking .glass{color:#fff;background:#ffffff0d;border:1px solid #ffffff52}
+#parking .danger{color:#a41d30;background:#ffe8eb}
+#parking .plain{color:#1955c8;min-height:38px;padding:3px;font-size:.85rem}
+.lotHero,.lotBlock{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);padding:18px;border-radius:21px;background:white;border:1px solid #e0e7ef;box-shadow:0 3px 9px #14274704}
+.lotHero{background:radial-gradient(ellipse at 102% 2%,#214761,transparent 75%),#0e2036;color:white;border:0;gap:9px;padding:21px}
+#parking .lotHero :is(p,small){color:#d2e2ef}
+#parking .lotHero h2{font-size:clamp(1.21rem,5.7vw,1.67rem);letter-spacing:-.04em;overflow-wrap:break-word}
+#parking .welcome h2{font-size:1.47rem;text-wrap:balance}
+.welcome .spaces{width:100%;height:clamp(86px,17vh,154px);margin:3px auto 13px}
+.welcome>.lime{margin-top:11px}
+.lotLead{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:9px;font-size:.71rem;color:#d6e6f8}
+.lotLead b{padding:6px 9px;border-radius:9px;color:var(--lime);background:#bcff3817;font-size:.82rem;flex:none}
+.lotLead span{text-align:right}
+#parking .bigPrice{color:white;margin-top:-5px;font-variant-numeric:tabular-nums}
+#parking .bigPrice+p{margin-bottom:8px}
+#parking .pair,.edges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+.edges>div{display:flex;flex-direction:column;gap:5px;font-size:.8rem;color:#25456e}
+.edges b{font-size:.9rem;color:#12223a}
+.edges>div+div{border-left:1px solid #dce6f4;padding-left:10px}
+.kinds>div{display:grid;align-items:center;grid-template-columns:1.4fr 1fr auto;font-size:.85rem;gap:12px;margin:6px 0}
+.kinds meter{width:100%;height:13px;accent-color:#1955dc}
+.kinds meter::-webkit-meter-bar{background:#e3ebf7;border:none}
+.kinds meter::-webkit-meter-optimum-value{background:#2d6cf6;border-radius:8px}
+.lotRow{width:100%;min-width:0;text-align:left;display:flex;align-items:center;justify-content:flex-start;gap:9px;padding:12px 0;border-top:1px solid #e1e7f0}
+.lotRow>span:not(.blank){flex:1;display:grid;gap:3px;font-size:.89rem}
+.lotRow img,.blank{width:56px;height:46px;object-fit:cover;border-radius:10px}
+.lotRow .blank{background:#eef3f9;display:grid;place-items:center;font-weight:800}
+.lotRow strong,.sumSmall strong{color:#1957cc;font-size:.85rem}
+.lotRow i{font-style:normal;font-size:.76rem;min-width:23px;height:23px;background:#12243a;color:var(--lime);display:grid;place-items:center;font-weight:800;border-radius:8px}
+.lotRow svg{width:16px}
+.checkRow .lotRow{padding-bottom:6px}
+#parking label{min-width:0;display:flex;flex-direction:column;color:#455770;font-weight:700;font-size:.81rem;gap:6px}
+#parking select,#parking input{width:100%;min-width:0;background:#fff;border:1px solid #c9d5e5;color:#11223b;appearance:auto;padding:10px 8px;border-radius:10px;min-height:45px;font-size:16px;font-weight:640}
+.checkRow label{display:grid!important;align-items:center;grid-template-columns:auto minmax(0,1fr)}
+.confirmRow{position:sticky;bottom:0;padding:10px 0 max(8px,env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;gap:15px;background:#f2f6fb}
+.sumSmall{display:grid;gap:6px;background:#edf4ff;padding:14px;border-radius:13px}
+.side{min-width:0;display:flex;flex-direction:column;gap:9px}
+.side img,.side .blank{width:100%;height:auto;aspect-ratio:1.65;object-fit:cover;border-radius:12px;display:grid;place-items:center}
+.side small{flex:1;overflow-wrap:anywhere}
+.tariffs label{justify-content:space-between}
+#calc .metric{padding:10px 0;border-top:1px solid #dde6f2}
+#calc .metric:nth-child(2){border:0;background:#112841;padding:13px 10px;color:var(--lime);border-radius:12px}
+#calc .metric:nth-child(2) small{color:white}
+#calc .metric small{display:block;margin-bottom:6px;font-weight:750}
+.metric b{font-size:.87rem;overflow-wrap:anywhere}
+#parking .privateImage{width:100%;border-radius:12px}
+@media(max-width:640px),(max-height:600px){
+#parking{height:100dvh;width:100%;border-radius:0}
+.lotBar{padding-top:max(10px,env(safe-area-inset-top));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+.lotInner{max-width:610px;margin:auto;padding-left:max(13px,env(safe-area-inset-left));padding-right:max(13px,env(safe-area-inset-right))}
+}
+@media(max-width:364px){.lotBlock,.lotHero{padding:13px}.lotBar h1{font-size:.94rem}#lotOpen{font-size:11px;padding:6px;gap:4px}.lotBar{gap:4px}.lotRow img,.lotRow .blank{display:none}#parking .lotBar .plain{font-size:.76rem}.lotInner{padding:10px}}
+
+#parking small{display:block}
+.lotBar h1:focus{outline:none}
+#parking .legend{position:sticky;top:calc(61px + max(0px,env(safe-area-inset-top) - 10px));padding:10px 0;background:white;color:#193659;font-size:.8rem;z-index:2}
+#parking .tariffs label:only-child{grid-column:1/-1}
+#parking .side small b{color:#0b2142}
+#parking .meterInput{border:0;padding:0;margin:0;font-size:.82rem}
+#parking .meterInput summary{color:#1955c8;padding:5px 0}
+#parking .meterInput label{margin:9px 0}
+@supports(grid-template-rows:subgrid){
+#parking .side{display:grid;grid-template-rows:subgrid;grid-row:span 5}
+#parking .side label{justify-content:space-between}
+}
+
+#parking .crop{width:74px;height:54px;border-radius:8px;flex:none;background:#eaf0f5;-webkit-touch-callout:none}
+#parking .confirmRow{margin-bottom:-10px}
+@media(max-width:364px){#parking .crop{width:54px;height:auto}}
