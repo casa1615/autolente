@@ -1,4 +1,4 @@
-import {catalog,esc} from './explore.js';
+import {catalog,esc} from './explore.js?v=7';
 const site='https://veiculos.fipe.org.br/';
 const link=(href,t)=>'<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>';
 const official=link(site,'Consultar no site da FIPE');
@@ -40,7 +40,7 @@ function updateIfNeeded(){
  }
 }
 let pbePromise;
-const pbe=()=>pbePromise??=fetch('inmetro.json').then(r=>r.json()).catch(()=>{pbePromise=null;return null});
+const pbe=()=>pbePromise??=fetch('inmetro.json?v=7').then(r=>r.json()).catch(()=>{pbePromise=null;return null});
 const refs=(v,d)=>v.link||d?.sources[v.pbe]+'#page='+v.page;
 const n=x=>x.toLocaleString('pt-BR',{maximumFractionDigits:2});
 function tech(v,d){
@@ -172,7 +172,7 @@ export async function ficha(k,{selected,onSelect}={}){
  const d=await dPromise;
  if(!parent.isConnected)return;
  const extra=byId('extraPbe'),p=d?.vehicles[k];
- if(!list.length)byId('valuation').innerHTML='<p class="note">FIPE indisponível. A edição do Inmetro não confirma o ano-modelo. Potência, tanque e dados de bateria dependem da versão e podem faltar.</p>';
+ if(!list.length)byId('valuation').innerHTML='<p class="note">Preço sem confirmação nesta base. Procure pela marca, modelo, versão e ano no site da FIPE.</p><div class="evidence">'+official+'</div><p class="note">A edição do Inmetro não confirma o ano-modelo. Potência, tanque e dados de bateria dependem da versão e podem faltar.</p>';
  if(p?.length){
   extra.innerHTML='<details '+(!list.length?'open':'')+'><summary>Consultar versões no Inmetro</summary><div id="variants"></div></details>';
   setEdition(byId('variants'),p,d);

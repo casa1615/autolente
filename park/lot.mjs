@@ -1,5 +1,5 @@
-import {catalog,carName,thumb,photo,esc,rank} from '../explore.js';
-import {parkingData} from '../fichas.js';
+import {catalog,carName,thumb,photo,esc,rank} from '../explore.js?v=7';
+import {parkingData} from '../fichas.js?v=7';
 import {summarize,quote,parsePrice,running,interval} from './math.mjs';
 import {sanitized} from './privacy.mjs';
 const el=id=>document.getElementById(id);

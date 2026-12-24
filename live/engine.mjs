@@ -1,5 +1,5 @@
 import {Tracker,clip,distance} from './track.mjs';
-import {refs} from '../explore.js';
+import {refs} from '../explore.js?v=7';
 function plane(w,h){
  const c=document.createElement('canvas');c.width=w;c.height=h;
  return c.getContext('2d',{willReadFrequently:true,alpha:false});
@@ -116,7 +116,7 @@ export class Pipeline{
     if(this.still&&distance(t.testFp,b.fp)<.022)continue;
    }
    const same=this.cache.find(item=>distance(item.fp,b.fp)<.018);
-   if(same){t.model=same.model;t.unknown=false;continue}
+   if(same){t.model=same.model;t.hints=same.hints;t.unknown=false;continue}
    t.crop=crop(f,b,this.tile);t.testFp=b.fp;t.tested=stamp;
   }
   this.render(this.list);
@@ -128,15 +128,15 @@ export class Pipeline{
   const t=this.list.find(t=>t.crop&&!t.miss&&!t.manual);
   if(!t)return;
   if(!this.classifier){
-   this.classifier=worker('./recognize.mjs');
-   this.classifier.postMessage({bank:refs.map(({id})=>({id}))});
+   this.classifier=worker('./recognize.mjs?v=7');
+   this.classifier.postMessage({bank:refs.map(({id,img})=>({id,img}))});
    this.classifier.onmessage=e=>this.received(e.data);
    this.classifier.onerror=()=>this.received({error:true});
   }
   const pixels=t.crop;t.crop=null;t.busy=true;t.tries++;this.busy=t;
-  this.classifier.postMessage({pixels,id:t.id,valid:this.index.tracks.map(u=>u.id)},[pixels.buffer]);
+  this.classifier.postMessage({pixels,id:t.id,fast:this.power&&!this.still,valid:this.index.tracks.map(u=>u.id)},[pixels.buffer]);
  }
- received({id,match,choices,unclear,error}){
+ received({id,match,choices,unclear,error,hints}){
   if(this.disposed)return;
   const t=this.busy;this.busy=null;
   if(error){
@@ -145,9 +145,9 @@ export class Pipeline{
    this.notice('Reconhecimento indisponível. Toque para escolher o modelo.');this.render(this.list);return;
   }
   if(t&&id===t.id&&this.index.tracks.includes(t)&&!t.manual){
-   t.busy=false;t.unknown=unclear;t.choices=choices;
+   t.busy=false;t.hints=hints;t.unknown=unclear;t.choices=choices;
    if(match){
-    t.model=match;this.cache.unshift({fp:t.testFp,model:match});this.cache.length=Math.min(24,this.cache.length);
+    t.model=match;this.cache.unshift({fp:t.testFp,model:match,hints});this.cache.length=Math.min(24,this.cache.length);
    }
    this.render(this.list);
   }

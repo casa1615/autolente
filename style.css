@@ -255,3 +255,17 @@ nav{flex-shrink:0}
 .plateEntry small{color:#3b557d}
 .plateEntry+.parkEntry{margin-top:11px}
 @media(max-width:410px){.plateEntry small{font-size:.74rem}}
+
+.guided{margin:14px 0 12px;border:1px solid #d6e3f7;padding:13px 14px;border-radius:16px;background:#f5f9ff;color:#172b47}
+.guided label{font-size:.92rem;font-weight:800}
+.guided .select{margin:7px 0 0}
+.guided .select select{font-size:1rem}
+.guided .choice{align-items:flex-start}
+.guided .choice small{font-size:.84rem;line-height:1.42}
+.guided .note{font-size:.89rem;margin:12px 0 4px}
+.guided .allBrand{margin:7px 0 0}
+.guided .allBrand summary{font-weight:750;color:var(--blue);padding:10px 0;cursor:pointer}
+.guided .tile{background:transparent}
+.guided + [hidden]{display:none!important}
+.guided + div .choice img,.guided .choice img{object-fit:contain;background:#e9f0fc}
+#otherCar{margin:8px auto 4px;display:flex;color:var(--blue);font-size:.92rem}

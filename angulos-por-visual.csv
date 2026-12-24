@@ -1,255 +1,274 @@
 ﻿Posição da linha;Modelo;Visual fotografado;Frente;Lateral;Traseira;Diagonal;Vistas ausentes;Consulta
-1;Chevrolet Onix;1ª geração;0;0;0;1;frente, lateral, traseira;2026-12-23
-1;Chevrolet Onix;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-1;Chevrolet Onix;2ª geração;1;2;1;5;Nenhuma;2026-12-23
-1;Chevrolet Onix;Activ;0;0;0;2;frente, lateral, traseira;2026-12-23
-2;Fiat Strada;1ª geração;1;1;0;1;traseira;2026-12-23
-2;Fiat Strada;2ª geração;0;0;0;7;frente, lateral, traseira;2026-12-23
-2;Fiat Strada;Adventure;0;0;0;2;frente, lateral, traseira;2026-12-23
-3;Hyundai HB20;1ª geração;0;1;1;3;frente;2026-12-23
-3;Hyundai HB20;1ª geração reestilizada;0;0;0;1;frente, lateral, traseira;2026-12-23
-3;Hyundai HB20;2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-23
-3;Hyundai HB20;2ª geração reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-23
-4;Fiat Argo;Trekking;0;0;0;3;frente, lateral, traseira;2026-12-23
-4;Fiat Argo;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-4;Fiat Argo;visual original;0;0;0;4;frente, lateral, traseira;2026-12-23
-5;Volkswagen Polo;6ª geração;0;2;2;8;frente;2026-12-23
-5;Volkswagen Polo;6ª geração reestilizada;0;1;0;4;frente, traseira;2026-12-23
-5;Volkswagen Polo;Track;0;0;0;4;frente, lateral, traseira;2026-12-23
-6;Fiat Mobi;Like;0;1;0;0;frente, traseira, diagonal;2026-12-23
-6;Fiat Mobi;Trekking;0;0;0;3;frente, lateral, traseira;2026-12-23
-6;Fiat Mobi;Way;0;0;0;1;frente, lateral, traseira;2026-12-23
-6;Fiat Mobi;hatch;0;0;0;3;frente, lateral, traseira;2026-12-23
-7;Fiat Toro;reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-23
-7;Fiat Toro;visual original;1;1;0;3;traseira;2026-12-23
-8;Hyundai Creta;1ª geração;0;2;0;3;frente, traseira;2026-12-23
-8;Hyundai Creta;2ª geração;0;1;0;2;frente, traseira;2026-12-23
-8;Hyundai Creta;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-9;Jeep Compass;2ª geração;1;1;0;3;traseira;2026-12-23
-9;Jeep Compass;2ª geração reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-23
-10;Renault Kwid;faróis divididos;0;0;0;3;frente, lateral, traseira;2026-12-23
-10;Renault Kwid;visual original;1;0;1;6;lateral;2026-12-23
-11;Jeep Renegade;reestilizado;0;0;0;6;frente, lateral, traseira;2026-12-23
-11;Jeep Renegade;visual original;1;1;1;8;Nenhuma;2026-12-23
-12;Volkswagen T-Cross;reestilizado;0;0;1;3;frente, lateral;2026-12-23
-12;Volkswagen T-Cross;visual original;1;0;0;3;lateral, traseira;2026-12-23
-13;Volkswagen Gol;G6;0;0;0;1;frente, lateral, traseira;2026-12-23
-13;Volkswagen Gol;G7;0;0;0;1;frente, lateral, traseira;2026-12-23
-13;Volkswagen Gol;G8;0;0;0;4;frente, lateral, traseira;2026-12-23
-13;Volkswagen Gol;hatch de cinco portas;0;2;0;0;frente, traseira, diagonal;2026-12-23
-14;Toyota Corolla;sedã E170;0;0;0;2;frente, lateral, traseira;2026-12-23
-14;Toyota Corolla;sedã E170 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-14;Toyota Corolla;sedã E210;0;1;0;8;frente, traseira;2026-12-23
-15;Honda HR-V;RU reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-15;Honda HR-V;carroceria RU;1;1;0;2;traseira;2026-12-23
-15;Honda HR-V;carroceria RV;0;0;0;2;frente, lateral, traseira;2026-12-23
-16;Chevrolet Tracker;geração anterior;0;0;0;2;frente, lateral, traseira;2026-12-23
-16;Chevrolet Tracker;geração de 2020;0;1;0;6;frente, traseira;2026-12-23
-16;Chevrolet Tracker;reestilização de 2025;0;0;0;1;frente, lateral, traseira;2026-12-23
-17;Chevrolet Onix Plus;sedã da família Onix;0;1;0;4;frente, traseira;2026-12-23
-18;Volkswagen Saveiro;Cross;0;0;0;2;frente, lateral, traseira;2026-12-23
-18;Volkswagen Saveiro;Highline;0;0;0;1;frente, lateral, traseira;2026-12-23
-18;Volkswagen Saveiro;cabine dupla;0;1;0;0;frente, traseira, diagonal;2026-12-23
-18;Volkswagen Saveiro;cabine estendida;0;1;0;1;frente, traseira;2026-12-23
-18;Volkswagen Saveiro;reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-19;Toyota Hilux;1ª reestilização;1;1;1;2;Nenhuma;2026-12-23
-19;Toyota Hilux;2ª reestilização;1;0;0;2;lateral, traseira;2026-12-23
-19;Toyota Hilux;8ª geração;0;2;0;2;frente, traseira;2026-12-23
-19;Toyota Hilux;GR Sport;0;0;0;1;frente, lateral, traseira;2026-12-23
-20;Nissan Kicks;1ª geração;0;2;1;2;frente;2026-12-23
-20;Nissan Kicks;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-20;Nissan Kicks;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-21;Ford Ka;hatch;0;0;0;1;frente, lateral, traseira;2026-12-23
-21;Ford Ka;hatch de cinco portas;1;1;0;2;traseira;2026-12-23
-21;Ford Ka;hatch reestilizado;1;0;0;5;lateral, traseira;2026-12-23
-22;Hyundai HB20S;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-22;Hyundai HB20S;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-23;Chevrolet S10;cabine dupla;1;1;1;1;Nenhuma;2026-12-23
-23;Chevrolet S10;cabine dupla reestilizada;1;0;0;2;lateral, traseira;2026-12-23
-23;Chevrolet S10;picape;1;0;0;4;lateral, traseira;2026-12-23
-24;Renault Sandero;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-24;Renault Sandero;2ª geração reestilizada;0;1;1;2;frente;2026-12-23
-24;Renault Sandero;Stepway;0;0;0;2;frente, lateral, traseira;2026-12-23
-25;Volkswagen Nivus;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-25;Volkswagen Nivus;visual original;0;0;0;6;frente, lateral, traseira;2026-12-23
-26;Fiat Cronos;reestilizado;0;0;0;3;frente, lateral, traseira;2026-12-23
-26;Fiat Cronos;sedã;0;1;0;0;frente, traseira, diagonal;2026-12-23
-26;Fiat Cronos;visual original;0;1;0;4;frente, traseira;2026-12-23
-27;Chevrolet Prisma;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-27;Chevrolet Prisma;2ª geração reestilizada;0;1;0;4;frente, traseira;2026-12-23
-28;Volkswagen Virtus;reestilizado;0;1;1;2;frente;2026-12-23
-28;Volkswagen Virtus;sedã;0;0;0;1;frente, lateral, traseira;2026-12-23
-28;Volkswagen Virtus;visual original;0;0;0;2;frente, lateral, traseira;2026-12-23
-29;Toyota Corolla Cross;SUV;0;1;0;0;frente, traseira, diagonal;2026-12-23
-29;Toyota Corolla Cross;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-29;Toyota Corolla Cross;visual original;0;0;0;4;frente, lateral, traseira;2026-12-23
-30;Ford Ranger;T6;0;0;0;4;frente, lateral, traseira;2026-12-23
-30;Ford Ranger;geração P703;0;1;0;0;frente, traseira, diagonal;2026-12-23
-30;Ford Ranger;nova geração;0;0;0;3;frente, lateral, traseira;2026-12-23
-31;Fiat Pulse;Abarth;0;0;0;1;frente, lateral, traseira;2026-12-23
-31;Fiat Pulse;SUV compacto;0;0;0;1;frente, lateral, traseira;2026-12-23
-31;Fiat Pulse;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-31;Fiat Pulse;visual original;0;0;0;3;frente, lateral, traseira;2026-12-23
-32;Renault Duster;1ª geração;0;0;0;3;frente, lateral, traseira;2026-12-23
-32;Renault Duster;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-32;Renault Duster;2ª geração, versão Dacia;0;1;0;0;frente, traseira, diagonal;2026-12-23
-33;Chevrolet Spin;1ª reestilização;0;0;0;2;frente, lateral, traseira;2026-12-23
-33;Chevrolet Spin;2ª reestilização;0;0;0;1;frente, lateral, traseira;2026-12-23
-33;Chevrolet Spin;Activ;0;1;0;0;frente, traseira, diagonal;2026-12-23
-33;Chevrolet Spin;visual original;0;1;0;1;frente, traseira;2026-12-23
-34;Volkswagen Voyage;sedã;0;0;1;0;frente, lateral, diagonal;2026-12-23
-34;Volkswagen Voyage;sedã com frente G6;0;0;0;3;frente, lateral, traseira;2026-12-23
-34;Volkswagen Voyage;sedã reestilizado;0;1;0;2;frente, traseira;2026-12-23
-35;Fiat Fastback;Abarth;0;0;0;2;frente, lateral, traseira;2026-12-23
-35;Fiat Fastback;SUV cupê;0;1;0;0;frente, traseira, diagonal;2026-12-23
-35;Fiat Fastback;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-35;Fiat Fastback;visual original;0;0;0;2;frente, lateral, traseira;2026-12-23
-36;Volkswagen Fox / CrossFox;CrossFox;0;0;0;1;frente, lateral, traseira;2026-12-23
-36;Volkswagen Fox / CrossFox;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-36;Volkswagen Fox / CrossFox;reestilização de 2015;0;0;0;2;frente, lateral, traseira;2026-12-23
-37;Fiat Fiorino;furgão;0;0;0;1;frente, lateral, traseira;2026-12-23
-37;Fiat Fiorino;furgão derivado do Uno;0;1;0;5;frente, traseira;2026-12-23
-38;Toyota Yaris hatch;hatch XP150;2;2;2;2;Nenhuma;2026-12-23
-38;Toyota Yaris hatch;hatch XP150 reestilizado;1;1;1;2;Nenhuma;2026-12-23
-39;Ford Ka Sedan;Figo sedã, nome no exterior;0;0;0;1;frente, lateral, traseira;2026-12-23
-39;Ford Ka Sedan;sedã;0;1;0;5;frente, traseira;2026-12-23
-40;Nissan Versa;N17;0;0;0;3;frente, lateral, traseira;2026-12-23
-40;Nissan Versa;N18;1;1;1;3;Nenhuma;2026-12-23
-40;Nissan Versa;N18 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-41;Chevrolet Montana;2ª geração;0;2;0;2;frente, traseira;2026-12-23
-41;Chevrolet Montana;3ª geração;0;1;0;4;frente, traseira;2026-12-23
-42;Honda City sedã;sedã GM6;0;0;0;2;frente, lateral, traseira;2026-12-23
-42;Honda City sedã;sedã GN;0;2;0;1;frente, traseira;2026-12-23
-43;Ford EcoSport;2ª geração;1;2;1;2;Nenhuma;2026-12-23
-43;Ford EcoSport;2ª geração reestilizada;1;1;1;3;Nenhuma;2026-12-23
-44;Toyota SW4;2ª geração;2;3;2;2;Nenhuma;2026-12-23
-44;Toyota SW4;2ª geração reestilizada;1;0;0;2;lateral, traseira;2026-12-23
-44;Toyota SW4;GR Sport;0;0;0;1;frente, lateral, traseira;2026-12-23
-45;Fiat Uno;Novo Uno;0;0;0;3;frente, lateral, traseira;2026-12-23
-45;Fiat Uno;Sporting;0;0;0;2;frente, lateral, traseira;2026-12-23
-45;Fiat Uno;Way;0;1;0;0;frente, traseira, diagonal;2026-12-23
-46;Peugeot 208;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-46;Peugeot 208;2ª geração;2;1;1;3;Nenhuma;2026-12-23
-46;Peugeot 208;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-47;Honda Civic;10ª geração;0;1;0;3;frente, traseira;2026-12-23
-47;Honda Civic;11ª geração;0;0;0;1;frente, lateral, traseira;2026-12-23
-48;Renault Logan;2ª geração;0;1;0;0;frente, traseira, diagonal;2026-12-23
-48;Renault Logan;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-49;BYD Song Plus;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-49;BYD Song Plus;visual original;0;1;1;2;frente;2026-12-23
-49;BYD Song Pro;grade ampla;0;0;0;3;frente, lateral, traseira;2026-12-23
-49;BYD Song Pro;grade com frisos;0;0;0;2;frente, lateral, traseira;2026-12-23
-50;Volkswagen Tera;SUV compacto;1;1;0;4;traseira;2026-12-23
-51;Toyota Etios hatch;hatch;0;0;0;4;frente, lateral, traseira;2026-12-23
-51;Toyota Etios hatch;hatch reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-52;Toyota Yaris Sedã;sedã XP150;0;1;0;2;frente, traseira;2026-12-23
-52;Toyota Yaris Sedã;sedã XP150 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-53;BYD Dolphin Mini;hatch compacto;1;0;0;4;lateral, traseira;2026-12-23
-54;Mitsubishi L200 / Triton;5ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-54;Mitsubishi L200 / Triton;5ª geração reestilizada;1;0;0;2;lateral, traseira;2026-12-23
-54;Mitsubishi L200 / Triton;6ª geração;0;0;0;4;frente, lateral, traseira;2026-12-23
-55;Renault Oroch;reestilizada;0;0;0;1;frente, lateral, traseira;2026-12-23
-55;Renault Oroch;visual Duster Oroch;0;1;0;5;frente, traseira;2026-12-23
-56;Honda Fit;GK reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-56;Honda Fit;carroceria GK;0;1;0;3;frente, traseira;2026-12-23
-57;Fiat Siena / Grand Siena;Grand Siena;1;1;0;5;traseira;2026-12-23
-58;CAOA Chery Tiggo 7;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-58;CAOA Chery Tiggo 7;2ª geração;0;3;0;3;frente, traseira;2026-12-23
-59;Citroën C3;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-59;Citroën C3;CC21;0;2;0;3;frente, traseira;2026-12-23
-59;Citroën C3;geração de 2022;0;0;0;1;frente, lateral, traseira;2026-12-23
-60;GWM Haval H6;3ª geração;0;2;0;3;frente, traseira;2026-12-23
-60;GWM Haval H6;GT;0;0;0;2;frente, lateral, traseira;2026-12-23
-61;CAOA Chery Tiggo 5X;reestilizado;0;1;0;2;frente, traseira;2026-12-23
-61;CAOA Chery Tiggo 5X;visual original;0;2;0;2;frente, traseira;2026-12-23
-62;Volkswagen up!;Cross up!;0;0;0;1;frente, lateral, traseira;2026-12-23
-62;Volkswagen up!;hatch;0;1;0;2;frente, traseira;2026-12-23
-62;Volkswagen up!;quatro portas;0;0;0;1;frente, lateral, traseira;2026-12-23
-63;Volkswagen Amarok;1ª geração;2;1;0;4;traseira;2026-12-23
-63;Volkswagen Amarok;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-63;Volkswagen Amarok;cabine simples;0;1;0;0;frente, traseira, diagonal;2026-12-23
-64;Renault Master;3ª geração;0;1;1;2;frente;2026-12-23
-64;Renault Master;3ª geração reestilizada;1;2;0;2;traseira;2026-12-23
-65;Toyota Etios Sedã;sedã;0;1;0;4;frente, traseira;2026-12-23
-65;Toyota Etios Sedã;sedã reestilizado;1;1;0;1;traseira;2026-12-23
-66;Honda WR-V;1ª geração;0;0;0;4;frente, lateral, traseira;2026-12-23
-66;Honda WR-V;nova carroceria;0;1;0;4;frente, traseira;2026-12-23
-67;Chevrolet Cruze sedã;sedã de 2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-23
-67;Chevrolet Cruze sedã;sedã de 2ª geração reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-23
-68;Jeep Commander;SUV de sete lugares;0;0;0;3;frente, lateral, traseira;2026-12-23
-69;Renault Captur;1ª geração;0;1;0;5;frente, traseira;2026-12-23
-70;Peugeot 2008;1ª geração;0;0;0;4;frente, lateral, traseira;2026-12-23
-70;Peugeot 2008;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-71;Fiat Palio;2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-23
-72;BYD Dolphin;hatch elétrico;0;0;0;10;frente, lateral, traseira;2026-12-23
-73;Volkswagen Taos;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-73;Volkswagen Taos;visual original;0;0;0;3;frente, lateral, traseira;2026-12-23
-74;Ram Rampage;Laramie;0;0;0;2;frente, lateral, traseira;2026-12-23
-74;Ram Rampage;R/T;0;0;0;1;frente, lateral, traseira;2026-12-23
-74;Ram Rampage;Rebel;0;0;0;1;frente, lateral, traseira;2026-12-23
-75;Chevrolet Cobalt;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-75;Chevrolet Cobalt;visual original;0;0;0;1;frente, lateral, traseira;2026-12-23
-76;Nissan Frontier;D23;0;0;0;3;frente, lateral, traseira;2026-12-23
-76;Nissan Frontier;D23 reestilizada;0;1;0;3;frente, traseira;2026-12-23
-77;Citroën C4 Cactus;reestilizado;0;0;0;3;frente, lateral, traseira;2026-12-23
-78;CAOA Chery Tiggo 8;Pro;0;0;0;3;frente, lateral, traseira;2026-12-23
-78;CAOA Chery Tiggo 8;visual original;0;0;0;2;frente, lateral, traseira;2026-12-23
-79;Honda City Hatch;hatch;0;0;0;1;frente, lateral, traseira;2026-12-23
-79;Honda City Hatch;hatch reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-80;Renault Kardian;SUV compacto;0;0;0;5;frente, lateral, traseira;2026-12-23
-81;Nissan March;K13;0;0;0;3;frente, lateral, traseira;2026-12-23
-82;Ford Fiesta;New Fiesta hatch;0;0;0;3;frente, lateral, traseira;2026-12-23
-83;Volkswagen Jetta;6ª geração;0;0;0;1;frente, lateral, traseira;2026-12-23
-83;Volkswagen Jetta;7ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-83;Volkswagen Jetta;GLI;0;0;0;2;frente, lateral, traseira;2026-12-23
-84;Toyota Yaris Cross;AC200;0;0;0;5;frente, lateral, traseira;2026-12-23
-85;Hyundai ix35;LM reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-85;Hyundai ix35;carroceria LM;0;0;0;1;frente, lateral, traseira;2026-12-23
-86;Mitsubishi Eclipse Cross;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-86;Mitsubishi Eclipse Cross;visual original;0;0;0;2;frente, lateral, traseira;2026-12-23
-87;Volkswagen Tiguan;Allspace;0;0;0;2;frente, lateral, traseira;2026-12-23
-87;Volkswagen Tiguan;Allspace reestilizado;0;0;0;4;frente, lateral, traseira;2026-12-23
-88;Geely EX2;hatch elétrico;0;0;0;6;frente, lateral, traseira;2026-12-23
-89;BYD King;sedã;0;0;0;6;frente, lateral, traseira;2026-12-23
-90;Nissan Sentra;B17;0;0;0;2;frente, lateral, traseira;2026-12-23
-90;Nissan Sentra;B18;0;0;0;2;frente, lateral, traseira;2026-12-23
-90;Nissan Sentra;B18 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-91;Citroën Basalt;SUV cupê;0;0;0;4;frente, lateral, traseira;2026-12-23
-92;BMW 320i;Série 3 F30;0;0;0;3;frente, lateral, traseira;2026-12-23
-92;BMW 320i;Série 3 G20;0;0;0;2;frente, lateral, traseira;2026-12-23
-92;BMW 320i;Série 3 G20 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-93;Nissan Kait;carroceria P15 reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-23
-94;Hyundai Tucson;1ª geração;0;0;0;4;frente, lateral, traseira;2026-12-23
-94;Hyundai Tucson;New Tucson;0;0;0;2;frente, lateral, traseira;2026-12-23
-94;Hyundai Tucson;New Tucson reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-95;Volvo XC60;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-95;Volvo XC60;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-96;Ford Territory;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-96;Ford Territory;2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-23
-97;Chevrolet Cruze hatch;Sport6;0;0;0;3;frente, lateral, traseira;2026-12-23
-98;Fiat Doblò;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-98;Fiat Doblò;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-98;Fiat Doblò;Adventure;0;0;0;1;frente, lateral, traseira;2026-12-23
-99;Citroën Aircross;monovolume;0;0;0;4;frente, lateral, traseira;2026-12-23
-100;Jaecoo 7;SUV médio;0;0;0;2;frente, lateral, traseira;2026-12-23
-101;Omoda 5;SUV cupê;0;0;0;4;frente, lateral, traseira;2026-12-23
-102;Chevrolet Sonic;SUV de 2026;0;0;1;3;frente, lateral;2026-12-23
-103;Fiat Weekend;Adventure;0;0;0;2;frente, lateral, traseira;2026-12-23
-103;Fiat Weekend;Trekking;0;0;0;2;frente, lateral, traseira;2026-12-23
-103;Fiat Weekend;perua;0;0;0;2;frente, lateral, traseira;2026-12-23
-104;Fiat Titano;cabine dupla;1;0;0;3;lateral, traseira;2026-12-23
-105;Ford Focus;3ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-105;Ford Focus;3ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-23
-106;Hyundai i20;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-106;Hyundai i20;3ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-107;Citroën C3 Aircross;SUV CC24;0;0;0;6;frente, lateral, traseira;2026-12-23
-108;Chevrolet Classic;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-109;Renault Clio;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-23
-109;Renault Clio;2ª geração reestilizada;0;0;0;1;frente, lateral, traseira;2026-12-23
-110;GWM Ora 03;GT;0;0;0;2;frente, lateral, traseira;2026-12-23
-110;GWM Ora 03;hatch elétrico;0;0;0;2;frente, lateral, traseira;2026-12-23
-111;Fiat Punto;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-111;Fiat Punto;visual original;0;0;0;2;frente, lateral, traseira;2026-12-23
-112;BYD Yuan;Yuan Plus;0;0;0;2;frente, lateral, traseira;2026-12-23
-112;BYD Yuan;Yuan Plus reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-23
-113;CAOA Chery Tiggo 3X;grade ampla;0;0;0;4;frente, lateral, traseira;2026-12-23
+1;Chevrolet Onix;1ª geração;0;0;0;1;frente, lateral, traseira;2026-12-24
+1;Chevrolet Onix;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+1;Chevrolet Onix;2ª geração;1;2;1;5;Nenhuma;2026-12-24
+1;Chevrolet Onix;Activ;0;0;0;2;frente, lateral, traseira;2026-12-24
+2;Fiat Strada;1ª geração;1;1;0;1;traseira;2026-12-24
+2;Fiat Strada;2ª geração;0;0;0;7;frente, lateral, traseira;2026-12-24
+2;Fiat Strada;Adventure;0;0;0;2;frente, lateral, traseira;2026-12-24
+3;Hyundai HB20;1ª geração;0;1;1;3;frente;2026-12-24
+3;Hyundai HB20;1ª geração reestilizada;0;0;0;1;frente, lateral, traseira;2026-12-24
+3;Hyundai HB20;2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+3;Hyundai HB20;2ª geração reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-24
+4;Fiat Argo;Trekking;0;0;0;3;frente, lateral, traseira;2026-12-24
+4;Fiat Argo;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+4;Fiat Argo;visual original;0;0;0;4;frente, lateral, traseira;2026-12-24
+5;Volkswagen Polo;6ª geração;0;2;2;8;frente;2026-12-24
+5;Volkswagen Polo;6ª geração reestilizada;0;1;0;4;frente, traseira;2026-12-24
+5;Volkswagen Polo;Track;0;0;0;4;frente, lateral, traseira;2026-12-24
+6;Fiat Mobi;Like;0;1;0;0;frente, traseira, diagonal;2026-12-24
+6;Fiat Mobi;Trekking;0;0;0;3;frente, lateral, traseira;2026-12-24
+6;Fiat Mobi;Way;0;0;0;1;frente, lateral, traseira;2026-12-24
+6;Fiat Mobi;hatch;0;0;0;3;frente, lateral, traseira;2026-12-24
+7;Fiat Toro;reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-24
+7;Fiat Toro;visual original;1;1;0;3;traseira;2026-12-24
+8;Hyundai Creta;1ª geração;0;2;0;3;frente, traseira;2026-12-24
+8;Hyundai Creta;2ª geração;0;1;0;2;frente, traseira;2026-12-24
+8;Hyundai Creta;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+9;Jeep Compass;2ª geração;1;1;0;3;traseira;2026-12-24
+9;Jeep Compass;2ª geração reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-24
+10;Renault Kwid;faróis divididos;0;0;0;3;frente, lateral, traseira;2026-12-24
+10;Renault Kwid;visual original;1;0;1;6;lateral;2026-12-24
+11;Jeep Renegade;reestilizado;0;0;0;6;frente, lateral, traseira;2026-12-24
+11;Jeep Renegade;visual original;1;1;1;8;Nenhuma;2026-12-24
+12;Volkswagen T-Cross;reestilizado;0;0;1;3;frente, lateral;2026-12-24
+12;Volkswagen T-Cross;visual original;1;0;0;3;lateral, traseira;2026-12-24
+13;Volkswagen Gol;G6;0;0;0;1;frente, lateral, traseira;2026-12-24
+13;Volkswagen Gol;G7;0;0;0;1;frente, lateral, traseira;2026-12-24
+13;Volkswagen Gol;G8;0;0;0;4;frente, lateral, traseira;2026-12-24
+13;Volkswagen Gol;hatch de cinco portas;0;2;0;0;frente, traseira, diagonal;2026-12-24
+14;Toyota Corolla;sedã E140/E150;0;0;0;4;frente, lateral, traseira;2026-12-24
+14;Toyota Corolla;sedã E140/E150 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+14;Toyota Corolla;sedã E170;0;0;0;5;frente, lateral, traseira;2026-12-24
+14;Toyota Corolla;sedã E170 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+14;Toyota Corolla;sedã E210;0;1;0;8;frente, traseira;2026-12-24
+15;Honda HR-V;RU reestilizado;0;0;0;3;frente, lateral, traseira;2026-12-24
+15;Honda HR-V;carroceria RU;1;1;0;9;traseira;2026-12-24
+15;Honda HR-V;carroceria RV;0;0;0;2;frente, lateral, traseira;2026-12-24
+16;Chevrolet Tracker;geração anterior;0;0;0;2;frente, lateral, traseira;2026-12-24
+16;Chevrolet Tracker;geração de 2020;0;1;0;6;frente, traseira;2026-12-24
+16;Chevrolet Tracker;reestilização de 2025;0;0;0;1;frente, lateral, traseira;2026-12-24
+17;Chevrolet Onix Plus;sedã da família Onix;0;1;0;4;frente, traseira;2026-12-24
+18;Volkswagen Saveiro;Cross;0;0;0;2;frente, lateral, traseira;2026-12-24
+18;Volkswagen Saveiro;Highline;0;0;0;1;frente, lateral, traseira;2026-12-24
+18;Volkswagen Saveiro;cabine dupla;0;1;0;0;frente, traseira, diagonal;2026-12-24
+18;Volkswagen Saveiro;cabine estendida;0;1;0;1;frente, traseira;2026-12-24
+18;Volkswagen Saveiro;reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+19;Toyota Hilux;1ª reestilização;1;1;1;2;Nenhuma;2026-12-24
+19;Toyota Hilux;2ª reestilização;1;0;0;2;lateral, traseira;2026-12-24
+19;Toyota Hilux;8ª geração;0;2;0;2;frente, traseira;2026-12-24
+19;Toyota Hilux;GR Sport;0;0;0;1;frente, lateral, traseira;2026-12-24
+20;Nissan Kicks;1ª geração;0;2;1;2;frente;2026-12-24
+20;Nissan Kicks;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+20;Nissan Kicks;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+21;Ford Ka;hatch;0;0;0;1;frente, lateral, traseira;2026-12-24
+21;Ford Ka;hatch de cinco portas;1;1;0;2;traseira;2026-12-24
+21;Ford Ka;hatch reestilizado;1;0;0;5;lateral, traseira;2026-12-24
+22;Hyundai HB20S;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+22;Hyundai HB20S;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+23;Chevrolet S10;cabine dupla;1;1;1;1;Nenhuma;2026-12-24
+23;Chevrolet S10;cabine dupla reestilizada;1;0;0;2;lateral, traseira;2026-12-24
+23;Chevrolet S10;picape;1;0;0;4;lateral, traseira;2026-12-24
+24;Renault Sandero;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+24;Renault Sandero;2ª geração reestilizada;0;1;1;2;frente;2026-12-24
+24;Renault Sandero;Stepway;0;0;0;2;frente, lateral, traseira;2026-12-24
+25;Volkswagen Nivus;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+25;Volkswagen Nivus;visual original;0;0;0;6;frente, lateral, traseira;2026-12-24
+26;Fiat Cronos;reestilizado;0;0;0;3;frente, lateral, traseira;2026-12-24
+26;Fiat Cronos;sedã;0;1;0;0;frente, traseira, diagonal;2026-12-24
+26;Fiat Cronos;visual original;0;1;0;4;frente, traseira;2026-12-24
+27;Chevrolet Prisma;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+27;Chevrolet Prisma;2ª geração reestilizada;0;1;0;4;frente, traseira;2026-12-24
+28;Volkswagen Virtus;reestilizado;0;1;1;2;frente;2026-12-24
+28;Volkswagen Virtus;sedã;0;0;0;1;frente, lateral, traseira;2026-12-24
+28;Volkswagen Virtus;visual original;0;0;0;2;frente, lateral, traseira;2026-12-24
+29;Toyota Corolla Cross;SUV;0;1;0;0;frente, traseira, diagonal;2026-12-24
+29;Toyota Corolla Cross;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+29;Toyota Corolla Cross;visual original;0;0;0;4;frente, lateral, traseira;2026-12-24
+30;Ford Ranger;T6;0;0;0;4;frente, lateral, traseira;2026-12-24
+30;Ford Ranger;geração P703;0;1;0;0;frente, traseira, diagonal;2026-12-24
+30;Ford Ranger;nova geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+31;Fiat Pulse;Abarth;0;0;0;1;frente, lateral, traseira;2026-12-24
+31;Fiat Pulse;SUV compacto;0;0;0;1;frente, lateral, traseira;2026-12-24
+31;Fiat Pulse;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+31;Fiat Pulse;visual original;0;0;0;3;frente, lateral, traseira;2026-12-24
+32;Renault Duster;1ª geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+32;Renault Duster;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+32;Renault Duster;2ª geração, versão Dacia;0;1;0;0;frente, traseira, diagonal;2026-12-24
+33;Chevrolet Spin;1ª reestilização;0;0;0;2;frente, lateral, traseira;2026-12-24
+33;Chevrolet Spin;2ª reestilização;0;0;0;1;frente, lateral, traseira;2026-12-24
+33;Chevrolet Spin;Activ;0;1;0;0;frente, traseira, diagonal;2026-12-24
+33;Chevrolet Spin;visual original;0;1;0;1;frente, traseira;2026-12-24
+34;Volkswagen Voyage;sedã;0;0;1;0;frente, lateral, diagonal;2026-12-24
+34;Volkswagen Voyage;sedã com frente G6;0;0;0;3;frente, lateral, traseira;2026-12-24
+34;Volkswagen Voyage;sedã reestilizado;0;1;0;2;frente, traseira;2026-12-24
+35;Fiat Fastback;Abarth;0;0;0;2;frente, lateral, traseira;2026-12-24
+35;Fiat Fastback;SUV cupê;0;1;0;0;frente, traseira, diagonal;2026-12-24
+35;Fiat Fastback;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+35;Fiat Fastback;visual original;0;0;0;2;frente, lateral, traseira;2026-12-24
+36;Volkswagen Fox / CrossFox;CrossFox;0;0;0;1;frente, lateral, traseira;2026-12-24
+36;Volkswagen Fox / CrossFox;reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+36;Volkswagen Fox / CrossFox;reestilização de 2015;0;0;0;2;frente, lateral, traseira;2026-12-24
+37;Fiat Fiorino;furgão;0;0;0;1;frente, lateral, traseira;2026-12-24
+37;Fiat Fiorino;furgão derivado do Uno;0;1;0;5;frente, traseira;2026-12-24
+38;Toyota Yaris hatch;hatch XP150;2;2;2;2;Nenhuma;2026-12-24
+38;Toyota Yaris hatch;hatch XP150 reestilizado;1;1;1;2;Nenhuma;2026-12-24
+39;Ford Ka Sedan;Figo sedã, nome no exterior;0;0;0;1;frente, lateral, traseira;2026-12-24
+39;Ford Ka Sedan;sedã;0;1;0;5;frente, traseira;2026-12-24
+40;Nissan Versa;N17;0;0;0;3;frente, lateral, traseira;2026-12-24
+40;Nissan Versa;N18;1;1;1;3;Nenhuma;2026-12-24
+40;Nissan Versa;N18 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+41;Chevrolet Montana;2ª geração;0;2;0;2;frente, traseira;2026-12-24
+41;Chevrolet Montana;3ª geração;0;1;0;4;frente, traseira;2026-12-24
+42;Honda City sedã;sedã GM2;0;0;0;2;frente, lateral, traseira;2026-12-24
+42;Honda City sedã;sedã GM2 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+42;Honda City sedã;sedã GM6;1;0;1;12;lateral;2026-12-24
+42;Honda City sedã;sedã GM6 reestilizado;1;1;0;8;traseira;2026-12-24
+42;Honda City sedã;sedã GN;0;2;0;8;frente, traseira;2026-12-24
+42;Honda City sedã;sedã GN reestilizado;0;0;0;3;frente, lateral, traseira;2026-12-24
+43;Ford EcoSport;2ª geração;1;2;1;2;Nenhuma;2026-12-24
+43;Ford EcoSport;2ª geração reestilizada;1;1;1;3;Nenhuma;2026-12-24
+44;Toyota SW4;2ª geração;2;3;2;2;Nenhuma;2026-12-24
+44;Toyota SW4;2ª geração reestilizada;1;0;0;2;lateral, traseira;2026-12-24
+44;Toyota SW4;GR Sport;0;0;0;1;frente, lateral, traseira;2026-12-24
+45;Fiat Uno;Novo Uno;0;0;0;3;frente, lateral, traseira;2026-12-24
+45;Fiat Uno;Sporting;0;0;0;2;frente, lateral, traseira;2026-12-24
+45;Fiat Uno;Way;0;1;0;0;frente, traseira, diagonal;2026-12-24
+46;Peugeot 208;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+46;Peugeot 208;2ª geração;2;1;1;3;Nenhuma;2026-12-24
+46;Peugeot 208;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+47;Honda Civic;10ª geração;0;1;0;11;frente, traseira;2026-12-24
+47;Honda Civic;11ª geração;0;0;0;1;frente, lateral, traseira;2026-12-24
+47;Honda Civic;8ª geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+47;Honda Civic;8ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+47;Honda Civic;9ª geração;0;0;0;6;frente, lateral, traseira;2026-12-24
+48;Renault Logan;2ª geração;0;1;0;0;frente, traseira, diagonal;2026-12-24
+48;Renault Logan;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+49;BYD Song Plus;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+49;BYD Song Plus;visual original;0;1;1;2;frente;2026-12-24
+49;BYD Song Pro;grade ampla;0;0;0;3;frente, lateral, traseira;2026-12-24
+49;BYD Song Pro;grade com frisos;0;0;0;2;frente, lateral, traseira;2026-12-24
+50;Volkswagen Tera;SUV compacto;1;1;0;4;traseira;2026-12-24
+51;Toyota Etios hatch;hatch;0;0;0;4;frente, lateral, traseira;2026-12-24
+51;Toyota Etios hatch;hatch reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+52;Toyota Yaris Sedã;sedã XP150;0;1;0;2;frente, traseira;2026-12-24
+52;Toyota Yaris Sedã;sedã XP150 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+53;BYD Dolphin Mini;hatch compacto;1;0;0;4;lateral, traseira;2026-12-24
+54;Mitsubishi L200 / Triton;5ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+54;Mitsubishi L200 / Triton;5ª geração reestilizada;1;0;0;2;lateral, traseira;2026-12-24
+54;Mitsubishi L200 / Triton;6ª geração;0;0;0;4;frente, lateral, traseira;2026-12-24
+55;Renault Oroch;reestilizada;0;0;0;1;frente, lateral, traseira;2026-12-24
+55;Renault Oroch;visual Duster Oroch;0;1;0;5;frente, traseira;2026-12-24
+56;Honda Fit;GK reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+56;Honda Fit;carroceria GE;0;0;0;4;frente, lateral, traseira;2026-12-24
+56;Honda Fit;carroceria GK;0;1;0;13;frente, traseira;2026-12-24
+57;Fiat Siena / Grand Siena;Grand Siena;1;1;0;5;traseira;2026-12-24
+58;CAOA Chery Tiggo 7;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+58;CAOA Chery Tiggo 7;2ª geração;0;3;0;3;frente, traseira;2026-12-24
+59;Citroën C3;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+59;Citroën C3;CC21;0;2;0;3;frente, traseira;2026-12-24
+59;Citroën C3;geração de 2022;0;0;0;1;frente, lateral, traseira;2026-12-24
+60;GWM Haval H6;3ª geração;0;2;0;3;frente, traseira;2026-12-24
+60;GWM Haval H6;GT;0;0;0;2;frente, lateral, traseira;2026-12-24
+61;CAOA Chery Tiggo 5X;reestilizado;0;1;0;2;frente, traseira;2026-12-24
+61;CAOA Chery Tiggo 5X;visual original;0;2;0;2;frente, traseira;2026-12-24
+62;Volkswagen up!;Cross up!;0;0;0;1;frente, lateral, traseira;2026-12-24
+62;Volkswagen up!;hatch;0;1;0;2;frente, traseira;2026-12-24
+62;Volkswagen up!;quatro portas;0;0;0;1;frente, lateral, traseira;2026-12-24
+63;Volkswagen Amarok;1ª geração;2;1;0;4;traseira;2026-12-24
+63;Volkswagen Amarok;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+63;Volkswagen Amarok;cabine simples;0;1;0;0;frente, traseira, diagonal;2026-12-24
+64;Renault Master;3ª geração;0;1;1;2;frente;2026-12-24
+64;Renault Master;3ª geração reestilizada;1;2;0;2;traseira;2026-12-24
+65;Toyota Etios Sedã;sedã;0;1;0;4;frente, traseira;2026-12-24
+65;Toyota Etios Sedã;sedã reestilizado;1;1;0;1;traseira;2026-12-24
+66;Honda WR-V;1ª geração;0;0;0;4;frente, lateral, traseira;2026-12-24
+66;Honda WR-V;nova carroceria;0;1;0;4;frente, traseira;2026-12-24
+67;Chevrolet Cruze sedã;sedã de 2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+67;Chevrolet Cruze sedã;sedã de 2ª geração reestilizado;0;0;0;1;frente, lateral, traseira;2026-12-24
+68;Jeep Commander;SUV de sete lugares;0;0;0;3;frente, lateral, traseira;2026-12-24
+69;Renault Captur;1ª geração;0;1;0;5;frente, traseira;2026-12-24
+70;Peugeot 2008;1ª geração;0;0;0;4;frente, lateral, traseira;2026-12-24
+70;Peugeot 2008;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+71;Fiat Palio;2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+72;BYD Dolphin;hatch elétrico;0;0;0;10;frente, lateral, traseira;2026-12-24
+73;Volkswagen Taos;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+73;Volkswagen Taos;visual original;0;0;0;3;frente, lateral, traseira;2026-12-24
+74;Ram Rampage;Laramie;0;0;0;2;frente, lateral, traseira;2026-12-24
+74;Ram Rampage;R/T;0;0;0;1;frente, lateral, traseira;2026-12-24
+74;Ram Rampage;Rebel;0;0;0;1;frente, lateral, traseira;2026-12-24
+75;Chevrolet Cobalt;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+75;Chevrolet Cobalt;visual original;0;0;0;1;frente, lateral, traseira;2026-12-24
+76;Nissan Frontier;D23;0;0;0;3;frente, lateral, traseira;2026-12-24
+76;Nissan Frontier;D23 reestilizada;0;1;0;3;frente, traseira;2026-12-24
+77;Citroën C4 Cactus;reestilizado;0;0;0;3;frente, lateral, traseira;2026-12-24
+78;CAOA Chery Tiggo 8;Pro;0;0;0;3;frente, lateral, traseira;2026-12-24
+78;CAOA Chery Tiggo 8;visual original;0;0;0;2;frente, lateral, traseira;2026-12-24
+79;Honda City Hatch;hatch;0;0;0;1;frente, lateral, traseira;2026-12-24
+79;Honda City Hatch;hatch reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+80;Renault Kardian;SUV compacto;0;0;0;5;frente, lateral, traseira;2026-12-24
+81;Nissan March;K13;0;0;0;3;frente, lateral, traseira;2026-12-24
+82;Ford Fiesta;New Fiesta hatch;0;0;0;3;frente, lateral, traseira;2026-12-24
+83;Volkswagen Jetta;6ª geração;0;0;0;1;frente, lateral, traseira;2026-12-24
+83;Volkswagen Jetta;7ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+83;Volkswagen Jetta;GLI;0;0;0;2;frente, lateral, traseira;2026-12-24
+84;Toyota Yaris Cross;AC200;0;0;0;5;frente, lateral, traseira;2026-12-24
+85;Hyundai ix35;LM reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+85;Hyundai ix35;carroceria LM;0;0;0;1;frente, lateral, traseira;2026-12-24
+86;Mitsubishi Eclipse Cross;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+86;Mitsubishi Eclipse Cross;visual original;0;0;0;2;frente, lateral, traseira;2026-12-24
+87;Volkswagen Tiguan;Allspace;0;0;0;2;frente, lateral, traseira;2026-12-24
+87;Volkswagen Tiguan;Allspace reestilizado;0;0;0;4;frente, lateral, traseira;2026-12-24
+88;Geely EX2;hatch elétrico;0;0;0;6;frente, lateral, traseira;2026-12-24
+89;BYD King;sedã;0;0;0;6;frente, lateral, traseira;2026-12-24
+90;Nissan Sentra;B17;0;0;0;2;frente, lateral, traseira;2026-12-24
+90;Nissan Sentra;B18;0;0;0;2;frente, lateral, traseira;2026-12-24
+90;Nissan Sentra;B18 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+91;Citroën Basalt;SUV cupê;0;0;0;4;frente, lateral, traseira;2026-12-24
+92;BMW 320i;Série 3 F30;0;0;0;3;frente, lateral, traseira;2026-12-24
+92;BMW 320i;Série 3 G20;0;0;0;2;frente, lateral, traseira;2026-12-24
+92;BMW 320i;Série 3 G20 reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+93;Nissan Kait;carroceria P15 reestilizada;0;0;0;3;frente, lateral, traseira;2026-12-24
+94;Hyundai Tucson;1ª geração;0;0;0;4;frente, lateral, traseira;2026-12-24
+94;Hyundai Tucson;New Tucson;0;0;0;2;frente, lateral, traseira;2026-12-24
+94;Hyundai Tucson;New Tucson reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+95;Volvo XC60;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+95;Volvo XC60;2ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+96;Ford Territory;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+96;Ford Territory;2ª geração;0;0;0;3;frente, lateral, traseira;2026-12-24
+97;Chevrolet Cruze hatch;Sport6;0;0;0;3;frente, lateral, traseira;2026-12-24
+98;Fiat Doblò;1ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+98;Fiat Doblò;1ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+98;Fiat Doblò;Adventure;0;0;0;1;frente, lateral, traseira;2026-12-24
+99;Citroën Aircross;monovolume;0;0;0;4;frente, lateral, traseira;2026-12-24
+100;Jaecoo 7;SUV médio;0;0;0;2;frente, lateral, traseira;2026-12-24
+101;Omoda 5;SUV cupê;0;0;0;4;frente, lateral, traseira;2026-12-24
+102;Chevrolet Sonic;SUV de 2026;0;0;1;3;frente, lateral;2026-12-24
+103;Fiat Weekend;Adventure;0;0;0;2;frente, lateral, traseira;2026-12-24
+103;Fiat Weekend;Trekking;0;0;0;2;frente, lateral, traseira;2026-12-24
+103;Fiat Weekend;perua;0;0;0;2;frente, lateral, traseira;2026-12-24
+104;Fiat Titano;cabine dupla;1;0;0;3;lateral, traseira;2026-12-24
+105;Ford Focus;3ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+105;Ford Focus;3ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+106;Hyundai i20;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+106;Hyundai i20;3ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+107;Citroën C3 Aircross;SUV CC24;0;0;0;6;frente, lateral, traseira;2026-12-24
+108;Chevrolet Classic;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+109;Renault Clio;2ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+109;Renault Clio;2ª geração reestilizada;0;0;0;1;frente, lateral, traseira;2026-12-24
+110;GWM Ora 03;GT;0;0;0;2;frente, lateral, traseira;2026-12-24
+110;GWM Ora 03;hatch elétrico;0;0;0;2;frente, lateral, traseira;2026-12-24
+111;Fiat Punto;reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+111;Fiat Punto;visual original;0;0;0;2;frente, lateral, traseira;2026-12-24
+112;BYD Yuan;Yuan Plus;0;0;0;2;frente, lateral, traseira;2026-12-24
+112;BYD Yuan;Yuan Plus reestilizado;0;0;0;2;frente, lateral, traseira;2026-12-24
+113;CAOA Chery Tiggo 3X;grade ampla;0;0;0;4;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda Accord;10ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda Accord;10ª geração reestilizada;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda Accord;11ª geração;0;0;0;4;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda Accord;9ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda CR-V;3ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda CR-V;4ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda CR-V;5ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda CR-V;6ª geração;0;0;0;2;frente, lateral, traseira;2026-12-24
+Fora do ranking;Honda ZR-V;SUV ZR-V;0;0;0;6;frente, lateral, traseira;2026-12-24

@@ -8,13 +8,13 @@
 <title>AutoLente AI · Identifique carros por foto</title>
 <link rel="icon" href="assets/logo.svg">
 <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script type="module" src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=7">
+<script type="module" src="app.js?v=7"></script>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="./" aria-label="AutoLente AI, início"><img src="assets/logo.svg" alt="" width="40" height="40">AutoLente<span>AI</span></a>
-<nav><a href="#ranking" class="navRank">Ranking</a><button class="help" id="help"><svg><use href="assets/icons.svg#circle-help"/></svg>Como funciona</button></nav>
+<nav><a href="#ranking" class="navRank">Ranking</a><button class="help" id="help" disabled><svg><use href="assets/icons.svg#circle-help"/></svg>Como funciona</button></nav>
 </div></header>
 <main class="wrap">
 <section class="hero" aria-labelledby="titulo">
@@ -24,8 +24,8 @@
 <p>Aponte a câmera ou escolha uma foto. Confira o modelo, o motor, a autonomia e a FIPE quando disponíveis.</p>
 <div class="actions">
 <a class="action primary liveEntry" href="camera.html"><svg><use href="assets/icons.svg#scan-line"/></svg>Câmera ao vivo</a>
-<button class="action secondary" id="snap"><svg><use href="assets/icons.svg#camera"/></svg>Tirar foto</button>
-<button class="action secondary" id="upload"><svg><use href="assets/icons.svg#image"/></svg>Galeria</button>
+<button class="action secondary" id="snap" disabled><svg><use href="assets/icons.svg#camera"/></svg>Tirar foto</button>
+<button class="action secondary" id="upload" disabled><svg><use href="assets/icons.svg#image"/></svg>Galeria</button>
 </div>
 <small><svg><use href="assets/icons.svg#shield-check"/></svg>Sua foto fica só no seu aparelho.</small>
 </div>
@@ -39,7 +39,7 @@
 <a href="placa.html" class="parkEntry plateEntry"><b><svg><use href="assets/icons.svg#scan-line"/></svg></b><span>Consulta por placa<small>Ler a placa e consultar ano-modelo e FIPE</small></span><svg><use href="assets/icons.svg#chevron-right"/></svg></a>
 <a href="camera.html?modo=estacionamento" class="parkEntry"><b>P</b><span>Estacionamento<small>Somar a FIPE e comparar carros</small></span><svg><use href="assets/icons.svg#chevron-right"/></svg></a>
 <section class="priceEntry" aria-label="Consulta sem foto">
-<button id="prices"><span class="quickIcon"><svg><use href="assets/icons.svg#tag"/></svg></span><span>FIPE e autonomia<small>Consultar por marca e modelo</small></span><svg><use href="assets/icons.svg#chevron-right"/></svg></button>
+<button id="prices" disabled><span class="quickIcon"><svg><use href="assets/icons.svg#tag"/></svg></span><span>FIPE e autonomia<small>Consultar por marca e modelo</small></span><svg><use href="assets/icons.svg#chevron-right"/></svg></button>
 <div class="quickCars"><button data-quick="onix">Onix</button><button data-quick="pulse">Pulse</button><button data-quick="corolla">Corolla</button><button data-quick="king">BYD King</button></div></section>
 <section class="examples" aria-labelledby="testTitle">
 <div class="row"><h2 id="testTitle">Teste com um exemplo</h2><div class="controls"><button id="prev" aria-label="Fotos anteriores" disabled><svg><use href="assets/icons.svg#chevron-left"/></svg></button><button id="next" aria-label="Próximas fotos"><svg><use href="assets/icons.svg#chevron-right"/></svg></button></div></div>
@@ -57,12 +57,12 @@
 <p>O acumulado soma os volumes publicados mesmo fora dos 60 primeiros de cada ano. Se a linha não aparece na página 7, usamos os quadros por segmento das páginas 11 a 19, quando disponíveis. Uma lacuna indica ausência de dado nessas tabelas e pode incluir períodos anteriores ao lançamento. Os acumulados são somas documentadas, sujeitos a lacunas, e não um ranking oficial da década.</p>
 <p>Somamos categorias distintas com o mesmo nome e reunimos as grafias Chery e CAOA Chery. Mantivemos separados hatch e sedã quando identificados. A linha L200 inclui Triton. Mantivemos os agrupamentos da fonte, como Fox e CrossFox e a rubrica Siena. O BYD Song aparece agregado em 2024 e 2025. No acumulado reunimos a família Song e, no ano em que houve separação, mostramos Pro e Plus individualmente.</p>
 <p>Os emplacamentos são da linha inteira. A galeria separa os visuais documentados sem atribuir vendas a gerações. O ano da linha pode ser posterior ao lançamento. Algumas versões coexistem.</p>
-<p>A base visual tem 771 fotos de 114 modelos, contando Song Pro e Plus separadamente. Entre as 60 linhas líderes, 9 têm vistas dos quatro ângulos. São 60 linhas com diagonal, 50 com lateral, 20 com frente reta e 18 com traseira reta. Esse total é por linha, sem exigir todos os ângulos em cada geração.</p>
+<p>A base visual tem 881 fotos de 117 modelos, incluindo Accord, CR-V e ZR-V fora do ranking e contando Song Pro e Plus separadamente. Entre as 60 linhas líderes, 10 têm vistas dos quatro ângulos. São 60 linhas com diagonal, 50 com lateral, 21 com frente reta e 19 com traseira reta. Esse total é por linha, sem exigir todos os ângulos em cada geração.</p>
 <div id="reports"></div>
 <div class="downloads"><a download href="acumulado.csv">Acumulado por ano</a><a download href="anuais.csv">11 rankings anuais</a><a download href="memoria.csv">Cálculos e páginas</a><a download href="cobertura.csv">Cobertura por ângulo</a><a download href="angulos-por-visual.csv">Ângulos por visual</a><a download href="visuais.csv">Gerações e visuais</a><a download href="fontes-visuais.csv">Fontes dos visuais</a><a download href="fontes-fotos.csv">Fontes das fotos</a></div>
 </details>
 </section>
-<footer><button id="models"><svg><use href="assets/icons.svg#car-front"/></svg>Modelos disponíveis</button><a href="creditos.html">Créditos e licenças</a></footer>
+<footer><button id="models" disabled><svg><use href="assets/icons.svg#car-front"/></svg>Modelos disponíveis</button><a href="creditos.html">Créditos e licenças</a></footer>
 </main>
 <input id="camera" type="file" accept="image/*" capture="environment" hidden>
 <input id="gallery" type="file" accept="image/*" hidden>

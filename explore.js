@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 const get=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()};
-export const [catalog,rank,refs,info]=await Promise.all(['catalog.json','ranking.json','fotos.json','visuais.json'].map(get));
+export const [catalog,rank,refs,info]=await Promise.all(['catalog.json','ranking.json?v=7','fotos.json?v=7','visuais.json?v=7'].map(get));
 export const carName=id=>rank.names[id]+(id==='song'?' (família)':'');
 export const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const link=(url,text)=>`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(text)}</a>`;
@@ -60,4 +60,36 @@ export function reference(id,best){
  ${viewsHTML}<div id="angles"></div><div class="gallery" tabindex="0" aria-label="Fotos de referência, deslize para ver mais">${list.map(r=>`<figure data-phase="${esc(r.visual)}" data-view="${r.angle}">${photo(r)}<figcaption><b>${id==='song'?carName(r.id)+' · ':''}${esc(r.visual)}</b>${esc(r.angle)} · ${link(r.source,'Original')}<br>${esc(r.author)} · ${link(r.url,r.license)}<br>Publicada em ${esc(r.date?.split('-').reverse().join('/')||'data não indicada')}</figcaption></figure>`).join('')}</div>
  ${entry?.phases?.length?`<details><summary>Gerações e mudanças de visual</summary><ol>${entry.phases.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>O ano de linha pode ser posterior ao lançamento. Versões podem coexistir.<div class="sources">${entry.sources.map(s=>link(s.url,(s.date?s.date.split('-').reverse().join('/')+' · ':'')+s.title)).join('')}</div></details>`:''}
  <details><summary>Emplacamentos por ano</summary><div class="byYear">${yearsHTML}</div><p class="note">¹ Até novembro de 2026. O traço indica que não encontramos um número nos quadros consultados. Toque no valor para abrir a fonte. Os volumes se referem ao nome publicado pela Fenabrave, sem divisão por geração.</p></details>`;
+}
+
+const make=id=>carName(id).startsWith('CAOA Chery')?'CAOA Chery':carName(id).split(' ')[0];
+const makes=distinct(refs.map(r=>make(r.id))).sort((a,b)=>a.localeCompare(b,'pt-BR'));
+export function brandGuide(root,hints,select,initial='',remember=()=>{}){
+ const wrap=document.createElement('section');
+ wrap.className='guided';
+ wrap.innerHTML=`<label for="vehicleBrand">Reconheceu o emblema?</label>
+ <div class="select"><select id="vehicleBrand"><option value="">Todas as marcas</option>${makes.map(m=>`<option>${esc(m)}</option>`).join('')}<option value="?">Outra marca</option></select><svg aria-hidden="true"><use href="assets/icons.svg#chevron-down"/></svg></div>
+ <div class="guideOptions" aria-live="polite"></div>`;
+ root.before(wrap);
+ const dropdown=wrap.querySelector('select'),box=wrap.querySelector('.guideOptions');
+ function draw(){
+  const brand=dropdown.value;
+  root.hidden=!!brand;
+  if(!brand){box.replaceChildren();return}
+  if(brand==='?'){
+   box.innerHTML='<p class="note">Essa marca está fora da base visual. Não consigo identificar o modelo. Confira o nome na traseira ou no documento.</p>';return;
+  }
+  const items=hints.filter(([k])=>make(k)===brand).slice(0,3);
+  const all=distinct(refs.filter(r=>make(r.id)===brand).map(r=>r.id)).sort((a,b)=>carName(a).localeCompare(carName(b),'pt-BR'));
+  box.innerHTML=`<p class="note">${items.length?'Com a marca que você indicou, confira estas possibilidades.':'Sem correspondência segura para esta marca. O carro pode estar fora da base.'} Fotografe a traseira com o nome do modelo legível.</p>`+
+  items.map(([k,img])=>`<button class="choice" data-hint="${k}">${photo(refs.find(r=>r.img===img)||thumb(k))}<span>${esc(carName(k))}<small>${esc(info[k]?.hint||'Compare a dianteira e as lanternas.')}</small></span></button>`).join('')+
+  `<details class="allBrand" ${items.length?'':'open'}><summary>Catálogo ${esc(brand)} · ${all.length}</summary>${all.map(k=>`<button class="tile" data-manual="${k}">${photo(thumb(k))}<span>${esc(carName(k))}</span></button>`).join('')}</details>`;
+ }
+ box.onclick=e=>{
+  const btn=e.target.closest('[data-hint],[data-manual]');
+  if(btn)select(btn.dataset.hint||btn.dataset.manual);
+ };
+ dropdown.value=initial;
+ dropdown.onchange=()=>{remember(dropdown.value);draw()};
+ draw();
 }

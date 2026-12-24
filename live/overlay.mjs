@@ -1,6 +1,6 @@
 import {clip} from './track.mjs';
-import {carName,esc} from '../explore.js';
-import {cardSummary} from '../fichas.js';
+import {carName,esc} from '../explore.js?v=7';
+import {cardSummary} from '../fichas.js?v=7';
 const stage=document.querySelector('#labels'),wires=document.querySelector('#wires');
 const buttons=new Map();
 const area=(a,b)=>Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));

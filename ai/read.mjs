@@ -10,8 +10,12 @@ async function binary(name,Type){
 }
 const model=name=>ort.InferenceSession.create(new URL(name,folder).href,{executionProviders:['wasm'],graphOptimizationLevel:'basic'});
 async function load(){
- const [vision,body,visuals,shapes,mean,penalty]=await Promise.all([model('dino.onnx'),model('carro.onnx'),binary('cars.bin',Int8Array),binary('body.bin',Int8Array),binary('mean.bin',Float32Array),binary('penalties.bin',Float32Array)]);
- return {vision,body,visuals,shapes,mean,penalty};
+ const [vision,body,bank,mean,weights,classes]=await Promise.all([
+  model('dino.onnx'),model('carro.onnx'),binary('refs.bin',Int8Array),
+  binary('center.bin',Float32Array),binary('weights.bin',Float32Array),
+  fetch(new URL('classes.json',folder)).then(r=>r.json())
+ ]);
+ return {vision,body,bank,mean,weights,classes};
 }
 function norm(v){
  let n=0;
@@ -63,33 +67,62 @@ async function extract(pixels,session){
  parts.dispose();input.dispose();
  return {body,regions};
 }
-export async function compare(pixels,refs,prior,loaded){
+// The two orientations are averaged before linear ridge classification.
+// Raw nearest neighbours select a reference photo, never the final model.
+function describe({regions,body},center){
+ const result=new Float32Array(5888);
+ for(let j=0;j<2048;j++)result[j]=body[j]*Math.sqrt(.4);
+ regions.forEach((v,i)=>{
+  const off=2048+i*384,scale=Math.sqrt(i===0?.3:.3/9);
+  const part=result.subarray(off,off+384);
+  for(let j=0;j<384;j++)part[j]=v[j]-center[off+j];
+  norm(part);
+  for(let j=0;j<384;j++)part[j]*=scale;
+ });
+ return result;
+}
+function mirror(pixels){
+ const out=new Uint8ClampedArray(pixels.length);
+ for(let y=0;y<224;y++)for(let x=0;x<224;x++){
+  const i=(224*y+x)*4,j=(224*y+223-x)*4;
+  out[j]=pixels[i];out[j+1]=pixels[i+1];out[j+2]=pixels[i+2];out[j+3]=255;
+ }
+ return out;
+}
+export async function compare(pixels,refs,prior,loaded,{fast=false}={}){
  engine??=load();
  const session=await engine.catch(e=>{engine=null;throw e});
- const {visuals,shapes,penalty}=session;
- if(refs.length!==penalty.length||shapes.length!==refs.length*4096||visuals.length!==refs.length*7680)throw Error('Base incompleta');
+ const {bank,mean,weights,classes:{images,labels}}=session;
+ if(images.length!==refs.length||images.some((key,i)=>key!==refs[i].img)||weights.length!==labels.length*5888||mean.length!==5888||bank.length!==refs.length*4864)throw Error('Base incompleta');
  loaded();
- const {body,regions}=await extract(pixels,session);
- const scores={};
- let strongest=0;
+ const views=[await extract(pixels,session)];
+ if(!fast)views.push(await extract(mirror(pixels),session));
+ const vec=new Float32Array(5888);
+ for(const view of views){
+  const sample=describe(view,mean);
+  for(let j=0;j<vec.length;j++)vec[j]+=sample[j]/views.length;
+ }
+ const best={};let strongest=-1;
  for(let i=0;i<refs.length;i++){
   const r=refs[i];
-  for(const pos of [2*i,2*i+1]){
-   const d=cosine(regions[0],visuals,pos*3840);
-   strongest=Math.max(d,strongest);
-   let local=0;
-   for(let j=1;j<regions.length;j++)local+=cosine(regions[j],visuals,pos*3840+384*j);
-   const auto=cosine(body,shapes,pos*2048);
-   const score=.68*auto+.25*d+.07*local/9-penalty[i];
-   if(!scores[r.id]||scores[r.id].score<score)scores[r.id]={score,r};
+  for(const {regions,body} of views)for(const pos of [2*i,2*i+1]){
+   const d=cosine(regions[0],bank,pos*2432);
+   strongest=Math.max(strongest,d);
+   const similarity=.75*cosine(body,bank,pos*2432+384)+.25*d;
+   if(!best[r.id]||best[r.id].similarity<similarity)best[r.id]={similarity,r};
   }
  }
- if(strongest<.7)return {unclear:true};
- const ranked=Object.values(scores).map(({score,r})=>({r,score:prior?.[r.id]?score*.5+prior[r.id].score*.5:score})).sort((a,b)=>b.score-a.score);
- const [first,second]=ranked;
- const gap=first.score-second.score;
- // Abstain on weak matches. No score is presented as a confidence percentage.
- if(first.score<(prior ? .525 : .56)||(first.score<.65&&gap<(prior ? .008 : .015)))return {unclear:true,scores:first.score>.51?scores:null};
- if(first.score>=.60&&gap>=(prior ? .07 : .1))return {match:first.r,scores};
- return {choices:ranked.slice(0,3).filter((x,i)=>i<2||first.score-x.score<.085).map(x=>x.r),scores};
+ if(strongest<.70)return {unclear:true};
+ const scores={};
+ labels.forEach((id,k)=>{
+  let score=0;
+  for(let j=0;j<vec.length;j++)score+=vec[j]*weights[k*vec.length+j];
+  if(prior?.[id])score=.5*(score+prior[id].score);
+  scores[id]={r:best[id].r,score};
+ });
+ const ranked=Object.values(scores).sort((a,b)=>b.score-a.score);
+ const [first,second]=ranked,gap=first.score-second.score;
+ if(first.score<.20||(first.score<.225&&gap<.02))return {unclear:true,scores};
+ if(first.score>=.325&&gap>=.145)return {match:first.r,scores};
+ return {choices:ranked.slice(0,3).filter((v,i)=>i<2||v.score>=Math.max(.095,first.score*.46)).map(v=>v.r),scores};
 }

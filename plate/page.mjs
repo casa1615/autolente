@@ -1,7 +1,7 @@
 import {clean,valid} from './data.mjs';
 import {sample,decode,viewport,read} from './scan.mjs';
-import {catalog,esc} from '../explore.js';
-import {plateBook} from '../fichas.js';
+import {catalog,esc} from '../explore.js?v=7';
+import {plateBook} from '../fichas.js?v=7';
 const icon=n=>`<svg aria-hidden="true"><use href="assets/icons.svg#${n}"/></svg>`;
 const cash=n=>(n/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const refYM=m=>m?.split('-').reverse().join('/');

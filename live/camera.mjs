@@ -1,9 +1,9 @@
-import {mount as mountPlate} from '../plate/page.mjs';
-import {parking} from '../park/lot.mjs';
-import {Pipeline} from './engine.mjs';
-import {draw,clearLabels} from './overlay.mjs';
-import {ficha,priceMonth} from '../fichas.js';
-import {carName,filterCars,photo,thumb,esc,info,catalog} from '../explore.js';
+import {mount as mountPlate} from '../plate/page.mjs?v=7';
+import {parking} from '../park/lot.mjs?v=7';
+import {Pipeline} from './engine.mjs?v=7';
+import {draw,clearLabels} from './overlay.mjs?v=7';
+import {ficha,priceMonth} from '../fichas.js?v=7';
+import {brandGuide,carName,filterCars,photo,thumb,esc,info,catalog} from '../explore.js?v=7';
 const $=q=>document.querySelector(q);
 const view=$('#cameraView'),video=$('#feed'),still=$('#still'),panel=$('#panel'),content=$('#content');
 const file=$('#photoFile'),lens=$('#changeLens'),freeze=$('#freeze'),quality=$('#quality'),intro=$('#intro');
@@ -187,6 +187,14 @@ function carPanel(t){
   '<section id="ficha"></section><p class="note">No cartão, a estimativa usa consumo urbano com gasolina ou diesel e tanque cheio. A faixa reúne apenas as versões com dados. Nos elétricos e plug-in, o cartão mostra o alcance elétrico do Inmetro.</p>');
   ficha(model,{selected:t.version,onSelect:v=>{const old=t.version;t.version=v;if(old!==v)lot?.refresh(t);if(rect)draw(list,rect,details)}});
  }
+ if(!t.manual){
+  const holder=document.createElement('div');
+  const after=content.querySelector('h2');
+  after.after(holder);
+  while(holder.nextSibling&&holder.nextSibling.id!=='manualModel')holder.append(holder.nextSibling);
+  if(model){holder.prepend(after);while(holder.nextSibling)holder.append(holder.nextSibling)}
+  brandGuide(holder,t.hints||[],k=>selectCar(t,k),t.brand||'',brand=>{t.brand=brand;watching=null});
+ }
  $('#manualModel').onclick=()=>manual(t);
  if(state!=='demo'&&still.width>1){
   const launch=document.createElement('button');launch.className='support';launch.id='byPlate';
@@ -321,3 +329,6 @@ lot=parking({
 });
 priceMonth().then(m=>{$('#footnote').textContent=m+' · sugestões da IA';if(rect)layout();});
 setState('start');
+
+for(const key of ['enable','try','startGallery'])document.getElementById(key).disabled=false;
+document.getElementById('try').textContent='Testar com seis carros';

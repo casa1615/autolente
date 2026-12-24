@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#060b11">
 <title>Câmera ao vivo · AutoLente AI</title>
 <link rel="icon" href="assets/logo.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=7">
 <link rel="stylesheet" href="live/camera.css">
-<script type="module" src="live/camera.mjs"></script>
+<script type="module" src="live/camera.mjs?v=7"></script>
 <link rel="stylesheet" href="park/park.css">
 <link rel="stylesheet" href="plate/plate.css">
 </head>
@@ -43,9 +43,9 @@
   <div><h1 id="heading">Câmera ao vivo</h1>
   <p id="explain">Permita o acesso à câmera traseira para identificar os carros. A imagem fica no aparelho e o microfone permanece desligado.</p></div>
   <div class="enter">
-   <button class="go" id="enable"><svg><use href="assets/icons.svg#camera"/></svg><span>Ativar câmera</span></button>
-   <button id="startGallery"><svg><use href="assets/icons.svg#image"/></svg>Escolher da galeria</button>
-   <button id="try">Testar com seis carros</button>
+   <button class="go" id="enable" disabled><svg><use href="assets/icons.svg#camera"/></svg><span>Ativar câmera</span></button>
+   <button id="startGallery" disabled><svg><use href="assets/icons.svg#image"/></svg>Escolher da galeria</button>
+   <button id="try" disabled>Carregando catálogo…</button>
   </div>
   <small>Use com o veículo parado. A primeira análise pode baixar cerca de 65 MB.</small>
  </section>

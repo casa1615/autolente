@@ -1,6 +1,11 @@
-import {ficha,priceSettings} from './fichas.js';
-import {catalog,carName,filterCars,initRanking,reference,photo,info,refs,esc} from './explore.js';
-let previous=null;
+import {ficha,priceSettings} from './fichas.js?v=7';
+import {brandGuide,catalog,carName,filterCars,initRanking,reference,photo,info,refs,esc} from './explore.js?v=7';
+let previous=null,confirmedBrand='',suggestions=[];
+function attachGuide(root){
+ brandGuide(root,suggestions,id=>result(id,'Modelo escolhido por você',previous?.[id]?.r),confirmedBrand,brand=>{confirmedBrand=brand});
+}
+function forget(){previous=null;confirmedBrand='';suggestions=[]}
+
 const $=s=>document.querySelector(s);
 const icon=name=>`<svg aria-hidden="true"><use href="assets/icons.svg#${name}"/></svg>`;
 const panel=$('#panel'), content=$('#content'), photos=$('#photos');
@@ -17,7 +22,7 @@ function clearPhoto(){
   if(objectURL)URL.revokeObjectURL(objectURL);
   objectURL=photoURL=null;
 }
-panel.addEventListener('close',()=>{if(!panel.open){previous=null;clearPhoto();content.replaceChildren()}});
+panel.addEventListener('close',()=>{if(!panel.open){forget();clearPhoto();content.replaceChildren()}});
 $('.dismiss').onclick=()=>panel.close();
 panel.onclick=e=>{if(e.target===panel)panel.close()};
 $('#help').onclick=()=>{
@@ -28,17 +33,20 @@ $('#help').onclick=()=>{
  <p>O histórico é salvo apenas neste navegador, sem fotos. Abra Histórico para apagar uma contagem ou todas. O compartilhamento gera uma cópia com a imagem inteira desfocada e mostra a prévia antes de enviar.</p>
  <h3>${icon('camera')}Escolha uma foto</h3><p>Use a câmera ou a galeria. Enquadre um só carro, de preferência de frente e um pouco de lado, com boa luz. Evite mostrar pessoas e placas.</p>
  <h3>${icon('scan-line')}Confira a sugestão</h3><p>A IA compara sua foto com fotos de ${new Set(refs.map(r=>r.id)).size} modelos. Ela pode errar, principalmente se o carro não estiver no catálogo. Confira o emblema, os faróis e o nome na traseira.</p>
- <p>A IA reduz a influência da cor e compara proporções e áreas da foto onde costumam aparecer grade, faróis, lanternas, vidros, para-brisa, rodas e portas. Essas áreas são aproximadas. A IA não confirma cada peça. Se houver dúvida, envie outra vista do mesmo carro.</p>
+ <p>A classificação usa o conjunto de referências de cada modelo e compara a imagem original e espelhada. Se reconhecer o emblema, selecione a marca para filtrar as opções. A IA reduz a influência da cor e compara proporções e áreas da foto onde costumam aparecer grade, faróis, lanternas, vidros, para-brisa, rodas e portas. Essas áreas são aproximadas. A IA não confirma cada peça. Se houver dúvida, envie outra vista do mesmo carro.</p>
  <h3>${icon('book-open')}Veja os dados da versão</h3><p>Confira o ano-modelo no documento e a versão no manual ou na nota fiscal. A consulta oficial da FIPE cobre 24 combinações de ano e versão de 9 modelos. A faixa considera só as cotações disponíveis no mesmo mês. Confirme o combustível na ficha. Uma categoria como Híbrido na FIPE não diz se o carro é flex.</p><p>As tabelas do Inmetro identificam o ano da edição. Confira se o motor e a transmissão correspondem ao seu carro. A autonomia real varia com o percurso, o clima e a forma de dirigir. Os dados técnicos foram consultados em 22/12/2026, no horário de Brasília.</p>
  <p class="note">A análise roda no aparelho. A primeira análise pode baixar cerca de 65 MB. A capa é ilustrativa. As fotos de exemplo fazem parte da base.</p>
- <details><summary>Limites do reconhecimento</summary><p>Em um teste interno com 771 fotos, retiramos a própria foto da busca. A IA sugeriu um único modelo em 113 casos e acertou 94. Em 368 casos, trouxe duas ou três opções e incluiu a correta em 201. Em 290 casos, não indicou modelo.</p><p>Ao retirar todas as fotos do modelo buscado, o app não sugeriu nenhum nome em 412 de 771 casos. Ainda pode confundir um carro fora da base com outro parecido. Esses testes usaram o acervo de desenvolvimento e não medem o desempenho na rua.</p></details>
+ <details><summary>Limites do reconhecimento</summary><p>No teste interno com as 771 fotos da versão anterior, excluímos da comparação cada foto testada e seu espelho. Houve 195 sugestões únicas, 180 corretas. Em 314 listas de duas ou três opções, 240 incluíram o modelo certo. Em 262 casos a IA preferiu pedir mais detalhes.</p><p>Sem referências do modelo real, a IA deixou de sugerir nomes em 454 de 771 casos. Em 317 casos ainda sugeriu modelos errados. Ajustamos os parâmetros usando este acervo, que inclui fotos semelhantes. O desempenho em fotos de rua pode ser diferente. Confira o emblema e o nome do modelo antes de escolher uma versão.</p></details>
  <button id="all" class="action secondary">Ver modelos disponíveis</button>`);
  $('#all').onclick=models;
 };
 function models(fipeOnly=false){
+ const brand=confirmedBrand;
+ forget();
  fipeOnly=fipeOnly===true;
  show(`<h2 id="panelTitle">Consultar modelo</h2><p>Busque por marca ou modelo para ver preços, motor e autonomia.</p><input type="search" id="search" placeholder="Buscar marca ou modelo" aria-label="Buscar marca ou modelo"><label class="only"><input type="checkbox" id="only" ${fipeOnly?'checked':''}>Mostrar só os 9 modelos com preço FIPE</label><div id="options"></div><div id="monthly"></div>`);
  const update=()=>$('#options').innerHTML=filterCars($('#search').value,$('#only').checked);
+ if(brand&&brand!=='?')$('#search').value=brand;
  $('#search').oninput=update;$('#only').onchange=update;priceSettings();
  $('#options').onclick=e=>{const el=e.target.closest('[data-car]');if(el)result(el.dataset.car,'Consulta manual')};
  update();
@@ -71,14 +79,16 @@ function preview(busy=false){
 function retry(){
  $('#again').onclick=()=>picker('#camera');
  $('#other').onclick=()=>picker('#gallery');
- $('#manual').onclick=models;
+ $('#manual').onclick=()=>models();
+ $('#otherCar').onclick=()=>{forget();clearPhoto();panel.close()};
 }
 function feedback(title,reason,choices=[]){
- show(`${preview()}<h2 id="panelTitle">${title}</h2><p class="introHint">${reason}</p>
+ show(`${preview()}<h2 id="panelTitle">${title}</h2><div id="rawOptions"><p class="introHint">${reason}</p>
  ${choices.map(r=>`<button data-option="${r.id}" class="choice">${photo(r)}<span>${carName(r.id)}<small>${esc(info[r.id]?.hint||'Compare a silhueta e os faróis com a foto de referência.')}</small></span></button>`).join('')}
- <button id="manual" class="support">Consultar o catálogo</button>
- ${choose('again',previous?'Fotografar outro ângulo':'Tirar outra foto','camera','primary')}${choose('other','Escolher da galeria','image')}`);
+ </div><button id="manual" class="support">Consultar o catálogo</button>
+ ${choose('again',previous?'Fotografar outro ângulo':'Tirar outra foto','camera','primary')}${choose('other','Escolher da galeria','image')}<button id="otherCar">Começar com outro carro</button>`);
  retry();
+ if(photoURL)attachGuide($('#rawOptions'));
  content.querySelectorAll('[data-option]').forEach(b=>b.onclick=()=>result(b.dataset.option,'Modelo escolhido por você',choices.find(r=>r.id===b.dataset.option)));
 }
 function pixels(img){
@@ -100,6 +110,8 @@ function pixels(img){
  return squares/n-(sum/n)**2>100?raw:null;
 }
 async function analyze(source){
+ if(!panel.open)forget();
+ suggestions=[];
  clearPhoto();
  const token=serial;
  if(source instanceof File){
@@ -121,12 +133,14 @@ async function analyze(source){
  try{
   const data=pixels(img);
   if(!data){feedback('Faltam detalhes na foto','Use uma imagem maior e bem iluminada. Centralize o carro e deixe os faróis e o emblema visíveis.');return}
-  const {compare}=await import('./ai/read.mjs');
+  const {compare}=await import('./ai/read.mjs?v=7');
   if(token!==serial||!panel.open)return;
   const prediction=await compare(data,refs,previous,()=>{if(token===serial&&panel.open)$('#status').textContent='Comparando com as fotos de referência…'});
   if(token!==serial||!panel.open)return;
   const two=Boolean(previous);
   previous=prediction.scores||null;
+  suggestions=Object.values(previous||{}).filter(x=>x.score>=.10).sort((a,b)=>b.score-a.score).map(x=>[x.r.id,x.r.img]);
+  if(confirmedBrand){feedback('Confira a marca e o modelo','Se a marca não corresponder, escolha outra ou faça uma nova foto.',prediction.choices||(prediction.match?[prediction.match]:[]));return}
   if(prediction.unclear){
     feedback('Sem correspondência segura','O carro pode estar fora da base. Tente uma foto com o veículo inteiro, bem iluminado, mostrando a frente e a lateral.');
   }else if(prediction.choices){
@@ -149,6 +163,19 @@ function result(id,origin,match){
  ${reference(id,match?.img)}
  ${match?choose('angle','Comparar outra foto do carro','image'):''}
  <button id="reset" class="action primary new">${icon('scan-line')}Nova análise</button>`);
+ if(match&&origin.startsWith('Sugestão')){
+  const raw=document.createElement('div');
+  const first=content.querySelector('.badge');
+  first.before(raw);
+  while(raw.nextSibling)raw.append(raw.nextSibling);
+  attachGuide(raw);
+  const extra=document.createElement('button');
+  extra.id='otherCar';extra.textContent='Comparar outra foto deste carro';
+  extra.onclick=()=>picker('#gallery');extra.hidden=true;
+  content.querySelector('.guided').before(extra);
+  const sync=()=>{extra.hidden=!raw.hidden;extra.style.display=raw.hidden?'flex':'none'};
+  $('#vehicleBrand').addEventListener('change',sync);sync();
+ }
  const look=$('#look');
  if(look)look.onchange=()=>{
   const available=new Set();
@@ -184,3 +211,5 @@ try{
  $('#models').onclick=()=>location.reload();
  $('#models').textContent='Tentar novamente';
 }
+
+for(const id of ['snap','upload','prices','help','models'])document.getElementById(id).disabled=false;

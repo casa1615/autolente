@@ -986,7 +986,7 @@
    "Nova geração apresentada em 2021, mais comprida e com faróis finos.",
    "Reestilização 2025 com grade e para-choques próprios para o sedã."
   ],
-  "hint": "Observe a barra que une os faróis e a saliência do porta-malas do sedã, ausente no hatch.",
+  "hint": "Observe a barra cromada ao lado do H e o porta-malas separado. Na traseira, procure a inscrição City. O Fit tem tampa alta e vidro traseiro junto às lanternas.",
   "sources": [
    {
     "url": "https://autopapo.com.br/noticia/city-2018-precos/",
@@ -1095,7 +1095,7 @@
    "Retoque 2020 na frente, rodas e friso traseiro.",
    "11ª geração híbrida no Brasil com capô comprido, faróis estreitos e lanternas horizontais."
   ],
-  "hint": "Compare o arco do teto e a forma das lanternas. As lanternas em C marcam a 10ª geração.",
+  "hint": "Compare a linha baixa do teto e a traseira. Na 10ª geração, as lanternas em C contornam os cantos da tampa. Confira a inscrição Civic.",
   "sources": [
    {
     "url": "https://autopapo.com.br/noticia/honda-civic-10-melhores-usados/",
@@ -1241,7 +1241,7 @@
    "3ª geração com grande vinco lateral e lanternas junto ao vidro traseiro.",
    "Reestilização 2018 com para-choques mais salientes e novas extensões das lanternas na tampa."
   ],
-  "hint": "Procure o para-brisa longo, a pequena janela triangular dianteira e as lanternas altas.",
+  "hint": "O para-brisa é inclinado e há um pequeno vidro à frente da porta dianteira. Confira a tampa alta e as lanternas ao lado do vidro traseiro.",
   "sources": [
    {
     "url": "https://autopapo.com.br/noticia/honda-fit-2018-chega-com-mais-tecnologia/",
@@ -1813,7 +1813,7 @@
    "Hatch nacional derivado do City, lançado em 2022.",
    "Reestilização 2025 com grade e para-choques próprios do hatch."
   ],
-  "hint": "A tampa traseira inclui o vidro e substitui o terceiro volume do City sedã.",
+  "hint": "O teto segue até a tampa traseira. Mostre o perfil de trás para separar o hatch do sedã City.",
   "sources": [
    {
     "url": "https://autopapo.com.br/noticia/honda-city-hatch-preco-versoes-consumo/",
@@ -2451,5 +2451,14 @@
     "date": "2021-05-31"
    }
   ]
+ },
+ "accord": {
+  "hint": "Sedã comprido. Mostre o nome Accord na tampa traseira para diferenciar do Civic e do City."
+ },
+ "zrv": {
+  "hint": "Observe a grade central com cantos arredondados e os faróis estreitos. Fotografe a inscrição ZR-V atrás."
+ },
+ "crv": {
+  "hint": "Confira o teto alto, as lanternas que sobem junto ao vidro traseiro e a inscrição CR-V."
  }
 }

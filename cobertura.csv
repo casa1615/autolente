@@ -12,8 +12,8 @@
 11;Jeep Renegade;17;1;1;1;14;Nenhum;reestilizado | visual original
 12;Volkswagen T-Cross;8;1;0;1;6;lateral;reestilizado | visual original
 13;Volkswagen Gol;8;0;2;0;6;frente, traseira;G6 | G7 | G8 | hatch de cinco portas
-14;Toyota Corolla;13;0;1;0;12;frente, traseira;sedã E170 | sedã E170 reestilizado | sedã E210
-15;Honda HR-V;8;1;1;0;6;traseira;RU reestilizado | carroceria RU | carroceria RV
+14;Toyota Corolla;22;0;1;0;21;frente, traseira;sedã E140/E150 | sedã E140/E150 reestilizado | sedã E170 | sedã E170 reestilizado | sedã E210
+15;Honda HR-V;16;1;1;0;14;traseira;RU reestilizado | carroceria RU | carroceria RV
 16;Chevrolet Tracker;10;0;1;0;9;frente, traseira;geração anterior | geração de 2020 | reestilização de 2025
 17;Chevrolet Onix Plus;5;0;1;0;4;frente, traseira;sedã da família Onix
 18;Volkswagen Saveiro;8;0;2;0;6;frente, traseira;Cross | Highline | cabine dupla | cabine estendida | reestilizada
@@ -40,12 +40,12 @@
 39;Ford Ka Sedan;7;0;1;0;6;frente, traseira;Figo sedã, nome no exterior | sedã
 40;Nissan Versa;11;1;1;1;8;Nenhum;N17 | N18 | N18 reestilizado
 41;Chevrolet Montana;9;0;3;0;6;frente, traseira;2ª geração | 3ª geração
-42;Honda City sedã;5;0;2;0;3;frente, traseira;sedã GM6 | sedã GN
+42;Honda City sedã;41;2;3;1;35;Nenhum;sedã GM2 | sedã GM2 reestilizado | sedã GM6 | sedã GM6 reestilizado | sedã GN | sedã GN reestilizado
 43;Ford EcoSport;12;2;3;2;5;Nenhum;2ª geração | 2ª geração reestilizada
 44;Toyota SW4;13;3;3;2;5;Nenhum;2ª geração | 2ª geração reestilizada | GR Sport
 45;Fiat Uno;6;0;1;0;5;frente, traseira;Novo Uno | Sporting | Way
 46;Peugeot 208;11;2;1;1;7;Nenhum;1ª geração | 2ª geração | 2ª geração reestilizada
-47;Honda Civic;5;0;1;0;4;frente, traseira;10ª geração | 11ª geração
+47;Honda Civic;24;0;1;0;23;frente, traseira;10ª geração | 11ª geração | 8ª geração | 8ª geração reestilizada | 9ª geração
 48;Renault Logan;3;0;1;0;2;frente, traseira;2ª geração | 2ª geração reestilizada
 49;BYD Song;11;0;1;1;9;frente;grade ampla | grade com frisos | reestilizado | visual original
 50;Volkswagen Tera;6;1;1;0;4;traseira;SUV compacto
@@ -54,7 +54,7 @@
 53;BYD Dolphin Mini;5;1;0;0;4;lateral, traseira;hatch compacto
 54;Mitsubishi L200 / Triton;9;1;0;0;8;lateral, traseira;5ª geração | 5ª geração reestilizada | 6ª geração
 55;Renault Oroch;7;0;1;0;6;frente, traseira;reestilizada | visual Duster Oroch
-56;Honda Fit;6;0;1;0;5;frente, traseira;GK reestilizado | carroceria GK
+56;Honda Fit;20;0;1;0;19;frente, traseira;GK reestilizado | carroceria GE | carroceria GK
 57;Fiat Siena / Grand Siena;7;1;1;0;5;traseira;Grand Siena
 58;CAOA Chery Tiggo 7;8;0;3;0;5;frente, traseira;1ª geração | 2ª geração
 59;Citroën C3;8;0;2;0;6;frente, traseira;2ª geração | CC21 | geração de 2022
@@ -112,3 +112,6 @@
 111;Fiat Punto;4;0;0;0;4;frente, lateral, traseira;reestilizado | visual original
 112;BYD Yuan;4;0;0;0;4;frente, lateral, traseira;Yuan Plus | Yuan Plus reestilizado
 113;CAOA Chery Tiggo 3X;4;0;0;0;4;frente, lateral, traseira;grade ampla
+Fora do ranking;Honda CR-V;8;0;0;0;8;frente, lateral, traseira;3ª geração | 4ª geração | 5ª geração | 6ª geração
+Fora do ranking;Honda ZR-V;6;0;0;0;6;frente, lateral, traseira;SUV ZR-V
+Fora do ranking;Honda Accord;10;0;0;0;10;frente, lateral, traseira;10ª geração | 10ª geração reestilizada | 11ª geração | 9ª geração
